@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Μίλα! Устный греческий</title>
+<meta name="claude:search" content="Тренажёр устного греческого языка уровня B1–B2: диалоги и рассказы с русским переводом и озвучкой. У каждого текста есть обложка, сюжет в картинках, список ключевых слов с переводом и шаги от слушания до свободной речи. Светлая страница в сине-жёлтых тонах с карточками текстов. Разговорник, shadowing, карточки для повторения.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;800&display=swap">
 <style>
@@ -101,6 +102,32 @@ select{background:var(--card);border:1px solid var(--line);border-radius:10px;pa
 .res{font-size:18px}
 .empty{color:var(--mute);text-align:center;padding:30px 10px}
 details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600}
+.cov{--c:var(--sea);position:relative;overflow:hidden;border-radius:18px;padding:18px 20px;margin:4px 0 6px;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 26%,var(--card)),color-mix(in srgb,var(--c) 9%,var(--card)));border:1px solid color-mix(in srgb,var(--c) 35%,var(--line))}
+.cov::before,.cov::after{content:"";position:absolute;border-radius:50%;background:color-mix(in srgb,var(--c) 22%,transparent);pointer-events:none}
+.cov::before{width:190px;height:190px;right:-50px;top:-70px}.cov::after{width:110px;height:110px;right:110px;bottom:-60px;opacity:.6}
+.cov>*{position:relative;z-index:1}
+.cov .art{font-size:clamp(44px,10vw,68px);line-height:1.1;letter-spacing:.08em;margin-bottom:8px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.18))}
+.cov h1{margin-top:6px}.cov .sub{margin:0;color:var(--ink);opacity:.8}
+.card{padding:0;overflow:hidden;gap:0}
+.card .cv{--c:var(--sea);font-size:38px;line-height:1;letter-spacing:.1em;padding:16px 16px 14px;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 28%,var(--card)),color-mix(in srgb,var(--c) 9%,var(--card)));border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.card .cv::after{content:"";position:absolute;width:110px;height:110px;border-radius:50%;right:-30px;top:-45px;background:color-mix(in srgb,var(--c) 24%,transparent)}
+.card .bd{display:flex;flex-direction:column;gap:6px;padding:12px 16px 14px;flex:1}
+.card .cnt{color:var(--mute);font-size:13px}
+.strip{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scroll-snap-type:x proximity}
+.sc{--c:var(--sea);flex:none;width:132px;scroll-snap-align:start;text-align:left;border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));background:color-mix(in srgb,var(--c) 8%,var(--card));border-radius:14px;padding:10px 10px 9px;display:flex;flex-direction:column;gap:4px;min-height:112px}
+.sc .e{font-size:30px;line-height:1.1}.sc .n{font-size:12px;color:var(--mute);font-weight:600}.sc .t{font-size:13.5px;line-height:1.3}
+.scn{--c:var(--sea);display:flex;align-items:center;gap:8px;margin:10px 0 0;font-size:14px;font-weight:600;color:var(--mute)}
+.scn:first-child{margin-top:0}
+.scn .e{font-size:22px;line-height:1;width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:50%;background:color-mix(in srgb,var(--c) 16%,var(--card));border:1px solid color-mix(in srgb,var(--c) 35%,var(--line))}
+.scn::after{content:"";flex:1;height:1px;background:var(--line)}
+.kwg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:0 18px}
+.kw{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.kw .el{font-weight:600;font-size:16.5px}.kw .ru{color:var(--mute);font-size:14.5px}
+.kw .pl{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font-size:13px}
+.kw .add{min-height:36px;min-width:36px;padding:2px 8px;font-size:16px}
+.kwhide .kw .ru{filter:blur(5px);cursor:pointer;user-select:none}.kwhide .kw .ru.on{filter:none}
+details.panel>summary{margin:-4px 0}details.panel[open]>summary{margin-bottom:6px}
+h2 .e{margin-right:6px}
 @media(max-width:600px){.ln .el{font-size:18px}.player .main{min-width:0}.player .st{font-size:13px}.top svg{opacity:.45}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -386,6 +413,51 @@ ph:[['πριν ξημερώσει','до рассвета'],['στη θέση τ
 task:'Перескажите историю от лица сына кир-Панайотиса: как он придумал идею, как уговаривал отца и что изменилось. Затем выскажите мнение: туризм для Кипра — больше польза или вред?',
 q:[['Ποια είναι τα θετικά και τα αρνητικά του τουρισμού για έναν τόπο;','Каковы плюсы и минусы туризма для местности?'],['Προτιμάτε τις οργανωμένες διακοπές ή τις «αυθεντικές» εμπειρίες;','Вы предпочитаете организованный отдых или «настоящие» впечатления?'],['Ποια επαγγέλματα κινδυνεύουν να εξαφανιστούν; Μας πειράζει αυτό;','Какие профессии рискуют исчезнуть? Нас это должно волновать?']]}
 ];
+const EXTRA={
+flat:{c:'#2f7fd1',ico:'🏢🔑🛋️',
+sc:[[0,'📞','Звонок по объявлению'],[2,'🛏️','Комнаты, этаж, лифт'],[4,'💶','Аренда и расходы на дом'],[6,'🛋️','Мебель и техника'],[8,'❄️','Кондиционеры и горячая вода'],[10,'🕕','Просмотр завтра в шесть'],[12,'📝','Залог и договор']],
+kw:[['η αγγελία','объявление'],['διαθέσιμος','свободный, доступный'],['το υπνοδωμάτιο','спальня'],['ο όροφος','этаж'],['η πολυκατοικία','многоквартирный дом'],['το ασανσέρ','лифт'],['το ενοίκιο','арендная плата'],['τα κοινόχρηστα','общедомовые расходы'],['ο ενοικιαστής','арендатор'],['επιπλωμένος','меблированный'],['η ηλεκτρική συσκευή','электроприбор'],['η ντουλάπα','шкаф'],['το κλιματιστικό','кондиционер'],['ο ηλιακός θερμοσίφωνας','солнечный водонагреватель'],['η εγγύηση','залог'],['η προκαταβολή','предоплата'],['το συμβόλαιο','договор']]},
+doctor:{c:'#1f9d93',ico:'🩺🤒💊',
+sc:[[0,'🤒','Жалобы: горло, кашель, температура'],[4,'😩','Ломит тело, усталость'],[6,'🩺','Осмотр: горло и лёгкие'],[7,'🦠','Диагноз: вирус, антибиотик не нужен'],[9,'💊','Лечение: питьё, отдых, сироп'],[11,'🏠','Два дня дома и справка'],[13,'👋','Если не пройдёт, прийти снова']],
+kw:[['ο πονόλαιμος','боль в горле'],['ο βήχας','кашель'],['ο πυρετός','температура, жар'],['το αντιπυρετικό','жаропонижающее'],['ο πονοκέφαλος','головная боль'],['κουρασμένος','усталый'],['ο λαιμός','горло, шея'],['η ανάσα','вдох, дыхание'],['τα πνευμόνια','лёгкие'],['η ίωση','вирусная инфекция'],['η αντιβίωση','антибиотик'],['τα υγρά','жидкости'],['ξεκουράζομαι','отдыхать'],['το σιρόπι','сироп'],['το πιστοποιητικό ασθενείας','справка о болезни']]},
+troodos:{c:'#4f83e6',ico:'🏔️❄️🚗',
+sc:[[0,'📅','Планы на субботу'],[2,'❄️','Идея: в Троодос, обещают снег'],[4,'⏰','Во сколько выезжать'],[6,'🚗','Машина и цепи'],[7,'🍖','Обед в таверне в Платрес'],[9,'🥾','Позвать Андреаса'],[10,'🧤','Тёплая одежда и перчатки']],
+kw:[['κανονίζω','договариваться, планировать'],['συγκεκριμένος','конкретный'],['η εκδρομή','поездка, экскурсия'],['χιονίζει','идёт снег'],['το χιόνι','снег'],['ξεκινάω','отправляться, начинать'],['αποφεύγω','избегать'],['η κίνηση','пробки, движение'],['οι αλυσίδες','цепи'],['η ταβέρνα','таверна'],['το κλέφτικο','клефтико (томлёная баранина)'],['η πεζοπορία','пеший поход'],['τα ζεστά ρούχα','тёплая одежда'],['τα γάντια','перчатки'],['το κρεμμύδι','лук']]},
+shop:{c:'#d9772b',ico:'🧥🧾🛍️',
+sc:[[0,'🧥','Хочу вернуть куртку'],[2,'😬','Тесна в плечах, молния заедает'],[3,'🧾','Чек и этикетки на месте'],[5,'🔁','Обмен или деньги назад'],[7,'📦','На складе: только чёрная L'],[8,'🚪','Примерка'],[10,'🛍️','Беру чёрную, доплаты нет']],
+kw:[['το μπουφάν','куртка'],['επιστρέφω','возвращать'],['φοράω','надевать, носить'],['στενός','узкий, тесный'],['ο ώμος','плечо'],['το φερμουάρ','молния (застёжка)'],['η απόδειξη','чек'],['η ετικέτα','этикетка'],['αλλάζω','менять'],['το νούμερο','размер'],['η αποθήκη','склад'],['δοκιμάζω','примерять, пробовать'],['το δοκιμαστήριο','примерочная'],['η τιμή','цена'],['η σακούλα','пакет']]},
+interview:{c:'#5a5fc7',ico:'💼🤝📄',
+sc:[[0,'👤','Расскажите о себе'],[2,'📈','Почему меняете работу'],[4,'🗣️','Откуда греческий'],[6,'⏳','Задержка в проекте: что делать'],[8,'🪞','Слабая сторона'],[10,'💶','Зарплатные ожидания'],[12,'❓','Вопрос к компании: удалёнка'],[14,'🤝','Гибрид и прощание']],
+kw:[['η συνέντευξη','собеседование, интервью'],['ο μηχανικός λογισμικού','инженер-программист'],['η εμπειρία','опыт'],['αναπτύσσω','разрабатывать, развивать'],['η θέση','должность, место'],['η ευθύνη','ответственность'],['συντονίζω','координировать'],['το βιογραφικό','резюме'],['συνεννοούμαι','объясняться, находить общий язык'],['η καθυστέρηση','задержка'],['χειρίζομαι','справляться, управлять (ситуацией)'],['η ειλικρίνεια','честность'],['η εμπιστοσύνη','доверие'],['το χρονοδιάγραμμα','график, сроки'],['η προτεραιότητα','приоритет'],['το αδύνατο σημείο','слабое место'],['αναθέτω','поручать'],['η απαίτηση','требование'],['ο μισθός','зарплата'],['μικτά','до вычета налогов (брутто)']]},
+remote:{c:'#7a5cc2',ico:'🏠💻🏢',
+sc:[[0,'🏢','Новость: четыре дня в офисе'],[1,'🤷','Петрос не против, София возмущена'],[3,'👥','Команда потеряла контакт'],[4,'🗓️','Идея: встреча раз в неделю'],[5,'☕','Лучшие идеи рождаются за кофе'],[6,'🔊','Шум в открытом офисе'],[7,'💬','Поговорить с директором'],[10,'📝','Предложение: 2 дня дома, 3 в офисе']],
+kw:[['η τηλεργασία','удалённая работа'],['ειλικρινής','честный, откровенный'],['συγκεντρώνομαι','сосредотачиваться'],['απαράδεκτος','неприемлемый'],['η επαφή','контакт'],['ο συνάδελφος','коллега'],['η οργάνωση','организация'],['υποχρεωτικός','обязательный'],['η παρουσία','присутствие'],['η βιντεοκλήση','видеозвонок'],['ο θόρυβος','шум'],['εξαντλημένος','измотанный'],['η διευθύντρια','директор (женщина)'],['η εξαίρεση','исключение'],['αφοσιωμένος','преданный (делу)'],['το επιχείρημα','аргумент'],['τα στοιχεία','данные, факты'],['η πρόταση','предложение']]},
+water:{c:'#1f9bc4',ico:'💧🏜️🚿',
+sc:[[0,'📻','Эфир: водохранилища почти пусты'],[1,'🌡️','Засухи всё чаще'],[2,'🚱','Будут ли отключения воды'],[3,'🌊','Опреснение выручает'],[4,'⚡','Цена опреснения: энергия'],[6,'🚿','Что может каждый'],[8,'🏛️','Что должно государство'],[10,'🌤️','Сдержанный оптимизм']],
+kw:[['η λειψυδρία','нехватка воды'],['το φράγμα','плотина, водохранилище'],['το απόθεμα','запас'],['ανησυχητικός','тревожный'],['η ξηρασία','засуха'],['η κλιματική αλλαγή','изменение климата'],['η διακοπή νερού','отключение воды'],['το πόσιμο νερό','питьевая вода'],['η αφαλάτωση','опреснение'],['καταναλώνω','потреблять'],['τα καύσιμα','топливо'],['οι ανανεώσιμες πηγές ενέργειας','возобновляемые источники энергии'],['η διαρροή','утечка'],['ποτίζω','поливать'],['το νοικοκυριό','домохозяйство'],['η απώλεια','потеря'],['το δίκτυο','сеть'],['η γεωργία','сельское хозяйство'],['αισιόδοξος','оптимистичный'],['η βούληση','воля']]},
+internet:{c:'#c2502f',ico:'📞📶🛠️',
+sc:[[0,'☎️','Третий звонок за неделю'],[2,'🔢','Номер счёта и «только не роутер»'],[4,'🛠️','Авария в районе'],[5,'💻','Пропущены две встречи'],[6,'🧰','Визит техника завтра после четырёх'],[8,'📶','Бесплатный мобильный интернет'],[9,'💳','Перерасчёт счёта'],[11,'🔖','Номер обращения']],
+kw:[['η εξυπηρέτηση πελατών','служба поддержки клиентов'],['το παράπονο','жалоба'],['λειτουργώ','работать, функционировать'],['η ταλαιπωρία','неудобства, мучения'],['ο λογαριασμός','счёт'],['η επανεκκίνηση','перезагрузка'],['το αίτημα','заявка, запрос'],['η βλάβη','поломка, авария'],['ο τεχνικός','техник'],['αναστατωμένος','расстроенный, взволнованный'],['η σύνδεση','подключение, связь'],['η διαθεσιμότητα','наличие (свободного времени)'],['δωρεάν','бесплатно'],['τα δεδομένα','данные (мобильный трафик)'],['η υπηρεσία','услуга'],['η πίστωση','зачисление на счёт, кредит'],['η επιβεβαίωση','подтверждение'],['οριστικά','окончательно']]},
+firstday:{c:'#e0962a',ico:'⏰☕🖥️',
+sc:[[0,'⏰','Проснулась до будильника, волнуюсь'],[1,'☕','Быстрый кофе и новая рубашка'],[2,'🚗','Пробка: в офисе в 9:05'],[4,'😊','Христина встречает и всё показывает'],[6,'🤯','Коллеги и море информации'],[7,'🍽️','Обед всем вместе'],[8,'📋','Первое задание'],[9,'😴','«Лучше, чем ожидала»']],
+kw:[['το ξυπνητήρι','будильник'],['το άγχος','волнение, стресс'],['το πουκάμισο','рубашка'],['η κίνηση','пробки, движение'],['χαμογελαστός','улыбчивый'],['πλησιάζω','подходить, приближаться'],['αγχώνομαι','волноваться, нервничать'],['το τμήμα','отдел'],['η καφετιέρα','кофеварка'],['ο συνάδελφος','коллега'],['η πληροφορία','информация'],['ο προϊστάμενος','начальник'],['η εργασία','задание, работа'],['ελέγχω','проверять'],['παραδίδω','сдавать, передавать']]},
+flaounes:{c:'#c98a1b',ico:'👵🥟🔥',
+sc:[[0,'👵','Перед Пасхой вся семья у бабушки'],[2,'🌅','Бабушка с пяти утра делает тесто'],[3,'🧀','На столе сыр, яйца, изюм, мята, кунжут'],[4,'👐','У каждого своя работа'],[5,'🥟','«Плотнее, а то раскроются!»'],[6,'🔥','Печь во дворе, запах на всю деревню'],[7,'💛','«В следующем году испечёшь ты»'],[9,'🔗','Из поколения в поколение']],
+kw:[['το Πάσχα','Пасха'],['μαζεύομαι','собираться (вместе)'],['το χωριό','деревня'],['η φλαούνα','флауна (пасхальный пирог с сыром)'],['παραδοσιακός','традиционный'],['η ζύμη','тесто'],['η υπομονή','терпение'],['τριμμένος','тёртый'],['η σταφίδα','изюм'],['ο δυόσμος','мята'],['το σουσάμι','кунжут'],['ανακατεύω','перемешивать'],['η γέμιση','начинка'],['το φύλλο','пласт теста, лист'],['διπλώνω','складывать, сворачивать'],['σφιχτά','туго, плотно'],['ψήνω','печь, жарить'],['ο φούρνος','печь, духовка'],['η αυλή','двор'],['συγκινώ','трогать, волновать'],['η γενιά','поколение']]},
+wallet:{c:'#3d9a5e',ico:'🚌👛📞',
+sc:[[0,'🚌','Автобус Никосия — Ларнака'],[1,'📰','Сосед: пожилой господин с газетой'],[2,'📱','Всю дорогу в телефоне'],[3,'😱','На остановке: кошелька нет'],[5,'🏃','Автобус ушёл, карты заблокированы'],[7,'📞','Вечером звонок с незнакомого номера'],[9,'👛','Всё на месте, ни евро не пропало'],[10,'🙏','«Так поступил бы каждый»']],
+kw:[['το πορτοφόλι','кошелёк'],['το λεωφορείο','автобус'],['ηλικιωμένος','пожилой'],['η εφημερίδα','газета'],['η διαδρομή','поездка, маршрут'],['προσέχω','обращать внимание, быть внимательным'],['η στάση','остановка'],['η τσέπη','карман'],['η ταυτότητα','удостоверение личности'],['παραδίδω','сдавать, передавать'],['απογοητευμένος','разочарованный'],['μπλοκάρω','блокировать'],['άγνωστος','незнакомый'],['η θέση','место, сиденье'],['λείπω','отсутствовать, не хватать'],['αρνούμαι','отказываться']]},
+whygreek:{c:'#b8477d',ico:'📚🗣️🔑',
+sc:[[0,'✈️','Переезд: «греческий не понадобится»'],[2,'🐠','Жизнь как в аквариуме'],[3,'☕','В кофейне сижу как зритель'],[4,'📚','Курсы для начинающих'],[5,'🐟','Попросил «рыбу» вместо «хлеба»'],[6,'🙂','Достаточно стараться'],[7,'🎓','Экзамен A2, новости и сериалы'],[8,'🗣️','Самое трудное: устная речь'],[10,'🔑','Язык как ключ']],
+kw:[['μετακομίζω','переезжать'],['ισχύει','действует, это верно'],['η γυάλα','аквариум, стеклянный колпак'],['συμμετέχω','участвовать'],['το καφενείο','кофейня'],['η γειτονιά','район, соседство'],['σιωπηλός','молчаливый'],['ο θεατής','зритель'],['γράφομαι','записываться'],['ο αρχάριος','начинающий'],['η δοκιμασία','испытание'],['η κατάληξη','окончание'],['το γένος','род'],['ντρέπομαι','стесняться, стыдиться'],['η τσιπούρα','дорада'],['η στάση','отношение, позиция'],['διαφωνώ','спорить, не соглашаться'],['το πρωτάθλημα','чемпионат'],['ο προφορικός λόγος','устная речь'],['εξαφανίζομαι','исчезать'],['το εργαλείο','инструмент'],['το κλειδί','ключ']]},
+nophone:{c:'#5f7385',ico:'📵📖🔔',
+sc:[[0,'📰','Статья: сто раз в день'],[1,'🧪','Эксперимент: неделя без смартфона'],[2,'😰','День первый: рука ищет карман'],[3,'🗺️','Заблудился и не оплатил парковку'],[4,'👀','С третьего дня: наблюдаю и думаю'],[5,'📖','Книга и крепкий сон'],[6,'💬','Реакция друзей'],[7,'🔔','300 уведомлений, ничего важного'],[8,'⚖️','Вывод: пользоваться осознанно']],
+kw:[['το κινητό','мобильный телефон'],['το άρθρο','статья'],['ο μέσος άνθρωπος','средний человек'],['το πείραμα','эксперимент'],['η κλήση','звонок'],['παράξενος','странный'],['η δυσκολία','трудность'],['ο χάρτης','карта'],['η εφαρμογή','приложение'],['η ουρά','очередь'],['παρατηρώ','наблюдать'],['η οθόνη','экран'],['η αντίδραση','реакция'],['θυμώνω','сердиться'],['ζηλεύω','завидовать, ревновать'],['η ειδοποίηση','уведомление'],['ο εχθρός','враг'],['συνειδητά','осознанно'],['απενεργοποιώ','отключать'],['το συμπέρασμα','вывод'],['επιτρέπω','позволять']]},
+fisherman:{c:'#1b86a8',ico:'🎣⛵🐟',
+sc:[[0,'🌅','50 лет в море, выход до рассвета'],[1,'⛵','Порт раньше и теперь'],[2,'🐟','Рыбы меньше, топливо дороже'],[4,'⚓','Не может и дня на суше'],[5,'💡','Идея сына: брать туристов'],[6,'😠','«Я не клоун!» Но согласился'],[7,'🎣','Туристы забрасывают сети и едят рыбу'],[9,'😏','Ворчит с хитрой улыбкой']],
+kw:[['ο ψαράς','рыбак'],['ξημερώνει','рассветает'],['η βάρκα','лодка'],['το λιμάνι','порт, гавань'],['το καΐκι','каик, рыбацкое судно'],['το σκάφος','судно, катер'],['λιγοστεύω','уменьшаться, редеть'],['το πετρέλαιο','дизельное топливо, нефть'],['τα παρατάω','бросать (дело), сдаваться'],['το ξενοδοχείο','гостиница'],['η στεριά','суша'],['σπουδάζω','учиться (в вузе)'],['ο ντόπιος','местный житель'],['το δίχτυ','сеть (рыболовная)'],['πετυχαίνω','удаваться, добиваться успеха'],['ο επισκέπτης','посетитель, гость'],['η σχάρα','решётка, гриль'],['αυθεντικός','подлинный'],['γκρινιάζω','ворчать'],['πονηρός','хитрый']]}
+};
+TEXTS.forEach(t=>Object.assign(t,EXTRA[t.id]||{}));
 </script>
 <script>
 {
@@ -393,7 +465,7 @@ const $=s=>document.querySelector(s);
 const app=$('#app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='mila-v1';
-const S={lvl:'all',kind:'all',rate:0.9,trans:'tap',voice:'',gap:1.5,reps:1,prog:{},deck:[]};
+const S={lvl:'all',kind:'all',kwOpen:true,kwHide:false,rate:0.9,trans:'tap',voice:'',gap:1.5,reps:1,prog:{},deck:[]};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const pad=n=>String(n).padStart(2,'0');
@@ -437,7 +509,7 @@ function home(){
  const chip=(k,v,l)=>`<button class="chip${S[k]===v?' on':''}" data-act="f" data-k="${k}" data-v="${v}">${l}</button>`;
  app.innerHTML=`
  <h1>Тренируйте устный греческий</h1>
- <p class="sub">${TEXTS.length} текстов уровня B1–B2 с переводом и озвучкой. Каждый текст проходится в 4–5 шагов: от слушания до свободной речи.</p>
+ <p class="sub">${TEXTS.length} текстов уровня B1–B2 с переводом, озвучкой, сюжетом в картинках и ключевыми словами. Каждый текст проходится в 4–5 шагов: от слушания до свободной речи.</p>
  <div class="today">
   <a href="#review"><b>Повторение фраз: ${due().length}</b><small>${S.deck.length?`всего в колоде ${S.deck.length}, на сегодня ${due().length}`:'Фразы добавляются из шага «Говорить»'}</small></a>
   <a href="#method"><b>Как заниматься</b><small>Метод и устройство приложения</small></a>
@@ -445,10 +517,10 @@ function home(){
  </div>
  <div class="row">${chip('lvl','all','Все уровни')}${chip('lvl','B1','B1')}${chip('lvl','B2','B2')}</div>
  <div class="row" style="margin:8px 0 14px">${chip('kind','all','Всё')}${chip('kind','d','Диалоги')}${chip('kind','s','Рассказы')}</div>
- <div class="grid">${list.map(t=>`<a class="card" href="#t-${t.id}">
+ <div class="grid">${list.map(t=>`<a class="card" href="#t-${t.id}"><div class="cv" style="--c:${t.c}" aria-hidden="true">${t.ico}</div><div class="bd">
   <div class="row"><span class="tag ${t.lvl==='B2'?'b2':''}">${t.lvl}</span><small style="color:var(--mute)">${t.kind==='d'?'Диалог':'Рассказ'} · ${esc(t.topic)}</small></div>
-  <div class="el" lang="el">${esc(t.el)}</div><div class="ru">${esc(t.ru)}</div>
-  <div class="dots">${modesFor(t).map(m=>`<i class="${S.prog[t.id]&&S.prog[t.id][m]?'d':''}">${MODES[m].split(' ')[0]}</i>`).join('')}</div></a>`).join('')||'<p class="empty">Нет текстов с такими фильтрами.</p>'}</div>`;
+  <div class="el" lang="el">${esc(t.el)}</div><div class="ru">${esc(t.ru)}</div><div class="cnt">${t.kw.length} слов · ${t.sc.length} картинок</div>
+  <div class="dots">${modesFor(t).map(m=>`<i class="${S.prog[t.id]&&S.prog[t.id][m]?'d':''}">${MODES[m].split(' ')[0]}</i>`).join('')}</div></div></a>`).join('')||'<p class="empty">Нет текстов с такими фильтрами.</p>'}</div>`;
  $('#player').hidden=true;
 }
 
@@ -457,8 +529,9 @@ function method(){
  app.innerHTML=`<a class="back" href="#home">← Все тексты</a>
  <div class="prose"><h1>Как заниматься</h1>
  <p>Понимать текст и говорить — разные навыки. После A2 и года с преподавателем вы, скорее всего, понимаете больше, чем можете сказать: слова «есть на бумаге», но не всплывают в разговоре. Приложение тренирует именно это: быстрое извлечение готовых фраз и их произнесение вслух.</p>
- <h2>Пять шагов на каждый текст (15–25 минут)</h2>
+ <h2>Шаги на каждый текст (15–25 минут)</h2>
  <ol>
+ <li><b>Сначала картинки и слова.</b> Перед текстом посмотрите «Сюжет в картинках» и список ключевых слов: так вы заранее знаете, о чём пойдёт речь, а картинки потом помогают вспомнить порядок событий.</li>
  <li><b>Слушать.</b> Сначала с переводом, второй раз — скрыв его. Цель: понять всё и привыкнуть к звучанию.</li>
  <li><b>Повторять за диктором (shadowing).</b> После каждой фразы пауза — повторите вслух, копируя ритм, ударения и интонацию. Это ставит произношение и темп речи.</li>
  <li><b>Сыграть роль</b> (в диалогах). Собеседник говорит сам, а вы произносите свои реплики по русской подсказке. Тренирует реакцию в живом разговоре.</li>
@@ -479,7 +552,7 @@ function method(){
  <li>Одна страница без сервера: тексты, перевод и упражнения встроены в неё.</li>
  <li>Озвучка — голосом синтеза речи вашего устройства (греческий, el-GR). Если голоса нет, приложение подскажет, как его установить.</li>
  <li>Прогресс и колода фраз хранятся в этом браузере на этом устройстве.</li>
- <li>У каждого текста: реплики с переводом, ключевые фразы, задание для говорения и вопросы для обсуждения.</li>
+ <li>У каждого текста: обложка, сюжет в картинках, ключевые слова с переводом, реплики с переводом, ключевые фразы, задание для говорения и вопросы для обсуждения.</li>
  </ul></div>`;
  $('#player').hidden=true;
 }
@@ -499,6 +572,13 @@ function settingsHtml(){
  <label>Голос <select id="voice">${voiceOpts()}</select></label></div>
  <div class="warn" id="nov" ${voices.length?'hidden':''}>Греческий голос не найден, озвучка может звучать с акцентом или молчать. Лучшие голоса: в браузере Edge (Microsoft Athina / Nestoras Online). Windows: Параметры → Время и язык → Речь → Добавить голоса → Ελληνικά. macOS: Настройки → Универсальный доступ → Устная речь → Системный голос → Управлять голосами → Greek (Melina). На iPhone и Android греческий голос обычно уже есть.</div>`;
 }
+const scEnd=(t,k)=>k+1<t.sc.length?t.sc[k+1][0]:t.lines.length;
+const scRange=(t,k)=>{const a=t.sc[k][0]+1,b=scEnd(t,k);const w=t.kind==='d'?'реплик':'фраз';return a===b?w+'а '+a:w+'и '+a+'–'+b};
+function stripHtml(t){return `<h2><span class="e" aria-hidden="true">🖼️</span>Сюжет в картинках</h2><div class="strip" style="--c:${t.c}">${t.sc.map(([i,e,ru],k)=>`<button class="sc" style="--c:${t.c}" data-act="scene" data-i="${i}"><span class="e" aria-hidden="true">${e}</span><span class="n">${k+1}. ${scRange(t,k)}</span><span class="t">${esc(ru)}</span></button>`).join('')}</div>`}
+function kwHtml(t){const inDeck=el=>S.deck.some(c=>c.el===el);
+ return `<details class="panel${S.kwHide?' kwhide':''}" id="kwd" ${S.kwOpen?'open':''}><summary><span class="e" aria-hidden="true">🔤</span>&nbsp;Ключевые слова (${t.kw.length})</summary>
+ <div class="kwg">${t.kw.map(([el,ru],k)=>`<div class="kw"><button class="pl" data-act="saykw" data-k="${k}" aria-label="Прослушать слово">▶</button><div><div class="el" lang="el">${esc(el)}</div><div class="ru">${esc(ru)}</div></div><button class="add${inDeck(el)?' in':''}" data-act="addkw" data-k="${k}" aria-label="Добавить слово в колоду повторения" title="В колоду повторения">${inDeck(el)?'✓':'+'}</button></div>`).join('')}</div>
+ <div class="row" style="margin-top:12px"><button class="btn ghost sm" data-act="kwhide">${S.kwHide?'Показать перевод':'Проверить себя: скрыть перевод'}</button><button class="btn ghost sm" data-act="addallkw">Все слова в повторение</button></div></details>`}
 function lineHtml(t,l,i){
  const [sp,el,ru]=l;const mine=cur.mode==='role'&&sp===cur.me;
  const hid=(cur.mode==='tr'||mine)&&!cur.shown.has(i);
@@ -510,7 +590,8 @@ function lineHtml(t,l,i){
  if(cur.mode==='role'&&mine&&i===cur.i&&playing){
   ctl=`<div class="ctl"><span class="say">Ваша реплика: скажите вслух по-гречески.</span>${cur.shown.has(i)?'':`<button class="btn sm" data-act="reveal" data-i="${i}">Показать и послушать</button>`}<button class="btn sm sun" data-act="go">Дальше ▸</button></div>`}
  const g=cur.mode==='tr'&&cur.score[i]?`<span class="mark ${cur.score[i]}">${{ok:'✓ получилось',mid:'≈ почти',no:'✗ повторить'}[cur.score[i]]}</span>`:'';
- return `<div class="${cls}" data-i="${i}">${sp?`<div class="who">${esc(t.sp[sp])}${mine?' · вы':''}</div>`:''}
+ const sk=t.sc.findIndex(x=>x[0]===i);const scn=sk>=0?`<div class="scn" style="--c:${t.c}"><span class="e" aria-hidden="true">${t.sc[sk][1]}</span><span>${esc(t.sc[sk][2])}</span></div>`:'';
+ return `${scn}<div class="${cls}" data-i="${i}">${sp?`<div class="who">${esc(t.sp[sp])}${mine?' · вы':''}</div>`:''}
  <div><p class="el" lang="el">${esc(el)}</p><p class="ru">${esc(ru)}</p>${g}</div>
  <button class="pl" data-act="one" data-i="${i}" aria-label="Прослушать реплику">▶</button>${ctl}<span class="gap"></span></div>`;
 }
@@ -519,14 +600,16 @@ function renderText(){
  let body='';
  if(cur.mode==='speak')body=speakHtml(t);
  else{
+  if(cur.mode==='listen'||cur.mode==='shadow')body+=stripHtml(t)+kwHtml(t);
   if(cur.mode==='role')body+=`<div class="row" style="margin-bottom:10px"><span style="color:var(--mute)">Ваша роль:</span>${Object.entries(t.sp).map(([k,n])=>`<button class="chip${cur.me===k?' on':''}" data-act="me" data-v="${k}">${esc(n)}</button>`).join('')}</div>`;
   if(cur.mode==='tr'&&cur.stage===2){const c=k=>cur.score.filter(x=>x===k).length;
    body+=`<div class="panel res"><b>Итог:</b> получилось ${c('ok')}, почти ${c('mid')}, не получилось ${c('no')} из ${t.lines.length}. ${c('no')+c('mid')?'Повторите отмеченные фразы ещё раз или пройдите текст заново завтра.':'Отлично! Переходите к шагу «Говорить».'}<div class="row" style="margin-top:10px"><button class="btn" data-act="trreset">Пройти заново</button>${c('no')+c('mid')?'<button class="btn ghost" data-act="trweak">Только трудные</button>':''}</div></div>`}
   body+=`<div class="lines ${cur.mode==='tr'?'':'tr-'+S.trans}">${t.lines.map((l,i)=>(cur.mode==='tr'&&cur.tq.length&&!cur.tq.includes(i))?'':lineHtml(t,l,i)).join('')}</div>`;
  }
  app.innerHTML=`<a class="back" href="#home">← Все тексты</a>
- <div class="row"><span class="tag ${t.lvl==='B2'?'b2':''}">${t.lvl}</span><small style="color:var(--mute)">${t.kind==='d'?'Диалог':'Рассказ'} · ${esc(t.topic)}</small></div>
- <h1 lang="el">${esc(t.el)}</h1><p class="sub">${esc(t.ru)}</p>
+ <div class="cov" style="--c:${t.c}"><div class="art" aria-hidden="true">${t.ico}</div>
+ <div class="row"><span class="tag ${t.lvl==='B2'?'b2':''}">${t.lvl}</span><small>${t.kind==='d'?'Диалог':'Рассказ'} · ${esc(t.topic)}</small></div>
+ <h1 lang="el">${esc(t.el)}</h1><p class="sub">${esc(t.ru)}</p></div>
  <div class="modes" role="tablist">${ms.map((m,k)=>`<button class="chip${cur.mode===m?' on':''}" role="tab" aria-selected="${cur.mode===m}" data-act="mode" data-v="${m}">${k+1}. ${MODES[m]}${S.prog[t.id]&&S.prog[t.id][m]?' ✓':''}</button>`).join('')}</div>
  <p class="hint">${HINT[cur.mode]}</p>${settingsHtml()}${body}`;
  $('#player').hidden=!['listen','shadow','role'].includes(cur.mode);
@@ -561,11 +644,13 @@ async function playFrom(i){
 let tmr=null;
 function speakHtml(t){
  const inDeck=el=>S.deck.some(c=>c.el===el);
- return `<h2>Ключевые фразы</h2><div class="panel">${t.ph.map(([el,ru],k)=>`<div class="ph"><button class="pl" data-act="sayph" data-k="${k}" aria-label="Прослушать">▶</button><div><div class="el" lang="el">${esc(el)}</div><div class="ru">${esc(ru)}</div></div><button class="add${inDeck(el)?' in':''}" data-act="add" data-k="${k}">${inDeck(el)?'✓ в колоде':'+ в колоду'}</button></div>`).join('')}
+ return `${kwHtml(t)}<h2>Ключевые фразы</h2><div class="panel">${t.ph.map(([el,ru],k)=>`<div class="ph"><button class="pl" data-act="sayph" data-k="${k}" aria-label="Прослушать">▶</button><div><div class="el" lang="el">${esc(el)}</div><div class="ru">${esc(ru)}</div></div><button class="add${inDeck(el)?' in':''}" data-act="add" data-k="${k}">${inDeck(el)?'✓ в колоде':'+ в колоду'}</button></div>`).join('')}
  <div class="row" style="margin-top:10px"><button class="btn ghost sm" data-act="addall">Добавить все в повторение</button></div></div>
  <h2>Задание для говорения</h2><div class="panel"><p style="margin-top:0">${esc(t.task)}</p>
  <p class="hint">Постарайтесь использовать фразы выше. Говорите без остановки до конца таймера; если не знаете слово — опишите его другими словами.</p>
  <div class="timer" id="tm">0:00</div><div class="row"><button class="btn" data-act="tm" data-s="60">1 минута</button><button class="btn" data-act="tm" data-s="120">2 минуты</button><button class="btn ghost" data-act="tmstop">Стоп</button></div></div>
+ <h2><span class="e" aria-hidden="true">🖼️</span>Пересказ по картинкам</h2><p class="hint">Расскажите ${t.kind==='d'?'содержание диалога':'историю'} по-гречески, глядя только на картинки. На каждую картинку 1–2 предложения. Нажмите на картинку, чтобы услышать её часть текста.</p>
+ <div class="strip">${t.sc.map(([i,e,ru],k)=>`<button class="sc" style="--c:${t.c}" data-act="scsay" data-k="${k}"><span class="e" aria-hidden="true">${e}</span><span class="n">${k+1}</span><span class="t">${esc(ru)}</span></button>`).join('')}</div>
  <h2>Вопросы для обсуждения</h2><div class="panel tr-tap">${t.q.map(([el,ru],k)=>`<div class="ph"><button class="pl" data-act="sayq" data-k="${k}" aria-label="Прослушать вопрос">▶</button><div><div class="el" lang="el">${esc(el)}</div><div class="ru">${esc(ru)}</div></div><span></span></div>`).join('')}
  <p class="hint">Ответьте на каждый вопрос вслух 3–5 предложениями: мнение, причина, пример. Перевод открывается нажатием.</p></div>`;
 }
@@ -604,7 +689,7 @@ document.addEventListener('change',e=>{const id=e.target.id;
  else if(id==='reps'){S.reps=+e.target.value;save()}
  else if(id==='voice'){S.voice=e.target.value;save()}});
 document.addEventListener('click',e=>{
- const ru=e.target.closest('.tr-tap .ru');if(ru){ru.classList.toggle('on');return}
+ const ru=e.target.closest('.tr-tap .ru,.kwhide .kw .ru');if(ru){ru.classList.toggle('on');return}
  const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;const t=cur.id&&T(cur.id);
  if(a==='none'){e.preventDefault();return}
  if(a==='f'){S[b.dataset.k]=b.dataset.v;save();home()}
@@ -622,7 +707,13 @@ document.addEventListener('click',e=>{
  else if(a==='sayph'){say(t.ph[+b.dataset.k][0])}
  else if(a==='sayq'){say(t.q[+b.dataset.k][0])}
  else if(a==='add'){const [el,ru]=t.ph[+b.dataset.k];addCard(el,ru);b.classList.add('in');b.textContent='✓ в колоде'}
- else if(a==='addall'){t.ph.forEach(([el,ru])=>addCard(el,ru));document.querySelectorAll('.add').forEach(x=>{x.classList.add('in');x.textContent='✓ в колоде'})}
+ else if(a==='addall'){t.ph.forEach(([el,ru])=>addCard(el,ru));b.closest('.panel').querySelectorAll('.add').forEach(x=>{x.classList.add('in');x.textContent='✓ в колоде'})}
+ else if(a==='saykw'){say(t.kw[+b.dataset.k][0])}
+ else if(a==='addkw'){const [el,ru]=t.kw[+b.dataset.k];addCard(el,ru);b.classList.add('in');b.textContent='✓'}
+ else if(a==='addallkw'){t.kw.forEach(([el,ru])=>addCard(el,ru));b.closest('.panel').querySelectorAll('.add').forEach(x=>{x.classList.add('in');x.textContent='✓'})}
+ else if(a==='kwhide'){S.kwHide=!S.kwHide;save();const d=$('#kwd');d.classList.toggle('kwhide',S.kwHide);d.querySelectorAll('.ru.on').forEach(x=>x.classList.remove('on'));b.textContent=S.kwHide?'Показать перевод':'Проверить себя: скрыть перевод'}
+ else if(a==='scene'){const i=+b.dataset.i;if(playing){stop();cur.i=i;playFrom(i)}else{cur.i=i;setActive(i);updPlayer()}}
+ else if(a==='scsay'){const k=+b.dataset.k;stop();const tok=run;(async()=>{for(let i=t.sc[k][0];i<scEnd(t,k);i++){await say(t.lines[i][1]);if(tok!==run)return;await wait(300);if(tok!==run)return}})()}
  else if(a==='tm'){startTimer(+b.dataset.s)}
  else if(a==='tmstop'){clearInterval(tmr)}
  else if(a==='rshow'){rshow=true;review();const c=S.deck.find(x=>x.el===rq[0]);if(c)say(c.el)}
@@ -633,6 +724,7 @@ document.addEventListener('click',e=>{
  else if(a==='dsay'){say(S.deck[+b.dataset.k].el)}
  else if(a==='del'){const el=S.deck[+b.dataset.k].el;S.deck.splice(+b.dataset.k,1);rq=rq.filter(x=>x!==el);save();review()}
 });
+document.addEventListener('toggle',e=>{if(e.target.id==='kwd'){S.kwOpen=e.target.open;save()}},true);
 document.addEventListener('keydown',e=>{if(!cur.id||!location.hash.startsWith('#t-')||/SELECT|INPUT|TEXTAREA/.test(e.target.tagName))return;
  if(e.key===' '&&['listen','shadow','role'].includes(cur.mode)){e.preventDefault();if(nextRes){const r=nextRes;nextRes=null;r()}else $('#pbtn').click()}});
 route();
