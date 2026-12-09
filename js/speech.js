@@ -17,43 +17,68 @@ function micAllowedByPolicy() {
 export const available = () => !!Rec && !blocked && window.isSecureContext !== false && micAllowedByPolicy();
 export const listening = () => !!active;
 
-/* Прерывает распознавание; обещание из listen() вернёт то, что успело распознаться. */
-export function abort() { if (active) { try { active.abort(); } catch (e) {} active = null; } }
-/* Просит закончить: браузер отдаст финальный результат. */
-export function finish() { if (active) { try { active.stop(); } catch (e) {} } }
+/* Запись не обрывается на паузах: распознаватель перезапускается, пока ученик не нажмёт «Готово»
+   или не замолчит надолго. На Android continuous-режим дублирует результаты, там короткие сессии подряд. */
+const CONT = !/Android/i.test(navigator.userAgent);
+const SILENCE_AFTER = 5000;  // тишина после сказанного, мс
+const SILENCE_START = 12000; // если ничего не сказано
+const MAX_LEN = 60000;
 
-/* Слушает одну фразу. onInterim(text) вызывается с промежуточным текстом.
+/* Прерывает распознавание; обещание из listen() вернёт то, что успело распознаться. */
+export function abort() { if (active) active.abort(); }
+/* «Готово»: дождаться последнего куска и вернуть результат. */
+export function finish() { if (active) active.finish(); }
+
+/* Слушает реплику. onInterim(text) вызывается с текущим текстом.
    Возвращает {alts: [варианты], error: null | 'denied' | 'nospeech' | 'network' | 'other'}. */
 export function listen(onInterim) {
   abort();
   return new Promise(res => {
-    let r;
-    try { r = new Rec(); } catch (e) { blocked = true; res({alts: [], error: 'other'}); return; }
-    r.lang = 'el-GR'; r.interimResults = true; r.maxAlternatives = 5; r.continuous = false;
-    active = r;
-    let alts = [], err = null, done = false;
-    const fin = () => { if (done) return; done = true; if (active === r) active = null; res({alts, error: alts.length ? null : (err || 'nospeech')}); };
-    r.onresult = e => {
-      const fin = [], tmp = [];
-      for (let i = 0; i < e.results.length; i++) {
-        const x = e.results[i];
-        if (x.isFinal) fin.push(Array.from(x).map(a => a.transcript)); else tmp.push(x[0].transcript);
-      }
-      if (fin.length) {
-        /* Соединяем финальные куски: первый вариант каждого куска плюс альтернативы последнего. */
-        const head = fin.slice(0, -1).map(a => a[0]).join(' ');
-        alts = fin[fin.length - 1].map(a => (head + ' ' + a).trim());
-      }
-      if (onInterim) onInterim([...fin.map(a => a[0]), ...tmp].join(' ').trim());
+    const chunks = [];      // готовые куски прошлых сессий: массивы вариантов
+    let sess = [], interim = '', r = null, err = null, stopping = false, done = false;
+    const t0 = Date.now(); let last = t0;
+    const text = () => [...chunks, ...sess].map(a => a[0]).concat(interim ? [interim] : []).join(' ').replace(/\s+/g, ' ').trim();
+    const heard = () => chunks.length + sess.length > 0 || !!interim;
+    const resolve = () => {
+      if (done) return; done = true; clearInterval(tick); active = null;
+      const all = [...chunks, ...sess];
+      if (!all.length && interim) all.push([interim]);
+      const head = all.slice(0, -1).map(a => a[0]).join(' ');
+      const alts = all.length ? all[all.length - 1].map(a => (head + ' ' + a).replace(/\s+/g, ' ').trim()) : [];
+      res({alts, error: alts.length ? null : (err || 'nospeech')});
     };
-    r.onerror = e => {
-      if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture') { blocked = true; err = 'denied'; }
-      else if (e.error === 'no-speech' || e.error === 'aborted') err = 'nospeech';
-      else if (e.error === 'network') err = 'network';
-      else err = 'other';
+    const start = () => {
+      try { r = new Rec(); } catch (e) { blocked = true; err = 'other'; resolve(); return; }
+      r.lang = 'el-GR'; r.interimResults = true; r.maxAlternatives = 5; r.continuous = CONT;
+      sess = []; interim = '';
+      r.onresult = e => {
+        const f = [], tmp = [];
+        for (let i = 0; i < e.results.length; i++) {
+          const x = e.results[i];
+          if (x.isFinal) f.push(Array.from(x).map(a => a.transcript.trim()).filter(Boolean)); else tmp.push(x[0].transcript);
+        }
+        sess = f.filter(a => a.length); interim = tmp.join(' ').trim(); last = Date.now();
+        if (onInterim) onInterim(text());
+      };
+      r.onerror = e => {
+        if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture') { blocked = true; err = 'denied'; stopping = true; }
+        else if (e.error === 'network') { err = 'network'; stopping = true; }
+        else if (e.error !== 'no-speech' && e.error !== 'aborted') { err = 'other'; stopping = true; }
+      };
+      r.onend = () => {
+        /* Недоговорённый промежуточный текст тоже сохраняем: при перезапуске он бы потерялся. */
+        chunks.push(...sess); if (interim) chunks.push([interim]); sess = []; interim = '';
+        if (stopping) resolve(); else setTimeout(() => { if (!done) start(); }, 120);
+      };
+      try { r.start(); } catch (e) { err = 'other'; resolve(); }
     };
-    r.onend = fin;
-    try { r.start(); } catch (e) { err = 'other'; fin(); }
+    const end = () => { if (stopping) return; stopping = true; try { r.stop(); } catch (e) { resolve(); } setTimeout(resolve, 2500); };
+    const tick = setInterval(() => {
+      const now = Date.now();
+      if (now - t0 > MAX_LEN || now - last > (heard() ? SILENCE_AFTER : SILENCE_START)) end();
+    }, 250);
+    active = {finish: end, abort: () => { stopping = true; try { r.abort(); } catch (e) {} resolve(); }};
+    start();
   });
 }
 
