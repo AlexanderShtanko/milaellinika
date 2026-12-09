@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- У врача. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-window" transform="translate(96 14)"/>
+  <g transform="translate(150 30) scale(1.3)"><path d="M-3 -9 h6 v6 h6 v6 h-6 v6 h-6 v-6 h-6 v-6 h6z" fill="var(--a-red)"/></g>
+  <use href="#l-plant" transform="translate(222 84)"/>
+  <g transform="translate(40 64)" style="--top:#ffffff;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-glasses"/><use href="#l-hair-short"/><use href="#l-stetho" transform="translate(0 26) scale(0.55)"/></g>
+  <use href="#l-bottle" transform="translate(92 84)"/>
+  <use href="#l-pill" transform="translate(112 80) rotate(-20) scale(1.2)"/>
+  <use href="#l-thermo" transform="translate(130 74) rotate(20)"/>
+  <g transform="translate(194 64)" style="--top:#f28fb0;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-sick"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-window" transform="translate(16 14)"/>
+  <g transform="translate(60 64)" style="--top:#f28fb0;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-sick"/><use href="#l-hair-long"/><use href="#l-thermo" transform="translate(7 8) rotate(-60) scale(0.55)"/></g>
+  <use href="#l-mask-cough" transform="translate(80 62)"/>
+  <text x="110" y="40" font-size="12" font-weight="800" fill="var(--a-red)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">38,5°</text>
+  <use href="#l-sweat" transform="translate(74 52)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-bed" transform="translate(20 54) scale(1.3)"/>
+  <g transform="translate(126 64)" style="--top:#f28fb0;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-sleep"/><use href="#l-hair-long"/></g>
+  <use href="#l-zzz" transform="translate(142 42)"/>
+  <use href="#l-sweat" transform="translate(112 52)"/>
+  <use href="#l-sweat" transform="translate(140 58)"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(80 24) scale(0.9)"><path d="M-3 -9 h6 v6 h6 v6 h-6 v6 h-6 v-6 h-6 v-6 h6z" fill="var(--a-red)"/></g>
+  <g transform="translate(40 64)" style="--top:#ffffff;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-glasses"/><use href="#l-hair-short"/><use href="#l-stetho" transform="translate(0 26) scale(0.55)"/><use href="#l-hand" transform="translate(20 14)"/></g>
+  <path d="M60 78 Q80 70 98 74" fill="none" stroke-width="1.8"/>
+  <use href="#l-stetho" transform="translate(100 74) scale(0.5)"/>
+  <g transform="translate(122 64)" style="--top:#f28fb0;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-virus" transform="translate(80 42) scale(2)"/>
+  <use href="#l-pill" transform="translate(124 30) scale(1.3)"/>
+  <use href="#l-sign-no" transform="translate(124 30) scale(0.9)"/>
+  <g transform="translate(34 64)" style="--top:#ffffff;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-glasses"/><use href="#l-hair-short"/><use href="#l-stetho" transform="translate(0 26) scale(0.55)"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-bed" transform="translate(8 54) scale(1.1)"/>
+  <use href="#l-glass" transform="translate(96 82) scale(1.1)"/>
+  <use href="#l-bottle" transform="translate(116 84)"/>
+  <use href="#l-pill" transform="translate(136 80)"/>
+  <use href="#l-table" transform="translate(88 82) scale(0.9)"/>
+  <g transform="translate(60 64)" style="--top:#f28fb0;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <use href="#l-heart" transform="translate(142 40) scale(0.8)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-house" transform="translate(40 86) scale(1.6)"/>
+  <use href="#l-calendar" transform="translate(96 38) scale(1.3)"/>
+  <text x="96" y="47" font-size="11" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">2</text>
+  <use href="#l-paper" transform="translate(132 60) scale(1.3)"/>
+  <g transform="translate(132 56) scale(0.45)"><path d="M-3 -9 h6 v6 h6 v6 h-6 v6 h-6 v-6 h-6 v-6 h6z" fill="var(--a-red)"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-door" transform="translate(18 34)"/>
+  <g transform="translate(80 64)" style="--top:#ffffff;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-glasses"/><use href="#l-hair-short"/><use href="#l-stetho" transform="translate(0 26) scale(0.55)"/><use href="#l-bust-wave"/></g>
+  <use href="#l-calendar" transform="translate(132 40)"/>
+  <path d="M132 46 a6 6 0 1 1 -6 -6" fill="none" stroke="var(--a-blue)" stroke-width="1.6"/>
+  <path d="M124 40 l2 2 l2 -3" fill="none" stroke="var(--a-blue)" stroke-width="1.4"/>
+</symbol>
+</svg>

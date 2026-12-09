@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Бабушкины флаунес. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-house" transform="translate(40 86) scale(1.3)"/>
+  <use href="#l-oven" transform="translate(120 90) scale(1.2)"/>
+  <use href="#l-smoke" transform="translate(120 46) scale(0.8)"/>
+  <use href="#l-fire" transform="translate(150 86) scale(0.7)"/>
+  <g transform="translate(200 64)" style="--top:#3d6b9a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-glasses"/><use href="#l-hair-bun"/></g>
+  <use href="#l-flaouna" transform="translate(90 86) scale(0.8)"/>
+  <use href="#l-flaouna" transform="translate(66 90) scale(0.6)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-house" transform="translate(40 82) scale(1.4)"/>
+  <use href="#l-church" transform="translate(128 70) scale(0.8)"/>
+  <g transform="translate(80 64) scale(0.7)" style="--top:#3d6b9a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-glasses"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(56 74) scale(0.6)" style="--top:#f28fb0;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <g transform="translate(106 74) scale(0.6)" style="--top:#c2502f;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+  <g transform="translate(140 86)"><path d="M0 -6.5 A5 6.5 0 1 1 0 6.5 A5 6.5 0 1 1 0 -6.5Z" fill="var(--a-red)"/></g>
+  <g transform="translate(150 88) scale(0.8)"><path d="M0 -6.5 A5 6.5 0 1 1 0 6.5 A5 6.5 0 1 1 0 -6.5Z" fill="var(--a-red)"/></g>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-window" transform="translate(16 14)"/>
+  <use href="#l-sunrise" transform="translate(36 40) scale(0.5)"/>
+  <text x="108" y="26" font-size="10" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">5:00</text>
+  <use href="#l-dough" transform="translate(86 72) scale(1.1)"/>
+  <use href="#l-rollingpin" transform="translate(86 82)"/>
+  <g transform="translate(132 64)" style="--top:#3d6b9a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-glasses"/><use href="#l-hair-bun"/></g>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-table" transform="translate(20 70) scale(2)"/>
+  <use href="#l-cheese" transform="translate(40 62)"/>
+  <use href="#l-egg" transform="translate(64 63)"/>
+  <use href="#l-egg" transform="translate(74 64)"/>
+  <use href="#l-bowl" transform="translate(96 64)" style="--food:#6b3f2a"/>
+  <use href="#l-mint" transform="translate(124 60)"/>
+  <g transform="translate(34 40) scale(2)"><path d="M0 0 h1 M3 1 h1 M6 0 h1 M2 3 h1 M5 3 h1" fill="none" stroke="var(--a-sand2)" stroke-width="1.4"/></g>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-table" transform="translate(20 74) scale(2)"/>
+  <g transform="translate(30 66) scale(0.8)" style="--top:#f28fb0;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <g transform="translate(130 66) scale(0.8)" style="--top:#c2502f;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+  <g transform="translate(80 60) scale(0.8)" style="--top:#3d6b9a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-glasses"/><use href="#l-hair-bun"/></g>
+  <use href="#l-dough" transform="translate(60 78) scale(0.6)"/>
+  <use href="#l-flaouna" transform="translate(102 74) scale(0.5)"/>
+  <use href="#l-egg" transform="translate(80 76) scale(0.7)"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-flaouna" transform="translate(60 54) scale(2.2)"/>
+  <g transform="translate(130 64)" style="--top:#3d6b9a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-glasses"/><use href="#l-hair-bun"/></g>
+  <use href="#l-bubble-r" transform="translate(120 28) scale(0.8)"/>
+  <text x="120" y="31" font-size="11" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">!</text>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-house" transform="translate(30 84)"/>
+  <use href="#l-house" transform="translate(60 80) scale(0.8)" style="--roof:#3b7dd8"/>
+  <use href="#l-oven" transform="translate(108 88) scale(1.3)"/>
+  <use href="#l-smoke" transform="translate(108 36)"/>
+  <use href="#l-fire" transform="translate(140 84) scale(0.7)"/>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-window" transform="translate(66 12)"/>
+  <g transform="translate(40 64)" style="--top:#3d6b9a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-glasses"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(120 64)" style="--top:#f28fb0;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <use href="#l-heart" transform="translate(80 50) scale(0.8)"/>
+  <use href="#l-flaouna" transform="translate(80 80) scale(0.7)"/>
+</symbol>
+<symbol id="s8" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(28 64) scale(0.85)" style="--top:#3d6b9a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-glasses"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(80 64) scale(0.85)" style="--top:#c2502f;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+  <g transform="translate(132 66) scale(0.75)" style="--top:#f28fb0;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <path d="M48 50 q6 -8 12 0 M100 50 q6 -8 12 0" fill="none" stroke="var(--a-red)" stroke-width="1.6"/>
+  <use href="#l-flaouna" transform="translate(80 28) scale(0.8)"/>
+</symbol>
+</svg>

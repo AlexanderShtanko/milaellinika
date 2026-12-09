@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- В автосервисе. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-office"/>
+  <rect x="0" y="0" width="240" height="10" fill="var(--a-metal)" stroke="none"/>
+  <use href="#l-car" transform="translate(120 90) scale(1.6)" style="--carc:#a8553a"/>
+  <use href="#l-tire" transform="translate(30 78) scale(1.1)"/>
+  <use href="#l-wrench" transform="translate(60 30)"/>
+  <g transform="translate(212 64)" style="--top:#3a4a60;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-moustache"/><use href="#l-hair-short"/></g>
+  <use href="#l-toolbox" transform="translate(40 94) scale(0.8)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <rect x="0" y="0" width="240" height="10" fill="var(--a-metal)" stroke="none"/>
+  <use href="#l-car" transform="translate(60 90) scale(1.4)" style="--carc:#a8553a"/>
+  <g transform="translate(132 64)" style="--top:#a8553a;--hair:#d9b26a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <rect x="0" y="0" width="240" height="10" fill="var(--a-metal)" stroke="none"/>
+  <use href="#l-car" transform="translate(60 90) scale(1.2)" style="--carc:#a8553a"/>
+  <use href="#l-speaker" transform="translate(60 40)"/>
+  <g transform="translate(132 64)" style="--top:#a8553a;--hair:#d9b26a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/></g>
+  <text x="96" y="40" font-size="7" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">κρρρ</text>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <rect x="0" y="0" width="240" height="10" fill="var(--a-metal)" stroke="none"/>
+  <use href="#l-car" transform="translate(80 90) scale(1.4)" style="--carc:#a8553a"/>
+  <g transform="translate(126 28)" style="--top:#3a4a60;--hair:#2c211b"><use href="#l-body"/><use href="#l-arms-down"/><use href="#l-face-neutral"/><use href="#l-moustache"/><use href="#l-hair-short"/></g>
+  <use href="#l-wrench" transform="translate(150 56) scale(0.8)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <rect x="0" y="0" width="240" height="10" fill="var(--a-metal)" stroke="none"/>
+  <use href="#l-tire" transform="translate(50 60) scale(2)"/>
+  <use href="#l-arrow-down" transform="translate(90 40)"/>
+  <g transform="translate(132 64)" style="--top:#3a4a60;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-moustache"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <rect x="0" y="0" width="240" height="10" fill="var(--a-metal)" stroke="none"/>
+  <use href="#l-paper" transform="translate(50 46) scale(1.5)"/>
+  <text x="80" y="44" font-size="9" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">1.</text>
+  <use href="#l-euro" transform="translate(110 40) scale(1.4)"/>
+  <g transform="translate(134 76) scale(0.7)" style="--top:#a8553a;--hair:#d9b26a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <rect x="0" y="0" width="240" height="10" fill="var(--a-metal)" stroke="none"/>
+  <use href="#l-lamp-warn" transform="translate(70 44) scale(1.8)"/>
+  <use href="#l-question" transform="translate(110 32) scale(0.8)"/>
+  <g transform="translate(132 70) scale(0.8)" style="--top:#a8553a;--hair:#d9b26a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <rect x="0" y="0" width="240" height="10" fill="var(--a-metal)" stroke="none"/>
+  <use href="#l-clock" transform="translate(60 40) scale(1.4)"/>
+  <text x="60" y="72" font-size="10" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">17:00</text>
+  <g transform="translate(132 64)" style="--top:#3a4a60;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-moustache"/><use href="#l-hair-short"/><use href="#l-key" transform="translate(-16 22) scale(0.8)"/></g>
+</symbol>
+</svg>

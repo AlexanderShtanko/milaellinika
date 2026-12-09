@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Нарды дяди Андреаса. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-tavern" transform="translate(120 80) scale(1.6)"/>
+  <use href="#l-tavli" transform="translate(70 82)"/>
+  <use href="#l-cup" transform="translate(110 90) scale(0.8)"/>
+  <g transform="translate(36 64)" style="--top:#5f7385;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-moustache"/><use href="#l-glasses"/><use href="#l-hair-side"/></g>
+  <g transform="translate(204 64)" style="--top:#8a5a34;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-tavern" transform="translate(70 80) scale(1.4)"/>
+  <text x="70" y="46" font-size="7" font-weight="700" fill="#fff" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">ΚΑΦΕΝΕΙΟ</text>
+  <use href="#l-cup" transform="translate(132 70) scale(1.4)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-table" transform="translate(50 78)"/>
+  <use href="#l-cup" transform="translate(64 78) scale(0.8)"/>
+  <g transform="translate(30 64)" style="--top:#5f7385;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-moustache"/><use href="#l-glasses"/><use href="#l-hair-side"/></g>
+  <g transform="translate(126 64)" style="--top:#8a5a34;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+  <use href="#l-handshake" transform="translate(80 40) scale(0.6)"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-tavli" transform="translate(80 66) scale(1.6)"/>
+  <use href="#l-dice" transform="translate(70 40) scale(1.2)"/>
+  <use href="#l-dice" transform="translate(86 36) scale(1.2)"/>
+  <g transform="translate(24 70) scale(0.8)" style="--top:#5f7385;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-moustache"/><use href="#l-glasses"/><use href="#l-hair-side"/></g>
+  <g transform="translate(140 70) scale(0.8)" style="--top:#8a5a34;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-window" transform="translate(60 10)"/>
+  <use href="#l-sunrise" transform="translate(80 30) scale(0.5)"/>
+  <use href="#l-calendar" transform="translate(36 40) scale(1.1)"/>
+  <use href="#l-cup" transform="translate(120 80)"/>
+  <use href="#l-tavli" transform="translate(90 84) scale(0.7)"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-think" transform="translate(90 30) scale(1.8)"/>
+  <use href="#l-boat" transform="translate(80 32) scale(0.45)"/>
+  <use href="#l-house" transform="translate(100 38) scale(0.4)"/>
+  <g transform="translate(36 64)" style="--top:#5f7385;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-moustache"/><use href="#l-glasses"/><use href="#l-hair-side"/></g>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-tavli" transform="translate(60 78)"/>
+  <use href="#l-trophy" transform="translate(100 34) scale(1.2)"/>
+  <g transform="translate(130 64)" style="--top:#8a5a34;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-short"/></g>
+  <g transform="translate(24 70) scale(0.7)" style="--top:#5f7385;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-moustache"/><use href="#l-glasses"/><use href="#l-hair-side"/></g>
+  <use href="#l-sparkle" transform="translate(116 20)"/>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-heart" transform="translate(80 30)"/>
+  <use href="#l-cup" transform="translate(80 80) scale(0.9)"/>
+  <g transform="translate(32 64)" style="--top:#5f7385;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-moustache"/><use href="#l-glasses"/><use href="#l-hair-side"/></g>
+  <g transform="translate(128 64)" style="--top:#8a5a34;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-short"/></g>
+</symbol>
+</svg>

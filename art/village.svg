@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Из города в деревню. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-mountains" transform="translate(120 50) scale(1.8)"/>
+  <use href="#l-house" transform="translate(60 86) scale(1.2)"/>
+  <use href="#l-church" transform="translate(150 86) scale(0.9)"/>
+  <use href="#l-house" transform="translate(200 88)" style="--roof:#a8553a"/>
+  <use href="#l-grapes" transform="translate(30 70) scale(1.1)"/>
+  <use href="#l-tree" transform="translate(110 88) scale(0.9)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-city" transform="translate(60 80) scale(1.2)"/>
+  <use href="#l-car" transform="translate(120 92) scale(0.9)"/>
+  <g transform="translate(140 84) scale(0.5)" style="--top:#7a8f3a;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-long"/></g>
+  <use href="#l-think" transform="translate(100 24) scale(0.8)"/>
+  <use href="#l-mountains" transform="translate(100 28) scale(0.2)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-mountains" transform="translate(80 46) scale(1.6)"/>
+  <use href="#l-house" transform="translate(40 86)"/>
+  <use href="#l-house" transform="translate(70 82) scale(0.9)" style="--roof:#a8553a"/>
+  <use href="#l-church" transform="translate(110 84) scale(0.8)"/>
+  <use href="#l-pine" transform="translate(140 82) scale(0.7)"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-house" transform="translate(30 82)"/>
+  <g transform="translate(80 68) scale(0.8)" style="--top:#5f4a3a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(120 68) scale(0.8)" style="--top:#5f7385;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-moustache"/><use href="#l-hair-side"/></g>
+  <use href="#l-bubble" transform="translate(100 30) scale(0.7)"/>
+  <text x="100" y="31" font-size="7" font-weight="700" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">Ααα!</text>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <path d="M0 50 H160" fill="none" stroke="var(--a-wood2)" stroke-width="2"/>
+  <use href="#l-grapes" transform="translate(30 44)"/>
+  <use href="#l-grapes" transform="translate(70 44) scale(1.1)"/>
+  <use href="#l-grapes" transform="translate(110 44)"/>
+  <g transform="translate(130 70) scale(0.8)" style="--top:#7a8f3a;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <use href="#l-box" transform="translate(50 86)"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-night"/>
+  <path d="M0 20 Q40 30 80 20 T160 20" fill="none" stroke="var(--a-yellow)" stroke-width="1.6"/>
+  <g><use href="#l-sparkle" transform="translate(10 24) scale(0.5)"/><use href="#l-sparkle" transform="translate(30 22) scale(0.5)"/><use href="#l-sparkle" transform="translate(50 26) scale(0.5)"/><use href="#l-sparkle" transform="translate(70 24) scale(0.5)"/><use href="#l-sparkle" transform="translate(90 22) scale(0.5)"/><use href="#l-sparkle" transform="translate(110 26) scale(0.5)"/><use href="#l-sparkle" transform="translate(130 24) scale(0.5)"/><use href="#l-sparkle" transform="translate(150 22) scale(0.5)"/></g>
+  <use href="#l-table" transform="translate(30 78) scale(1.6)"/>
+  <use href="#l-plate" transform="translate(60 78) scale(0.8)"/>
+  <use href="#l-notes" transform="translate(120 50)"/>
+  <g transform="translate(40 70) scale(0.6)" style="--top:#7a8f3a;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <g transform="translate(120 72) scale(0.6)" style="--top:#5f4a3a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-bun"/></g>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-sky)" stroke="none"/>
+  <path d="M0 70 Q40 56 80 66 T160 62 V100 H0Z" fill="var(--a-snow)"/>
+  <use href="#l-house" transform="translate(60 80)"/>
+  <use href="#l-snow" transform="translate(30 20)"/>
+  <use href="#l-snow" transform="translate(110 30)"/>
+  <use href="#l-snow" transform="translate(140 14)"/>
+  <g transform="translate(126 70) scale(0.7)" style="--top:#7a8f3a;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-long"/><use href="#l-scarf"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-house" transform="translate(30 82)"/>
+  <g transform="translate(70 64) scale(0.9)" style="--top:#5f4a3a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(124 64) scale(0.9)" style="--top:#7a8f3a;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <use href="#l-bubble" transform="translate(96 24) scale(0.7)"/>
+  <text x="96" y="25" font-size="7" font-weight="700" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">Έλα!</text>
+</symbol>
+<symbol id="s8" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-sunrise" transform="translate(80 60) scale(1.2)"/>
+  <use href="#l-mountains" transform="translate(80 70)"/>
+  <g transform="translate(130 64)" style="--top:#7a8f3a;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+</symbol>
+</svg>

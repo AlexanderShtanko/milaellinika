@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Совещание о дедлайне. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-office"/>
+  <use href="#l-whiteboard" transform="translate(120 40) scale(1.3)"/>
+  <use href="#l-calendar" transform="translate(106 36) scale(0.5)"/>
+  <use href="#l-scales" transform="translate(132 40) scale(0.5)"/>
+  <use href="#l-table" transform="translate(40 80) scale(2.7)"/>
+  <g transform="translate(40 64)" style="--top:#6b5bb5;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-long"/></g>
+  <g transform="translate(200 64)" style="--top:#4caf6e;--hair:#d9b26a"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-glasses"/><use href="#l-hair-short"/></g>
+  <use href="#l-laptop" transform="translate(120 80) scale(0.8)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <use href="#l-whiteboard" transform="translate(80 36) scale(1.3)"/>
+  <use href="#l-calendar" transform="translate(80 34) scale(0.8)"/>
+  <g transform="translate(30 64)" style="--top:#6b5bb5;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-long"/></g>
+  <g transform="translate(132 64)" style="--top:#4caf6e;--hair:#d9b26a"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-glasses"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <use href="#l-laptop" transform="translate(60 70) scale(1.4)"/>
+  <use href="#l-bug" transform="translate(60 44) scale(0.9)"/>
+  <use href="#l-bug" transform="translate(96 30) scale(0.7)"/>
+  <use href="#l-bug" transform="translate(110 50) scale(0.6)"/>
+  <g transform="translate(136 64)" style="--top:#4caf6e;--hair:#d9b26a"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-glasses"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <use href="#l-scales" transform="translate(80 54) scale(2)"/>
+  <use href="#l-calendar" transform="translate(52 52) scale(0.7)"/>
+  <use href="#l-paper" transform="translate(108 54) scale(0.6)"/>
+  <g transform="translate(140 82) scale(0.6)" style="--top:#4caf6e;--hair:#d9b26a"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-glasses"/><use href="#l-hair-short"/></g>
+  <g transform="translate(20 82) scale(0.6)" style="--top:#6b5bb5;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <g transform="translate(60 64)" style="--top:#6b5bb5;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/><use href="#l-hand" transform="translate(10 12)"/></g>
+  <use href="#l-think" transform="translate(104 26)"/>
+  <text x="104" y="26" font-size="10" font-weight="700" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">?</text>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <g transform="translate(30 70) scale(0.75)" style="--top:#f08a33;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-curly"/></g>
+  <g transform="translate(64 70) scale(0.75)" style="--top:#e0533d;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+  <use href="#l-question" transform="translate(100 34) scale(0.7)"/>
+  <g transform="translate(130 64)" style="--top:#4caf6e;--hair:#d9b26a"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-glasses"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <use href="#l-envelope" transform="translate(50 40) scale(1.4)"/>
+  <use href="#l-paper" transform="translate(90 44)"/>
+  <use href="#l-sticky" transform="translate(120 30) scale(1.3)"/>
+  <use href="#l-sticky" transform="translate(130 44) scale(1.3)" style="--sticky:#86c6ef"/>
+  <g transform="translate(140 82) scale(0.5)" style="--top:#6b5bb5;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <use href="#l-whiteboard" transform="translate(80 36) scale(1.3)"/>
+  <use href="#l-check" transform="translate(96 40) scale(0.8)"/>
+  <g transform="translate(30 64)" style="--top:#6b5bb5;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <g transform="translate(132 64)" style="--top:#4caf6e;--hair:#d9b26a"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-glasses"/><use href="#l-hair-short"/></g>
+</symbol>
+</svg>

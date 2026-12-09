@@ -3,7 +3,8 @@
 import { $, app, esc } from './util.js';
 import { S, save } from './store.js';
 import { initTheme, toggleTheme } from './theme.js';
-import { loadContent } from './content.js';
+import { loadContent, TEXTS } from './content.js';
+import { loadArt } from './art.js';
 import { initVoices, stop } from './player.js';
 import * as homeView from './views/home.js';
 import * as textView from './views/text.js';
@@ -45,6 +46,7 @@ async function boot() {
     app.innerHTML = `<div class="warn"><b>Не удалось загрузить тексты.</b><br>${esc(e.message)}<br>Если вы открыли index.html прямо с диска, запустите в папке проекта локальный сервер <code>python3 -m http.server</code> и откройте <code>http://localhost:8000</code>.</div>`;
     return;
   }
+  await loadArt(TEXTS.map(t => t.id)).catch(e => console.warn(e));
   addEventListener('hashchange', route);
   route();
 }

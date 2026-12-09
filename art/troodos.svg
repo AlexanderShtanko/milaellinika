@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Поездка в Троодос. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-mountains" transform="translate(120 54) scale(1.9)"/>
+  <use href="#l-pine" transform="translate(40 82)"/>
+  <use href="#l-pine" transform="translate(60 86) scale(0.8)"/>
+  <use href="#l-pine" transform="translate(200 84)"/>
+  <use href="#l-pine" transform="translate(222 88) scale(0.7)"/>
+  <use href="#l-snow" transform="translate(30 20)"/><use href="#l-snow" transform="translate(90 12) scale(0.8)"/><use href="#l-snow" transform="translate(170 18)"/><use href="#l-snow" transform="translate(210 30) scale(0.8)"/><use href="#l-snow" transform="translate(140 34) scale(0.7)"/>
+  <use href="#l-car" transform="translate(128 92) scale(1.1)" style="--carc:#e0533d"/>
+  <use href="#l-chains" transform="translate(128 94) scale(0.6)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-window" transform="translate(64 12)"/>
+  <use href="#l-calendar" transform="translate(80 52) scale(1.4)"/>
+  <text x="80" y="61" font-size="8" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">Σάβ</text>
+  <g transform="translate(30 64)" style="--top:#4caf6e;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-curly"/></g>
+  <g transform="translate(132 64)" style="--top:#e0533d;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-think" transform="translate(58 30) scale(1.7)"/>
+  <use href="#l-mountains" transform="translate(58 28) scale(0.4)"/>
+  <use href="#l-snow" transform="translate(48 20) scale(0.6)"/><use href="#l-snow" transform="translate(68 22) scale(0.6)"/>
+  <g transform="translate(112 64)" style="--top:#e0533d;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <use href="#l-sparkle" transform="translate(140 30)"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-alarm" transform="translate(80 38) scale(1.4)"/>
+  <text x="80" y="70" font-size="11" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">7:30</text>
+  <g transform="translate(30 64)" style="--top:#4caf6e;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-curly"/></g>
+  <g transform="translate(132 64)" style="--top:#e0533d;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-mountains" transform="translate(120 70)"/>
+  <use href="#l-car" transform="translate(70 88) scale(1.3)" style="--carc:#e0533d"/>
+  <use href="#l-chains" transform="translate(120 84)"/>
+  <g transform="translate(132 28) scale(0.7)" style="--top:#4caf6e;--hair:#2c211b"><use href="#l-body"/><use href="#l-arms-down"/><use href="#l-face-smile"/><use href="#l-hair-curly"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-tavern" transform="translate(60 74) scale(1.1)"/>
+  <use href="#l-table" transform="translate(92 76) scale(0.9)"/>
+  <use href="#l-grill" transform="translate(116 74) scale(0.9)"/>
+  <use href="#l-glass" transform="translate(104 76) scale(0.7)"/>
+  <use href="#l-pine" transform="translate(140 80) scale(0.7)"/>
+  <use href="#l-sun" transform="translate(130 18)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-window" transform="translate(70 12)"/>
+  <g transform="translate(34 64)" style="--top:#4caf6e;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-curly"/><use href="#l-phone" transform="translate(12 1) scale(0.8)"/><use href="#l-hand" transform="translate(12 8)"/></g>
+  <use href="#l-bubble-r" transform="translate(94 42) scale(1.1)"/>
+  <g transform="translate(94 40) scale(0.38)" style="--top:#f08a33;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-short"/></g>
+  <g transform="translate(134 64)" style="--top:#e0533d;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-snow" transform="translate(20 20)"/><use href="#l-snow" transform="translate(60 12) scale(0.8)"/><use href="#l-snow" transform="translate(100 26) scale(0.9)"/><use href="#l-snow" transform="translate(140 14)"/>
+  <g transform="translate(48 64)" style="--top:#e0533d;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/><use href="#l-scarf"/></g>
+  <use href="#l-gloves" transform="translate(104 72) scale(1.1)"/>
+  <use href="#l-jacket" transform="translate(136 60) scale(0.8)" style="--jacket:#3b7dd8"/>
+</symbol>
+</svg>
