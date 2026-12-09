@@ -4,23 +4,26 @@ import { $, app, esc, pad } from '../util.js';
 import { S, save, markDone, addCard, inDeck } from '../store.js';
 import { T, modesFor } from '../content.js';
 import { P, say, wait, stop, beep, voiceOpts, hasVoices, setOnStop } from '../player.js';
+import * as SR from '../speech.js';
 
 export const MODES={listen:'Слушать',shadow:'Повторять за диктором',role:'Сыграть роль',tr:'Перевод → речь',speak:'Говорить'};
 const HINT={
 listen:'Сначала послушайте с переводом, потом без него. Нажмите на перевод, чтобы открыть его. Кнопка ▶ у реплики проигрывает только её.',
 shadow:'Диктор говорит фразу, затем жёлтая полоса показывает паузу: повторите вслух с той же интонацией и темпом. Не смотрите в перевод.',
 role:'Выберите роль. Реплики собеседника звучат сами, на вашей — видите только русский смысл: скажите по-гречески вслух, затем откройте и сверьтесь.',
+roleMic:'Выберите роль. Реплики собеседника звучат сами, на вашей — видите только русский смысл. Нажмите 🎤 и скажите реплику по-гречески: приложение сравнит её с оригиналом и покажет, какие слова совпали.',
 tr:'Обратный перевод: видите русскую фразу, говорите её по-гречески вслух, открываете оригинал и честно оцениваете себя.',
 speak:'Главный этап: свободная речь. Повторите ключевые фразы, затем выполните задание под таймер и ответьте на вопросы. Говорите вслух, а не про себя.'};
 
 /* Состояние открытого текста: шаг, текущая реплика, роль, оценки и открытые фразы. */
-let cur={id:null,mode:'listen',i:0,me:'A',score:[],shown:new Set(),tq:[],stage:0};
+/* cur.sr — попытка распознавания на текущей реплике: {i, st:'listen'|'done', res, err}. */
+let cur={id:null,mode:'listen',i:0,me:'A',score:[],shown:new Set(),tq:[],stage:0,sr:null};
 export const isOpen=()=>!!cur.id;
 export const playerMode=()=>['listen','shadow','role'].includes(cur.mode);
 
 export function openText(id){
  const t=T(id);if(!t){location.hash='home';return}
- if(cur.id!==id){cur={id,mode:'listen',i:0,me:'A',score:[],shown:new Set(),tq:[],stage:0}}
+ if(cur.id!==id){cur={id,mode:'listen',i:0,me:'A',score:[],shown:new Set(),tq:[],stage:0,sr:null}}
  renderText();
 }
 function settingsHtml(){
@@ -48,12 +51,36 @@ function lineHtml(t,l,i){
   ctl=cur.shown.has(i)?`<div class="ctl"><span class="say">Как получилось?</span><button class="btn sm g-ok" data-act="grade" data-g="ok">Получилось</button><button class="btn sm sun" data-act="grade" data-g="mid">Почти</button><button class="btn sm g-no" data-act="grade" data-g="no">Не получилось</button></div>`
   :`<div class="ctl"><span class="say">Скажите это по-гречески вслух, затем откройте.</span><button class="btn sm" data-act="reveal" data-i="${i}">Показать и послушать</button></div>`}
  if(cur.mode==='role'&&mine&&i===cur.i&&P.playing){
-  ctl=`<div class="ctl"><span class="say">Ваша реплика: скажите вслух по-гречески.</span>${cur.shown.has(i)?'':`<button class="btn sm" data-act="reveal" data-i="${i}">Показать и послушать</button>`}<button class="btn sm sun" data-act="go">Дальше ▸</button></div>`}
+  ctl=roleCtl(i)}
  const g=cur.mode==='tr'&&cur.score[i]?`<span class="mark ${cur.score[i]}">${{ok:'✓ получилось',mid:'≈ почти',no:'✗ повторить'}[cur.score[i]]}</span>`:'';
  const sk=t.sc.findIndex(x=>x[0]===i);const scn=sk>=0?`<div class="scn" style="--c:${t.c}"><span class="e" aria-hidden="true">${t.sc[sk][1]}</span><span>${esc(t.sc[sk][2])}</span></div>`:'';
  return `${scn}<div class="${cls}" data-i="${i}">${sp?`<div class="who">${esc(t.sp[sp])}${mine?' · вы':''}</div>`:''}
- <div><p class="el" lang="el">${esc(el)}</p><p class="ru">${esc(ru)}</p>${g}</div>
+ <div><p class="el" lang="el">${srDone(i)?srWords(cur.sr.res):esc(el)}</p><p class="ru">${esc(ru)}</p>${g}</div>
  <button class="pl" data-act="one" data-i="${i}" aria-label="Прослушать реплику">▶</button>${ctl}<span class="gap"></span></div>`;
+}
+/* ---------- «Роль»: своя реплика с распознаванием речи или без него ---------- */
+const srDone=i=>cur.mode==='role'&&cur.sr&&cur.sr.i===i&&cur.sr.st==='done'&&cur.sr.res;
+const srWords=r=>r.words.map(([w,ok])=>`<span class="${ok?'w-ok':'w-no'}">${esc(w)}</span>`).join(' ');
+const SR_ERR={nospeech:'Ничего не расслышал. Нажмите 🎤 и говорите сразу после сигнала, чуть громче.',network:'Распознавание речи не отвечает (нужен интернет). Скажите реплику вслух и откройте её для сверки.',denied:'Микрофон недоступен: разрешите его для этого сайта в настройках браузера. Пока можно сверяться по-старому: скажите вслух и откройте реплику.',other:'Не удалось включить распознавание речи. Скажите реплику вслух и откройте её для сверки.'};
+function roleCtl(i){
+ const sr=cur.sr&&cur.sr.i===i?cur.sr:null;
+ const reveal=cur.shown.has(i)?'':`<button class="btn sm ghost" data-act="reveal" data-i="${i}">Показать и послушать</button>`;
+ const go=`<button class="btn sm sun" data-act="go">Дальше ▸</button>`;
+ if(sr&&sr.st==='listen')return `<div class="ctl"><span class="say"><span class="rec-dot" aria-hidden="true"></span> Слушаю… говорите по-гречески.</span><span class="live" id="srlive" lang="el" aria-live="polite"></span><button class="btn sm" data-act="srstop">■ Готово</button></div>`;
+ const mic=SR.available()?`<button class="btn sm" data-act="rec" data-i="${i}">🎤 ${sr?'Ещё раз':'Сказать'}</button>`:'';
+ if(sr&&sr.res){const p=Math.round(sr.res.score*100);const k=p>=85?'ok':p>=60?'mid':'no';
+  return `<div class="ctl srres"><span class="say"><span class="mark ${k}">${{ok:'✓ Отлично',mid:'≈ Почти',no:'✗ Попробуйте ещё'}[k]} · совпало ${p}%</span><br>Услышано: <span lang="el">«${esc(sr.res.heard)}»</span>. Зелёные слова прозвучали, красные — пропущены или сказаны иначе.</span>${mic}<button class="btn sm ghost" data-act="sayln" data-i="${i}">▶ Как правильно</button>${go}</div>`}
+ const err=sr&&sr.err?`<span class="say warn-t">${SR_ERR[sr.err]||SR_ERR.other}</span>`:'';
+ return `<div class="ctl">${err}<span class="say">Ваша реплика: скажите вслух по-гречески${mic?', нажав 🎤':''}.</span>${mic}${reveal}${go}</div>`;
+}
+async function recLine(i){
+ if(window.speechSynthesis)speechSynthesis.cancel();
+ const s={i,st:'listen'};cur.sr=s;renderText();setActive(i);status('Слушаю…');
+ const out=await SR.listen(txt=>{const e=$('#srlive');if(e)e.textContent=txt});
+ if(cur.sr!==s)return;
+ cur.sr=out.error?{i,st:'done',err:out.error}:{i,st:'done',res:SR.compare(tx().lines[i][1],out.alts)};
+ if(cur.sr.res)cur.shown.add(i);
+ renderText();setActive(i);status('Ваша очередь: скажите реплику вслух');
 }
 function renderText(){
  const t=T(cur.id);const ms=modesFor(t);if(!ms.includes(cur.mode))cur.mode='listen';
@@ -71,7 +98,7 @@ function renderText(){
  <div class="row"><span class="tag ${t.lvl==='B2'?'b2':''}">${t.lvl}</span><small>${t.kind==='d'?'Диалог':'Рассказ'} · ${esc(t.topic)}</small></div>
  <h1 lang="el">${esc(t.el)}</h1><p class="sub">${esc(t.ru)}</p></div>
  <div class="modes" role="tablist">${ms.map((m,k)=>`<button class="chip${cur.mode===m?' on':''}" role="tab" aria-selected="${cur.mode===m}" data-act="mode" data-v="${m}">${k+1}. ${MODES[m]}${S.prog[t.id]&&S.prog[t.id][m]?' ✓':''}</button>`).join('')}</div>
- <p class="hint">${HINT[cur.mode]}</p>${settingsHtml()}${body}`;
+ <p class="hint">${HINT[cur.mode==='role'&&SR.available()?'roleMic':cur.mode]}</p>${settingsHtml()}${body}`;
  $('#player').hidden=!['listen','shadow','role'].includes(cur.mode);
  updPlayer();
 }
@@ -117,8 +144,8 @@ function startTimer(sec){clearInterval(tmr);let left=sec;const el=$('#tm');const
  tmr=setInterval(()=>{left--;show();if(left<=0){clearInterval(tmr);beep();markDone(cur.id,'speak');const b=document.querySelector('[data-act="mode"][data-v="speak"]');if(b&&!b.textContent.includes('✓'))b.textContent+=' ✓'}},1000)}
 export const stopTimer=()=>clearInterval(tmr);
 /* «Дальше» в шаге «Роль»: отпускает паузу, в которой приложение ждёт реплику ученика. */
-export function advance(){if(P.nextRes){const r=P.nextRes;P.nextRes=null;r();return true}return false}
-setOnStop(updPlayer);
+export function advance(){SR.abort();cur.sr=null;if(P.nextRes){const r=P.nextRes;P.nextRes=null;r();return true}return false}
+setOnStop(()=>{SR.abort();cur.sr=null;updPlayer()});
 
 const tx=()=>T(cur.id);
 export const actions={
@@ -130,6 +157,9 @@ export const actions={
  next(){step(1)},
  reveal(b){const i=+b.dataset.i;cur.shown.add(i);renderText();setActive(i);say(tx().lines[i][1])},
  go(){advance()},
+ rec(b){recLine(+b.dataset.i)},
+ srstop(){SR.finish()},
+ sayln(b){say(tx().lines[+b.dataset.i][1])},
  grade(b){const t=tx();cur.score[cur.i]=b.dataset.g;const order=cur.tq.length?cur.tq:t.lines.map((_,k)=>k);const p=order.indexOf(cur.i);
   if(p+1<order.length){cur.i=order[p+1];renderText();setActive(cur.i)}else{cur.stage=2;cur.i=-1;markDone(t.id,'tr');renderText();window.scrollTo(0,0)}},
  trreset(){cur.i=0;cur.shown=new Set();cur.score=[];cur.stage=0;cur.tq=[];renderText()},

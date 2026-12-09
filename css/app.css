@@ -123,3 +123,10 @@ details.panel>summary{margin:-4px 0}details.panel[open]>summary{margin-bottom:6p
 h2 .e{margin-right:6px}
 @media(max-width:600px){.ln .el{font-size:18px}.player .main{min-width:0}.player .st{font-size:13px}.top svg{opacity:.45}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* «Роль»: распознавание речи */
+.w-ok{color:var(--ok);font-weight:600}.w-no{color:var(--no);text-decoration:underline wavy;text-underline-offset:4px}
+.ctl .live{flex-basis:100%;font-size:18px;min-height:1.4em;color:var(--ink)}
+.ctl .warn-t{color:light-dark(#9a6500,#ffcf6b)}
+.rec-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--no);vertical-align:middle;animation:recp 1s ease-in-out infinite}
+@keyframes recp{50%{opacity:.25}}
+@media (prefers-reduced-motion: reduce){.rec-dot{animation:none}}
