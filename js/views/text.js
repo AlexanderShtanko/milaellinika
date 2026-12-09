@@ -69,7 +69,7 @@ function roleCtl(i){
  const sr=cur.sr&&cur.sr.i===i?cur.sr:null;
  const reveal=cur.shown.has(i)?'':`<button class="btn sm ghost" data-act="reveal" data-i="${i}">Показать и послушать</button>`;
  const go=`<button class="btn sm sun" data-act="go">Дальше ▸</button>`;
- if(sr&&sr.st==='listen')return `<div class="ctl"><span class="say"><span class="rec-dot" aria-hidden="true"></span> Слушаю… говорите по-гречески.</span><span class="live" id="srlive" lang="el" aria-live="polite"></span><button class="btn sm" data-act="srstop">■ Готово</button></div>`;
+ if(sr&&sr.st==='listen')return `<div class="ctl"><span class="say"><span class="rec-dot" aria-hidden="true"></span> Слушаю… говорите по-гречески. Паузы не страшны: когда закончите, нажмите «Готово».</span><span class="live" id="srlive" lang="el" aria-live="polite"></span><button class="btn sm" data-act="srstop">■ Готово</button></div>`;
  const mic=SR.available()?`<button class="btn sm" data-act="rec" data-i="${i}">🎤 ${sr?'Ещё раз':'Сказать'}</button>`:'';
  if(sr&&sr.res){const p=Math.round(sr.res.score*100);const k=p>=85?'ok':p>=60?'mid':'no';
   return `<div class="ctl srres"><span class="say"><span class="mark ${k}">${{ok:'✓ Отлично',mid:'≈ Почти',no:'✗ Попробуйте ещё'}[k]} · совпало ${p}%</span><br>Услышано: <span lang="el">«${esc(sr.res.heard)}»</span>. Зелёные слова прозвучали, красные — пропущены или сказаны иначе.</span>${mic}<button class="btn sm ghost" data-act="sayln" data-i="${i}">▶ Как правильно</button>${go}</div>`}
