@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Жалоба в службу поддержки. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-window" transform="translate(150 12)"/>
+  <use href="#l-router" transform="translate(120 74) scale(1.2)"/>
+  <use href="#l-nowifi" transform="translate(120 44) scale(1.2)"/>
+  <g transform="translate(40 64)" style="--top:#f08a33;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-angry"/><use href="#l-hair-short"/><use href="#l-phone" transform="translate(12 1) scale(0.8)"/><use href="#l-hand" transform="translate(12 8)"/></g>
+  <g transform="translate(200 64)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/><use href="#l-headset" transform="scale(0.95)"/></g>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-calendar" transform="translate(92 40) scale(1.4)"/>
+  <text x="92" y="49" font-size="11" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">3</text>
+  <use href="#l-phone-ring" transform="translate(124 40)"/>
+  <g transform="translate(40 64)" style="--top:#f08a33;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-angry"/><use href="#l-hair-short"/><use href="#l-phone" transform="translate(12 1) scale(0.8)"/><use href="#l-hand" transform="translate(12 8)"/></g>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-gamepad" transform="translate(50 40) scale(1.2)"/>
+  <use href="#l-router" transform="translate(108 54) scale(1.1)"/>
+  <use href="#l-sign-no" transform="translate(108 50) scale(1.2)"/>
+  <g transform="translate(34 82) scale(0.6)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-long"/><use href="#l-headset" transform="scale(0.95)"/></g>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-house" transform="translate(40 84)"/>
+  <use href="#l-house" transform="translate(80 84)" style="--roof:#3b7dd8"/>
+  <use href="#l-house" transform="translate(120 84)"/>
+  <use href="#l-nowifi" transform="translate(80 20) scale(0.9)"/>
+  <use href="#l-tools" transform="translate(140 36)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-laptop" transform="translate(70 60) scale(1.4)"/>
+  <use href="#l-cross" transform="translate(70 42) scale(0.8)"/>
+  <use href="#l-calendar" transform="translate(30 40)"/>
+  <g transform="translate(130 64)" style="--top:#f08a33;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-van" transform="translate(60 82) scale(1.2)"/>
+  <use href="#l-toolbox" transform="translate(112 82) scale(0.8)"/>
+  <use href="#l-clock" transform="translate(126 30) scale(1.1)"/>
+  <text x="126" y="54" font-size="8" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">16:00</text>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-phone" transform="translate(70 46) scale(2)"/>
+  <use href="#l-signal" transform="translate(70 44) scale(0.8)"/>
+  <text x="108" y="50" font-size="13" font-weight="800" fill="var(--a-green)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">0 €</text>
+  <g transform="translate(140 82) scale(0.55)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/><use href="#l-headset" transform="scale(0.95)"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-receipt" transform="translate(66 46) scale(2)"/>
+  <use href="#l-arrow-down" transform="translate(108 42) scale(1.2)"/>
+  <use href="#l-euro" transform="translate(120 70)"/>
+</symbol>
+<symbol id="s8" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-paper" transform="translate(80 44) scale(2)"/>
+  <text x="80" y="30" font-size="9" font-weight="800" fill="var(--a-blue)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">#4821</text>
+  <g transform="translate(30 64)" style="--top:#f08a33;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+  <g transform="translate(136 64)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/><use href="#l-headset" transform="scale(0.95)"/></g>
+</symbol>
+</svg>

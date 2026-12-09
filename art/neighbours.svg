@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Разговор с соседкой. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-flats" transform="translate(120 100) scale(1.4)"/>
+  <use href="#l-notes" transform="translate(70 30)"/>
+  <g transform="translate(36 64)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+  <g transform="translate(204 64)" style="--top:#c4682c;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-bun"/></g>
+  <use href="#l-cake" transform="translate(170 90) scale(0.8)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-door" transform="translate(70 34)" style="--door:#c4682c"/>
+  <g transform="translate(40 28)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-body"/><use href="#l-arms-down"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+  <text x="110" y="40" font-size="8" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">τοκ τοκ</text>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-night"/>
+  <use href="#l-flats" transform="translate(60 100) scale(1.2)"/>
+  <use href="#l-notes" transform="translate(110 30) scale(1.2)"/>
+  <use href="#l-speaker" transform="translate(130 60)"/>
+  <g transform="translate(150 86) scale(0.5)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-bust"/><use href="#l-face-sleep"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-door" transform="translate(20 34)" style="--door:#c4682c"/>
+  <g transform="translate(80 64)" style="--top:#c4682c;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-hair-bun"/><use href="#l-hand" transform="translate(-10 4)"/></g>
+  <g transform="translate(136 70) scale(0.8)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(44 64)" style="--top:#c4682c;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(116 64)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+  <use href="#l-handshake" transform="translate(80 36) scale(0.7)"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-ac" transform="translate(50 20) scale(1.4)"/>
+  <use href="#l-drop" transform="translate(70 50) scale(0.8)"/>
+  <use href="#l-drop" transform="translate(64 64) scale(0.6)"/>
+  <g transform="translate(126 64)" style="--top:#c4682c;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-bun"/></g>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-ac" transform="translate(30 20) scale(1.2)"/>
+  <use href="#l-toolbox" transform="translate(50 74) scale(0.8)"/>
+  <use href="#l-phone" transform="translate(100 46) scale(1.2)"/>
+  <g transform="translate(138 64)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-flats" transform="translate(30 100) scale(0.9)"/>
+  <g transform="translate(70 70) scale(0.6)" style="--top:#4caf6e"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-short"/></g>
+  <g transform="translate(96 70) scale(0.6)" style="--top:#8a63d2"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <g transform="translate(122 70) scale(0.6)" style="--top:#a8704a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-side"/></g>
+  <g transform="translate(146 70) scale(0.6)" style="--top:#f08a33"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-curly"/></g>
+</symbol>
+<symbol id="s8" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-table" transform="translate(50 76)"/>
+  <use href="#l-cake" transform="translate(80 70)"/>
+  <use href="#l-cup" transform="translate(66 76) scale(0.7)"/>
+  <g transform="translate(30 64)" style="--top:#c4682c;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(132 64)" style="--top:#3b7dd8;--hair:#c98a3a"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-short"/></g>
+</symbol>
+</svg>

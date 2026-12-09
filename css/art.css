@@ -1,0 +1,34 @@
+/* Иллюстрации (art/*.svg). Палитра задаётся здесь, а не в SVG-файлах,
+   поэтому все картинки сами перекрашиваются в тёмной теме.
+   Формат картинок и как нарисовать новую: docs/adding-art.md. */
+:root{
+--a-ink:light-dark(#26344a,#0a1420);--a-text:light-dark(#26344a,#e7eef7);--a-mute:light-dark(#8a99ad,#6d819a);
+--a-sky:light-dark(#d4ebfa,#183552);--a-night:light-dark(#2b3f6b,#0e1d33);--a-cloud:light-dark(#ffffff,#36557a);
+--a-sun:light-dark(#ffc83d,#f6d66b);--a-sunrise:light-dark(#ffa94d,#f2a35a);
+--a-sea:light-dark(#3a93d6,#1f5f94);--a-sea2:light-dark(#86c6ef,#3d86bd);
+--a-sand:light-dark(#f2dcae,#6d5b3c);--a-sand2:light-dark(#e2b866,#b8913f);
+--a-hill:light-dark(#b2d896,#2e5c42);--a-hill2:light-dark(#86bd6e,#254c36);--a-pine:light-dark(#4f9a63,#2d6e45);
+--a-mount:light-dark(#93a9c7,#3c5677);--a-snow:#ffffff;--a-snowf:light-dark(#7fb2dd,#e6f1fb);
+--a-wall:light-dark(#fbf0de,#22354d);--a-wall2:light-dark(#ecd9b9,#1a2a3e);
+--a-floor:light-dark(#e3c99c,#2e3e56);--a-floor2:light-dark(#d9dee6,#2a3a52);--a-road:light-dark(#9aa5b4,#33435a);
+--a-wood:light-dark(#c4874e,#9a6537);--a-wood2:light-dark(#9a6232,#74482a);
+--a-paper:light-dark(#ffffff,#e9eff6);--a-metal:light-dark(#c3cdda,#8495ab);
+--a-dark:light-dark(#3a4a60,#1a2636);--a-screen:light-dark(#9fd3f5,#5aa9e0);--a-glass:light-dark(#cbe7f8,#3a6890);
+--a-busseat:light-dark(#3b7dd8,#2a5a9a);--a-oven:light-dark(#e2b98d,#9f7a55);--a-fire:#ff8a3d;
+--a-skin:#f3c9a6;--a-skin2:#d9a07a;--a-skin3:#a8704a;
+--a-red:#e0533d;--a-orange:#f08a33;--a-yellow:#ffc83d;--a-green:#4caf6e;--a-blue:#3b7dd8;--a-purple:#8a63d2;--a-pink:#f28fb0}
+svg.art{display:block;width:100%;height:100%;stroke:var(--a-ink);stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
+#art-lib{position:absolute;width:0;height:0;overflow:hidden}
+
+/* Обложка на карточке главной */
+.card .cv.has-art{padding:0;aspect-ratio:12/5;font-size:0;border-bottom:1px solid var(--line)}
+.card .cv.has-art::after{display:none}
+/* Обложка на странице текста */
+.cov .pic{margin:-18px -20px 14px;aspect-ratio:12/5;max-height:300px;border-bottom:1px solid color-mix(in srgb,var(--c) 35%,var(--line))}
+.cov:has(.pic)::before,.cov:has(.pic)::after{display:none}
+/* Сцены «Сюжета в картинках» */
+.sc.has-art{width:164px;padding:0 0 9px;overflow:hidden}
+.sc.has-art .pic{aspect-ratio:8/5;border-bottom:1px solid color-mix(in srgb,var(--c) 30%,var(--line));margin-bottom:4px}
+.sc.has-art .n,.sc.has-art .t{padding:0 10px}
+.scn .pic{flex:none;width:72px;height:45px;border-radius:9px;overflow:hidden;border:1px solid color-mix(in srgb,var(--c) 35%,var(--line))}
+.sc.has-art .pic,.cov .pic{display:block}

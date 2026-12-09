@@ -3,6 +3,9 @@ import { $, app, esc } from '../util.js';
 import { S, save, due } from '../store.js';
 import { TEXTS, PROBLEMS, modesFor } from '../content.js';
 import { MODES } from './text.js';
+import { art } from '../art.js';
+
+const cover=t=>{const a=art(t.id,'cover');return `<div class="cv${a?' has-art':''}" style="--c:${t.c}" aria-hidden="true">${a||t.ico}</div>`};
 
 const doneCount=t=>modesFor(t).filter(m=>S.prog[t.id]&&S.prog[t.id][m]).length;
 
@@ -20,7 +23,7 @@ export function home(){
  </div>${PROBLEMS.length?`<div class="warn"><b>Не удалось загрузить ${PROBLEMS.length===1?'текст':'тексты'}:</b><ul style="margin:6px 0 0;padding-left:20px">${PROBLEMS.map(p=>`<li><code>content/texts/${esc(p.id)}.json</code>: ${esc(p.msg)}</li>`).join('')}</ul></div>`:''}
  <div class="row">${chip('lvl','all','Все уровни')}${chip('lvl','B1','B1')}${chip('lvl','B2','B2')}</div>
  <div class="row" style="margin:8px 0 14px">${chip('kind','all','Всё')}${chip('kind','d','Диалоги')}${chip('kind','s','Рассказы')}</div>
- <div class="grid">${list.map(t=>`<a class="card" href="#t-${t.id}"><div class="cv" style="--c:${t.c}" aria-hidden="true">${t.ico}</div><div class="bd">
+ <div class="grid">${list.map(t=>`<a class="card" href="#t-${t.id}">${cover(t)}<div class="bd">
   <div class="row"><span class="tag ${t.lvl==='B2'?'b2':''}">${t.lvl}</span><small style="color:var(--mute)">${t.kind==='d'?'Диалог':'Рассказ'} · ${esc(t.topic)}</small></div>
   <div class="el" lang="el">${esc(t.el)}</div><div class="ru">${esc(t.ru)}</div><div class="cnt">${t.kw.length} слов · ${t.sc.length} картинок</div>
   <div class="dots">${modesFor(t).map(m=>`<i class="${S.prog[t.id]&&S.prog[t.id][m]?'d':''}">${MODES[m].split(' ')[0]}</i>`).join('')}</div></div></a>`).join('')||'<p class="empty">Нет текстов с такими фильтрами.</p>'}</div>`;

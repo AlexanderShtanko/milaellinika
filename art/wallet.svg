@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Потерянный кошелёк. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-palm" transform="translate(30 80)"/>
+  <use href="#l-bus" transform="translate(130 88) scale(1.2)"/>
+  <use href="#l-busstop" transform="translate(214 80)"/>
+  <use href="#l-wallet" transform="translate(40 90) scale(1.1)"/>
+  <use href="#l-phone-ring" transform="translate(212 22) scale(0.9)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-bus" transform="translate(80 86) scale(1.3)"/>
+  <text x="80" y="14" font-size="9" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">Λευκωσία → Λάρνακα</text>
+  <use href="#l-palm" transform="translate(150 80) scale(0.8)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-wall2)" stroke="none"/>
+  <rect x="10" y="10" width="60" height="34" rx="3" fill="var(--a-glass)"/>
+  <rect x="90" y="10" width="60" height="34" rx="3" fill="var(--a-glass)"/>
+  <rect x="0" y="84" width="160" height="16" fill="var(--a-busseat)" stroke="none"/>
+  <g transform="translate(116 64)" style="--top:#a8704a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-glasses"/><use href="#l-moustache"/><use href="#l-hair-side"/><use href="#l-newspaper" transform="translate(-4 26) scale(1.1)"/></g>
+  <g transform="translate(44 64)" style="--top:#3d9a5e;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-wall2)" stroke="none"/>
+  <rect x="10" y="10" width="60" height="34" rx="3" fill="var(--a-glass)"/>
+  <rect x="90" y="10" width="60" height="34" rx="3" fill="var(--a-glass)"/>
+  <rect x="0" y="84" width="160" height="16" fill="var(--a-busseat)" stroke="none"/>
+  <g transform="translate(60 64)" style="--top:#3d9a5e;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-short"/><use href="#l-phone" transform="translate(12 1) scale(0.8)"/><use href="#l-hand" transform="translate(12 8)"/></g>
+  <use href="#l-bubble-r" transform="translate(116 40) scale(0.9)"/>
+  <text x="116" y="41" font-size="7" font-weight="700" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">bla bla</text>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-busstop" transform="translate(130 82)"/>
+  <g transform="translate(60 28)" style="--top:#3d9a5e;--hair:#3a2a20"><use href="#l-body"/><use href="#l-arms-down"/><use href="#l-face-shock"/><use href="#l-hair-short"/></g>
+  <use href="#l-exclaim" transform="translate(94 22)"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-bus" transform="translate(140 86) scale(0.5)"/>
+  <g transform="translate(50 28)" style="--top:#3d9a5e;--hair:#3a2a20"><use href="#l-body"/><use href="#l-arm-wave"/><use href="#l-arms-down"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+  <use href="#l-card" transform="translate(100 30)"/>
+  <use href="#l-cross" transform="translate(112 24) scale(0.5)"/>
+  <use href="#l-sweat" transform="translate(66 26)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(16 14)"><use href="#l-window"/><path d="M0 0 h40 v30 h-40z" fill="var(--a-night)"/><path d="M20 0 V30 M0 15 H40" fill="none" stroke="var(--a-paper)" stroke-width="2.4"/><use href="#l-moon" transform="translate(28 9) scale(0.45)"/></g>
+  <use href="#l-phone-ring" transform="translate(96 46) scale(1.6)"/>
+  <text x="96" y="74" font-size="8" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">+357 ???</text>
+  <g transform="translate(140 68) scale(0.8)" style="--top:#3d9a5e;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-table" transform="translate(30 74) scale(1.7)"/>
+  <use href="#l-wallet" transform="translate(60 66) scale(1.2)"/>
+  <use href="#l-idcard" transform="translate(96 62)"/>
+  <use href="#l-cash" transform="translate(126 64) scale(0.9)"/>
+  <use href="#l-check" transform="translate(80 30) scale(1.2)"/>
+</symbol>
+<symbol id="s8" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-door" transform="translate(70 34)"/>
+  <g transform="translate(36 64)" style="--top:#a8704a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-glasses"/><use href="#l-moustache"/><use href="#l-hair-side"/></g>
+  <g transform="translate(122 64)" style="--top:#3d9a5e;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-short"/></g>
+  <use href="#l-heart" transform="translate(80 22) scale(0.9)"/>
+</symbol>
+</svg>

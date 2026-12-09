@@ -1,0 +1,963 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<!-- Библиотека деталей для иллюстраций. Каждая деталь подключается так:
+       <use href="#l-cup" x="40" y="60"/>
+     Цвета берутся из CSS-переменных палитры (css/art.css), поэтому картинки сами
+     перекрашиваются в тёмной теме. Цвета одежды, волос и кожи у людей задаются
+     переменными top, hair, legs, skin в атрибуте style. Подробно: docs/adding-art.md. -->
+<defs>
+
+<!-- ===== Фоны, 160×100 (для обложки 240×100 повторите или растяните) ===== -->
+<g id="l-bg-room" stroke="none">
+  <rect width="240" height="100" fill="var(--a-wall)"/>
+  <rect y="78" width="240" height="22" fill="var(--a-floor)"/>
+  <rect y="77" width="240" height="2" fill="var(--a-wall2)"/>
+</g>
+<g id="l-bg-out" stroke="none">
+  <rect width="240" height="100" fill="var(--a-sky)"/>
+  <path d="M0 70 Q40 56 80 66 T160 62 T240 64 V100 H0Z" fill="var(--a-hill)"/>
+  <path d="M0 84 Q50 74 110 82 T240 80 V100 H0Z" fill="var(--a-hill2)"/>
+</g>
+<g id="l-bg-sea" stroke="none">
+  <rect width="240" height="100" fill="var(--a-sky)"/>
+  <rect y="60" width="240" height="40" fill="var(--a-sea)"/>
+  <path d="M0 66 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="var(--a-sea2)" stroke-width="2"/>
+  <path d="M10 80 q10 -3 20 0 t20 0 M90 88 q10 -3 20 0 t20 0 M170 78 q10 -3 20 0 t20 0" fill="none" stroke="var(--a-sea2)" stroke-width="2"/>
+</g>
+<g id="l-bg-street" stroke="none">
+  <rect width="240" height="100" fill="var(--a-sky)"/>
+  <rect y="80" width="240" height="20" fill="var(--a-road)"/>
+  <rect y="78" width="240" height="4" fill="var(--a-metal)"/>
+</g>
+<g id="l-bg-office" stroke="none">
+  <rect width="240" height="100" fill="var(--a-wall)"/>
+  <rect y="80" width="240" height="20" fill="var(--a-floor2)"/>
+  <rect y="79" width="240" height="2" fill="var(--a-wall2)"/>
+</g>
+<g id="l-bg-night" stroke="none">
+  <rect width="240" height="100" fill="var(--a-night)"/>
+  <circle cx="24" cy="16" r="1" fill="#fff"/><circle cx="70" cy="10" r="1.2" fill="#fff"/><circle cx="120" cy="20" r=".9" fill="#fff"/><circle cx="150" cy="8" r="1" fill="#fff"/><circle cx="200" cy="18" r="1.1" fill="#fff"/><circle cx="96" cy="30" r=".8" fill="#fff"/>
+</g>
+<!-- окно в стене, 40×30, левый верхний угол в 0,0 -->
+<g id="l-window">
+  <rect width="40" height="30" rx="2" fill="var(--a-glass)"/>
+  <path d="M20 0 V30 M0 15 H40" fill="none" stroke-width="2.4" stroke="var(--a-paper)"/>
+  <rect width="40" height="30" rx="2" fill="none"/>
+</g>
+
+<!-- ===== Люди. Голова: центр в 0,0, радиус 11 ===== -->
+<!-- Погрудный портрет: низ на y=36 -->
+<g id="l-bust">
+  <path d="M-21 36 C-21 19 -12 14 0 14 C12 14 21 19 21 36Z" fill="var(--top,#3b7dd8)"/>
+  <path d="M-4 8 h8 v8 q-4 3 -8 0Z" fill="var(--skin,var(--a-skin))"/>
+  <circle r="11" fill="var(--skin,var(--a-skin))"/>
+</g>
+<!-- Человек в полный рост: ступни на y=60 -->
+<g id="l-body">
+  <path d="M-6 38 L-7 57 h6 L0 42 L1 57 h6 L6 38Z" fill="var(--legs,#34495e)"/>
+  <path d="M-8 57 h8 v3 h-9Z M1 57 h8 l1 3 h-9Z" fill="var(--a-ink)" stroke="none"/>
+  <path d="M-11 40 C-12 22 -8 14 0 14 C8 14 12 22 11 40Z" fill="var(--top,#3b7dd8)"/>
+  <path d="M-4 8 h8 v7 q-4 3 -8 0Z" fill="var(--skin,var(--a-skin))"/>
+  <circle r="11" fill="var(--skin,var(--a-skin))"/>
+</g>
+<!-- Руки для фигуры в полный рост (рисовать поверх l-body) -->
+<g id="l-arms-down" fill="none" stroke-width="5" stroke="var(--top,#3b7dd8)">
+  <path d="M-9 20 L-13 35 M9 20 L13 35"/>
+  <circle cx="-13.5" cy="37" r="2.6" fill="var(--skin,var(--a-skin))" stroke="var(--a-ink)" stroke-width="1"/>
+  <circle cx="13.5" cy="37" r="2.6" fill="var(--skin,var(--a-skin))" stroke="var(--a-ink)" stroke-width="1"/>
+</g>
+<g id="l-arm-wave" fill="none" stroke-width="5" stroke="var(--top,#3b7dd8)">
+  <path d="M9 20 L18 8"/>
+  <circle cx="19" cy="6" r="2.8" fill="var(--skin,var(--a-skin))" stroke="var(--a-ink)" stroke-width="1"/>
+</g>
+<g id="l-arm-front" fill="none" stroke-width="5" stroke="var(--top,#3b7dd8)">
+  <path d="M9 20 L14 30 L20 28"/>
+  <circle cx="21" cy="27.5" r="2.6" fill="var(--skin,var(--a-skin))" stroke="var(--a-ink)" stroke-width="1"/>
+</g>
+<!-- Поднятая рука у погрудного портрета (машет или голосует) -->
+<g id="l-bust-wave">
+  <path d="M14 24 Q22 16 21 -4" fill="none" stroke="var(--a-ink)" stroke-width="7.6"/>
+  <path d="M14 24 Q22 16 21 -4" fill="none" stroke="var(--top,#3b7dd8)" stroke-width="5"/>
+  <circle cx="21" cy="-7" r="3.6" fill="var(--skin,var(--a-skin))"/>
+</g>
+<!-- Рука у погрудного портрета: ладонь у лица/перед грудью -->
+<g id="l-hand">
+  <circle r="3.4" fill="var(--skin,var(--a-skin))"/>
+</g>
+
+<!-- Причёски (на голову с центром 0,0). Длинные волосы: сначала l-hair-long-back, потом тело, потом l-hair-long -->
+<path id="l-hair-short" d="M-11.6 -1 C-12.5 -10 -6.5 -14 0 -14 C7 -14 12.6 -10 11.6 -1 C10 -6 6 -7.5 1 -7.5 C-4 -7.5 -8 -6 -11.6 -1Z" fill="var(--hair,#4a3426)"/>
+<path id="l-hair-long-back" d="M-12 -2 C-13 -12 -7 -15 0 -15 C7 -15 13 -12 12 -2 L13 16 C8 19 -8 19 -13 16Z" fill="var(--hair,#4a3426)"/>
+<path id="l-hair-long" d="M-11.8 0 C-12.5 -10 -6.5 -14.5 0 -14.5 C7 -14.5 12.5 -10 11.8 0 C10 -6 4 -9 -3 -8.5 C-6 -6 -9 -3 -11.8 0Z" fill="var(--hair,#4a3426)"/>
+<g id="l-hair-bun" fill="var(--hair,#c9ccd2)">
+  <circle cy="-15" r="5.5"/>
+  <path d="M-11.6 0 C-12.5 -10 -6.5 -13.5 0 -13.5 C6.5 -13.5 12.5 -10 11.6 0 C10 -5 5 -8 0 -8 C-5 -8 -10 -5 -11.6 0Z"/>
+</g>
+<path id="l-hair-curly" d="M-12 1 C-15 -3 -13 -9 -9 -10 C-9 -15 -3 -16 0 -14 C3 -17 9 -15 9 -11 C13 -10 15 -4 12 1 C11 -4 8 -6 5 -6 C2 -9 -3 -9 -5 -6 C-8 -6 -11 -4 -12 1Z" fill="var(--hair,#2c211b)"/>
+<path id="l-hair-side" d="M-11.4 2 C-12.4 -3 -11.5 -6 -10 -7 C-9 -4 -9.5 -1 -11.4 2Z M11.4 2 C12.4 -3 11.5 -6 10 -7 C9 -4 9.5 -1 11.4 2Z" fill="var(--hair,#c9ccd2)"/>
+<g id="l-cap">
+  <path d="M-12 -4 C-12 -13 -6 -15 0 -15 C6 -15 12 -13 12 -4Z" fill="var(--cap,#2f4f6f)"/>
+  <path d="M-13 -4 H16 Q14 -1 -13 -2Z" fill="var(--cap,#2f4f6f)"/>
+</g>
+<path id="l-scarf" d="M-9 14 Q0 20 9 14 L10 18 Q0 24 -10 18Z M4 19 l3 10 h-5Z" fill="var(--scarf,#e0533d)"/>
+
+<!-- Лица (на центр головы 0,0) -->
+<g id="l-face-smile" fill="none">
+  <circle cx="-4" cy="0" r="1.3" fill="var(--a-ink)" stroke="none"/><circle cx="4" cy="0" r="1.3" fill="var(--a-ink)" stroke="none"/>
+  <path d="M-3.4 4.6 Q0 7.6 3.4 4.6" stroke-width="1.3"/>
+  <circle cx="-7" cy="4" r="2" fill="#f28fb0" opacity=".45" stroke="none"/><circle cx="7" cy="4" r="2" fill="#f28fb0" opacity=".45" stroke="none"/>
+</g>
+<g id="l-face-happy" fill="none">
+  <path d="M-5.6 0.6 Q-4 -1.6 -2.4 0.6 M2.4 0.6 Q4 -1.6 5.6 0.6" stroke-width="1.3"/>
+  <path d="M-4 4 H4 Q4 9 0 9 Q-4 9 -4 4Z" fill="#a9433a" stroke-width="1"/>
+  <circle cx="-7.5" cy="4" r="2" fill="#f28fb0" opacity=".5" stroke="none"/><circle cx="7.5" cy="4" r="2" fill="#f28fb0" opacity=".5" stroke="none"/>
+</g>
+<g id="l-face-talk" fill="none">
+  <circle cx="-4" cy="0" r="1.3" fill="var(--a-ink)" stroke="none"/><circle cx="4" cy="0" r="1.3" fill="var(--a-ink)" stroke="none"/>
+  <ellipse cy="5.6" rx="2.4" ry="1.8" fill="#a9433a" stroke-width="1"/>
+</g>
+<g id="l-face-neutral" fill="none">
+  <circle cx="-4" cy="0" r="1.3" fill="var(--a-ink)" stroke="none"/><circle cx="4" cy="0" r="1.3" fill="var(--a-ink)" stroke="none"/>
+  <path d="M-2.6 5.4 H2.6" stroke-width="1.3"/>
+</g>
+<g id="l-face-worry" fill="none">
+  <circle cx="-4" cy="0.5" r="1.3" fill="var(--a-ink)" stroke="none"/><circle cx="4" cy="0.5" r="1.3" fill="var(--a-ink)" stroke="none"/>
+  <path d="M-6 -3.2 L-2.4 -4.4 M6 -3.2 L2.4 -4.4" stroke-width="1.2"/>
+  <path d="M-3 6 Q-1.5 4.6 0 6 Q1.5 7.4 3 6" stroke-width="1.2"/>
+</g>
+<g id="l-face-sad" fill="none">
+  <circle cx="-4" cy="0.5" r="1.3" fill="var(--a-ink)" stroke="none"/><circle cx="4" cy="0.5" r="1.3" fill="var(--a-ink)" stroke="none"/>
+  <path d="M-6 -2.6 L-2.4 -4.2 M6 -2.6 L2.4 -4.2" stroke-width="1.2"/>
+  <path d="M-3.2 7 Q0 4.4 3.2 7" stroke-width="1.3"/>
+</g>
+<g id="l-face-shock" fill="none">
+  <circle cx="-4.2" cy="-0.4" r="2.4" fill="#fff" stroke-width="1"/><circle cx="4.2" cy="-0.4" r="2.4" fill="#fff" stroke-width="1"/>
+  <circle cx="-4.2" cy="-0.2" r="1" fill="var(--a-ink)" stroke="none"/><circle cx="4.2" cy="-0.2" r="1" fill="var(--a-ink)" stroke="none"/>
+  <path d="M-6.5 -5.2 L-2.5 -5.8 M6.5 -5.2 L2.5 -5.8" stroke-width="1.2"/>
+  <ellipse cy="6.4" rx="2" ry="2.6" fill="#a9433a" stroke-width="1"/>
+</g>
+<g id="l-face-angry" fill="none">
+  <circle cx="-4" cy="0.6" r="1.3" fill="var(--a-ink)" stroke="none"/><circle cx="4" cy="0.6" r="1.3" fill="var(--a-ink)" stroke="none"/>
+  <path d="M-6.4 -3.8 L-2 -2 M6.4 -3.8 L2 -2" stroke-width="1.5"/>
+  <path d="M-3.4 7 Q0 4.8 3.4 7" stroke-width="1.4"/>
+</g>
+<g id="l-face-sleep" fill="none">
+  <path d="M-5.6 0 Q-4 1.8 -2.4 0 M2.4 0 Q4 1.8 5.6 0" stroke-width="1.3"/>
+  <path d="M-2 5.4 Q0 6.6 2 5.4" stroke-width="1.2"/>
+</g>
+<g id="l-face-smirk" fill="none">
+  <circle cx="-4" cy="0.4" r="1.3" fill="var(--a-ink)" stroke="none"/><circle cx="4" cy="0.4" r="1.3" fill="var(--a-ink)" stroke="none"/>
+  <path d="M-6 -3 L-2.4 -3.4 M2.4 -4.6 Q4 -5.6 6 -4.2" stroke-width="1.2"/>
+  <path d="M-3 5.6 Q1 6.6 3.6 3.8" stroke-width="1.3"/>
+</g>
+<g id="l-face-sick" fill="none">
+  <path d="M-5.6 0.4 H-2.4 M2.4 0.4 H5.6" stroke-width="1.3"/>
+  <path d="M-3 6.4 Q-1.5 5 0 6.4 Q1.5 7.8 3 6.4" stroke-width="1.2"/>
+  <circle cx="-7" cy="3.6" r="2.3" fill="#ef6b6b" opacity=".55" stroke="none"/><circle cx="7" cy="3.6" r="2.3" fill="#ef6b6b" opacity=".55" stroke="none"/>
+  <path d="M9 -8 q2 3 0 4.5 q-2 -1.5 0 -4.5Z" fill="#7cc0ec" stroke-width=".8"/>
+</g>
+<g id="l-face-proud" fill="none">
+  <path d="M-5.6 0.4 Q-4 -1.4 -2.4 0.4 M2.4 0.4 Q4 -1.4 5.6 0.4" stroke-width="1.3"/>
+  <path d="M-3.4 4.6 Q0 7.6 3.4 4.6" stroke-width="1.3"/>
+  <circle cx="-7" cy="4" r="2" fill="#f28fb0" opacity=".45" stroke="none"/><circle cx="7" cy="4" r="2" fill="#f28fb0" opacity=".45" stroke="none"/>
+</g>
+<!-- Аксессуары на лицо -->
+<g id="l-glasses" fill="none" stroke-width="1.1">
+  <circle cx="-4.4" cy="0" r="3.2"/><circle cx="4.4" cy="0" r="3.2"/><path d="M-1.2 0 H1.2 M-7.6 -0.5 L-10.6 -1.5 M7.6 -0.5 L10.6 -1.5"/>
+</g>
+<path id="l-moustache" d="M-5 4.2 Q-2.5 2 0 3.6 Q2.5 2 5 4.2 Q2.5 5.4 0 4.6 Q-2.5 5.4 -5 4.2Z" fill="var(--hair,#c9ccd2)" stroke-width=".8"/>
+<path id="l-beard" d="M-10.6 2 Q-10 12 0 13 Q10 12 10.6 2 Q8 9 0 9.5 Q-8 9 -10.6 2Z" fill="var(--hair,#c9ccd2)" stroke-width=".8"/>
+
+<!-- ===== Мебель и комната ===== -->
+<g id="l-table"><!-- верх стола 60 шириной, левый верх в 0,0 -->
+  <rect width="60" height="5" rx="1.5" fill="var(--a-wood)"/>
+  <path d="M5 5 V24 M55 5 V24" stroke-width="3.2" stroke="var(--a-wood2)"/>
+</g>
+<g id="l-desk"><!-- офисный стол 70 -->
+  <rect width="70" height="5" rx="1" fill="var(--a-paper)"/>
+  <rect x="50" y="5" width="16" height="19" fill="var(--a-metal)"/>
+  <path d="M5 5 V24" stroke-width="3" stroke="var(--a-metal)"/>
+  <path d="M53 12 h10 M53 18 h10" stroke-width="1"/>
+</g>
+<g id="l-sofa">
+  <rect x="0" y="0" width="54" height="20" rx="6" fill="var(--sofa,#8a63d2)"/>
+  <rect x="4" y="12" width="46" height="13" rx="4" fill="var(--sofa,#8a63d2)"/>
+  <rect x="-4" y="8" width="10" height="20" rx="4" fill="var(--sofa,#8a63d2)"/>
+  <rect x="48" y="8" width="10" height="20" rx="4" fill="var(--sofa,#8a63d2)"/>
+  <path d="M2 28 v3 M52 28 v3" stroke-width="2.5"/>
+</g>
+<g id="l-bed">
+  <rect x="0" y="0" width="8" height="30" rx="2" fill="var(--a-wood)"/>
+  <rect x="6" y="14" width="56" height="10" rx="2" fill="var(--a-paper)"/>
+  <rect x="9" y="8" width="14" height="7" rx="3" fill="var(--a-paper)"/>
+  <path d="M24 12 Q42 9 62 14 V24 H24Z" fill="var(--blanket,#7cc0ec)"/>
+  <rect x="6" y="24" width="56" height="5" fill="var(--a-wood2)"/>
+</g>
+<g id="l-door">
+  <rect width="22" height="44" rx="1.5" fill="var(--door,#c0844c)"/>
+  <circle cx="17.5" cy="24" r="1.4" fill="var(--a-yellow)"/>
+</g>
+<g id="l-plant">
+  <path d="M0 -4 C-8 -12 -9 -22 -3 -26 C-1 -18 0 -12 0 -4Z M0 -4 C7 -10 10 -20 5 -25 C2 -18 1 -12 0 -4Z M0 -4 C-2 -14 1 -24 0 -30 C3 -22 2 -12 0 -4Z" fill="var(--a-green)"/>
+  <path d="M-6 -4 H6 L4 6 H-4Z" fill="var(--a-orange)"/>
+</g>
+<g id="l-ac"><!-- кондиционер 36×12 -->
+  <rect width="36" height="12" rx="3" fill="var(--a-paper)"/>
+  <path d="M4 8.5 H32" stroke-width="1"/>
+</g>
+<g id="l-wardrobe">
+  <rect width="34" height="50" rx="1.5" fill="var(--a-wood)"/>
+  <path d="M17 0 V50" fill="none"/>
+  <circle cx="14" cy="26" r="1.2" fill="var(--a-ink)"/><circle cx="20" cy="26" r="1.2" fill="var(--a-ink)"/>
+</g>
+<g id="l-fridge">
+  <rect width="22" height="46" rx="2" fill="var(--a-paper)"/>
+  <path d="M0 16 H22 M4 6 v6 M4 20 v8" fill="none" stroke-width="1.2"/>
+</g>
+<g id="l-stove">
+  <rect width="26" height="22" rx="1.5" fill="var(--a-paper)"/>
+  <rect x="3" y="7" width="20" height="12" rx="1" fill="var(--a-dark)"/>
+  <circle cx="7" cy="3" r="1.4" fill="var(--a-ink)"/><circle cx="13" cy="3" r="1.4" fill="var(--a-ink)"/><circle cx="19" cy="3" r="1.4" fill="var(--a-ink)"/>
+</g>
+<g id="l-washer">
+  <rect width="22" height="24" rx="2" fill="var(--a-paper)"/>
+  <circle cx="11" cy="14" r="7" fill="var(--a-glass)"/>
+  <path d="M3 4 h6" stroke-width="1.4"/>
+</g>
+<g id="l-boiler"><!-- солнечный водонагреватель на крыше -->
+  <path d="M0 18 L30 6 L34 14 L4 26Z" fill="var(--a-blue)"/>
+  <path d="M10 15 L32 6 M14 21 L36 12" stroke-width=".8" stroke="var(--a-glass)"/>
+  <rect x="26" y="-6" width="26" height="11" rx="5.5" fill="var(--a-metal)"/>
+</g>
+<g id="l-chair">
+  <path d="M0 0 V30 M0 18 H16 V30" fill="none" stroke-width="3" stroke="var(--a-wood2)"/>
+</g>
+<g id="l-officechair">
+  <rect x="-2" y="-18" width="10" height="20" rx="3" fill="var(--a-dark)"/>
+  <rect x="-2" y="0" width="22" height="5" rx="2.5" fill="var(--a-dark)"/>
+  <path d="M10 5 V16 M2 20 L10 16 L18 20" fill="none" stroke-width="2"/>
+</g>
+
+<!-- ===== Предметы ===== -->
+<g id="l-phone"><!-- 12×20, центр в 0,0 -->
+  <rect x="-6" y="-10" width="12" height="20" rx="2.5" fill="var(--a-dark)"/>
+  <rect x="-4.4" y="-7.6" width="8.8" height="14" rx="1" fill="var(--a-screen)" stroke="none"/>
+</g>
+<g id="l-phone-ring">
+  <use href="#l-phone"/>
+  <path d="M9 -8 q3 3 0 7 M12 -11 q5 6 0 13 M-9 -8 q-3 3 0 7 M-12 -11 q-5 6 0 13" fill="none" stroke-width="1.4" stroke="var(--a-red)"/>
+</g>
+<g id="l-oldphone"><!-- стационарный телефон -->
+  <path d="M-14 6 Q-14 -2 -8 -2 H8 Q14 -2 14 6 V10 H-14Z" fill="var(--a-red)"/>
+  <path d="M-16 -6 Q-16 -12 -10 -12 H10 Q16 -12 16 -6 L12 -4 Q10 -8 0 -8 Q-10 -8 -12 -4Z" fill="var(--a-red)"/>
+  <circle cy="4" r="3.5" fill="var(--a-paper)"/>
+</g>
+<g id="l-headset" fill="none">
+  <path d="M-12 2 C-12 -16 12 -16 12 2" stroke-width="2.2"/>
+  <rect x="-15" y="-2" width="5" height="9" rx="2" fill="var(--a-dark)"/>
+  <rect x="10" y="-2" width="5" height="9" rx="2" fill="var(--a-dark)"/>
+  <path d="M-12 6 Q-10 14 -2 13" stroke-width="1.4"/><circle cx="-1" cy="13" r="1.8" fill="var(--a-dark)"/>
+</g>
+<g id="l-laptop"><!-- 36 шириной, низ в 0 -->
+  <path d="M-15 -2 V-22 Q-15 -24 -13 -24 H13 Q15 -24 15 -22 V-2Z" fill="var(--a-dark)"/>
+  <rect x="-12.5" y="-21.5" width="25" height="17" fill="var(--a-screen)" stroke="none"/>
+  <path d="M-19 -2 H19 L17 1 H-17Z" fill="var(--a-metal)"/>
+</g>
+<g id="l-monitor">
+  <rect x="-16" y="-28" width="32" height="21" rx="2" fill="var(--a-dark)"/>
+  <rect x="-13.5" y="-25.5" width="27" height="16" fill="var(--a-screen)" stroke="none"/>
+  <path d="M-2 -7 h4 l1 5 h-6Z" fill="var(--a-metal)"/><rect x="-8" y="-2" width="16" height="2" fill="var(--a-metal)"/>
+</g>
+<g id="l-cup"><!-- кофе, низ в 0 -->
+  <path d="M-6 -12 H6 L5 0 H-5Z" fill="var(--cup,var(--a-paper))"/>
+  <path d="M6 -9 Q10 -9 9.5 -5.5 Q9 -3 5.4 -3.4" fill="none" stroke-width="1.4"/>
+  <path d="M-2 -16 q-2 -3 0 -6 M2 -16 q-2 -3 0 -6" fill="none" stroke-width="1.1" opacity=".55"/>
+</g>
+<g id="l-book">
+  <path d="M0 -10 Q-8 -13 -16 -10 V10 Q-8 7 0 10Z" fill="var(--a-paper)"/>
+  <path d="M0 -10 Q8 -13 16 -10 V10 Q8 7 0 10Z" fill="var(--a-paper)"/>
+  <path d="M-12 -5 h8 M-12 -1 h8 M-12 3 h6 M4 -5 h8 M4 -1 h8 M4 3 h6" stroke-width=".8" opacity=".6"/>
+</g>
+<g id="l-closedbook">
+  <rect x="-9" y="-12" width="18" height="24" rx="1.5" fill="var(--book,#3b7dd8)"/>
+  <path d="M-6 -12 V12" stroke-width="1"/>
+</g>
+<g id="l-paper"><!-- лист 20×26, центр -->
+  <path d="M-10 -13 H5 L10 -8 V13 H-10Z" fill="var(--a-paper)"/>
+  <path d="M-6 -6 h11 M-6 -1 h12 M-6 4 h12 M-6 9 h8" stroke-width=".9" opacity=".6"/>
+</g>
+<g id="l-contract">
+  <use href="#l-paper"/>
+  <path d="M-4 9 q2 -4 4 0 q2 4 5 -1" fill="none" stroke="var(--a-blue)" stroke-width="1.2"/>
+</g>
+<g id="l-receipt">
+  <path d="M-7 -12 H7 V12 L5 10 L3 12 L1 10 L-1 12 L-3 10 L-5 12 L-7 10Z" fill="var(--a-paper)"/>
+  <path d="M-4 -7 h8 M-4 -3 h8 M-4 1 h5 M-4 6 h8" stroke-width=".9" opacity=".6"/>
+</g>
+<g id="l-newspaper">
+  <rect x="-14" y="-10" width="28" height="20" rx="1" fill="var(--a-paper)"/>
+  <rect x="-11" y="-7" width="10" height="8" fill="var(--a-metal)" stroke="none"/>
+  <path d="M2 -6 h9 M2 -2 h9 M2 2 h9 M-11 5 h22" stroke-width=".9" opacity=".6"/>
+</g>
+<g id="l-calendar">
+  <rect x="-12" y="-11" width="24" height="23" rx="2" fill="var(--a-paper)"/>
+  <path d="M-12 -4 V-9 Q-12 -11 -10 -11 H10 Q12 -11 12 -9 V-4Z" fill="var(--a-red)"/>
+  <path d="M-6 -13 v4 M6 -13 v4" stroke-width="1.6"/>
+</g>
+<g id="l-clock">
+  <circle r="12" fill="var(--a-paper)"/>
+  <path d="M0 0 V-7 M0 0 L5 3" fill="none" stroke-width="1.6"/>
+  <circle r="1.2" fill="var(--a-ink)"/>
+</g>
+<g id="l-alarm">
+  <path d="M-9 -9 L-12 -12 M9 -9 L12 -12" stroke-width="2"/>
+  <path d="M-12 -8 a5 5 0 0 1 7 -6Z M12 -8 a5 5 0 0 0 -7 -6Z" fill="var(--a-red)"/>
+  <circle r="11" fill="var(--a-red)"/><circle r="8" fill="var(--a-paper)"/>
+  <path d="M0 0 V-5 M0 0 L4 2" fill="none" stroke-width="1.5"/>
+  <path d="M-7 10 l-3 4 M7 10 l3 4" stroke-width="2"/>
+</g>
+<g id="l-thermo">
+  <path d="M-2.5 -14 Q-2.5 -17 0 -17 Q2.5 -17 2.5 -14 V3 A5 5 0 1 1 -2.5 3Z" fill="var(--a-paper)"/>
+  <path d="M0 -6 V6" stroke-width="2.4" stroke="var(--a-red)"/><circle cy="7" r="3" fill="var(--a-red)" stroke="none"/>
+</g>
+<g id="l-pill">
+  <rect x="-7" y="-3.5" width="14" height="7" rx="3.5" fill="var(--a-paper)"/>
+  <path d="M0 -3.5 V3.5 A0 0 0 0 1 0 3.5 H3.5 A3.5 3.5 0 0 0 3.5 -3.5 H0Z" fill="var(--a-red)"/>
+</g>
+<g id="l-bottle"><!-- сироп/бутылка, низ в 0 -->
+  <rect x="-3" y="-24" width="6" height="5" fill="var(--a-paper)"/>
+  <path d="M-3 -19 Q-7 -17 -7 -12 V0 H7 V-12 Q7 -17 3 -19Z" fill="var(--bottle,#c2502f)"/>
+  <rect x="-5" y="-11" width="10" height="7" fill="var(--a-paper)" stroke="none" opacity=".9"/>
+</g>
+<g id="l-glass"><!-- стакан воды, низ в 0 -->
+  <path d="M-5 -14 H5 L4 0 H-4Z" fill="var(--a-glass)"/>
+  <path d="M-4.6 -9 H4.6 L4 0 H-4Z" fill="var(--a-sea2)" stroke="none"/>
+</g>
+<g id="l-stetho" fill="none">
+  <path d="M-6 -12 V-4 Q-6 4 0 4 Q6 4 6 -4 V-12" stroke-width="1.8"/>
+  <path d="M0 4 V10 Q0 16 6 16" stroke-width="1.8"/>
+  <circle cx="9" cy="16" r="4" fill="var(--a-metal)" stroke-width="1.3"/>
+</g>
+<g id="l-virus">
+  <circle r="8" fill="var(--a-green)"/>
+  <path d="M0 -8 V-12 M0 8 V12 M-8 0 H-12 M8 0 H12 M-5.7 -5.7 L-8.5 -8.5 M5.7 5.7 L8.5 8.5 M-5.7 5.7 L-8.5 8.5 M5.7 -5.7 L8.5 -8.5" stroke-width="1.6"/>
+  <circle cx="-2.5" cy="-2" r="1.6" fill="var(--a-hill2)" stroke="none"/><circle cx="3" cy="2" r="2" fill="var(--a-hill2)" stroke="none"/>
+</g>
+<g id="l-key">
+  <circle cx="-7" r="5" fill="var(--a-yellow)"/><circle cx="-7" r="1.8" fill="var(--a-wall)"/>
+  <path d="M-2 -1.5 H12 V1.5 H10 V5 H7 V1.5 H-2Z" fill="var(--a-yellow)"/>
+</g>
+<g id="l-euro">
+  <circle r="9" fill="var(--a-yellow)"/>
+  <text y="4.2" text-anchor="middle" font-size="12" font-weight="800" fill="var(--a-wood2)" stroke="none" font-family="system-ui,sans-serif">€</text>
+</g>
+<g id="l-cash">
+  <rect x="-14" y="-8" width="28" height="16" rx="2" fill="#9fd39a"/>
+  <circle r="4.4" fill="#c9eac2"/>
+  <text y="2.8" text-anchor="middle" font-size="7" font-weight="800" fill="#2f6b3a" stroke="none" font-family="system-ui,sans-serif">€</text>
+</g>
+<g id="l-wallet">
+  <rect x="-13" y="-9" width="26" height="18" rx="3" fill="var(--wallet,#c0844c)"/>
+  <path d="M4 -4 H13 V4 H4 Q2 4 2 0 Q2 -4 4 -4Z" fill="var(--wallet2,#9a6232)"/>
+  <circle cx="6" r="1.4" fill="var(--a-yellow)"/>
+</g>
+<g id="l-card">
+  <rect x="-11" y="-7" width="22" height="14" rx="2" fill="var(--card,#3b7dd8)"/>
+  <rect x="-11" y="-4" width="22" height="3" fill="var(--a-dark)" stroke="none"/>
+  <rect x="-8" y="2" width="5" height="3" rx=".6" fill="var(--a-yellow)" stroke="none"/>
+</g>
+<g id="l-idcard">
+  <rect x="-12" y="-8" width="24" height="16" rx="2" fill="var(--a-paper)"/>
+  <circle cx="-5" cy="-1" r="3.2" fill="var(--a-skin)" stroke-width=".8"/><path d="M-9.5 5 Q-5 1 -0.5 5" fill="var(--a-blue)" stroke-width=".8"/>
+  <path d="M2 -3 h7 M2 1 h7 M2 5 h5" stroke-width=".9" opacity=".6"/>
+</g>
+<g id="l-jacket"><!-- куртка на вешалке, центр -->
+  <path d="M0 -20 Q0 -24 3 -23" fill="none" stroke-width="1.4"/>
+  <path d="M-14 -16 L0 -20 L14 -16" fill="none" stroke-width="1.4"/>
+  <path d="M-6 -17 L-15 -13 L-19 12 L-13 13 L-11 -2 L-11 16 H11 L11 -2 L13 13 L19 12 L15 -13 L6 -17 Q0 -13 -6 -17Z" fill="var(--jacket,#3d9a5e)"/>
+  <path d="M0 -14 V16" fill="none" stroke-width="1.2"/>
+  <path d="M-1.5 -12 h3 M-1.5 -6 h3 M-1.5 0 h3" stroke-width="1" opacity=".7"/>
+</g>
+<g id="l-tag">
+  <path d="M-6 -8 H6 V6 L0 10 L-6 6Z" fill="var(--a-paper)"/><circle cy="-4" r="1.4" fill="var(--a-wall)"/>
+</g>
+<g id="l-box">
+  <path d="M-14 -6 L0 -12 L14 -6 L0 0Z" fill="#e5c38f"/>
+  <path d="M-14 -6 V10 L0 16 V0Z" fill="#d6ab6c"/>
+  <path d="M14 -6 V10 L0 16 V0Z" fill="#c99a57"/>
+</g>
+<g id="l-bag"><!-- пакет из магазина, низ в 0 -->
+  <path d="M-11 -20 H11 L13 0 H-13Z" fill="var(--bag,var(--c,#d9772b))"/>
+  <path d="M-5 -20 Q-5 -28 0 -28 Q5 -28 5 -20" fill="none" stroke-width="1.6"/>
+</g>
+<g id="l-mirror">
+  <rect x="-12" y="-28" width="24" height="56" rx="12" fill="var(--a-wood)"/>
+  <rect x="-9" y="-25" width="18" height="50" rx="9" fill="var(--a-glass)"/>
+  <path d="M-4 -16 L2 -22 M-4 -8 L5 -17" stroke="var(--a-paper)" stroke-width="1.6"/>
+</g>
+<g id="l-curtain"><!-- примерочная, 40×60, верх в 0 -->
+  <path d="M-2 0 H42" stroke-width="2.4"/>
+  <path d="M0 1 Q4 30 2 60 H14 Q16 30 12 1Z" fill="var(--curtain,#b8477d)"/>
+  <path d="M40 1 Q36 30 38 60 H24 Q22 30 28 1Z" fill="var(--curtain,#b8477d)"/>
+</g>
+<g id="l-zip" fill="none">
+  <path d="M0 -10 V10" stroke-width="1.6" stroke-dasharray="1.6 1.4" stroke="var(--a-ink)"/>
+  <rect x="-2" y="-2" width="4" height="6" rx="1" fill="var(--a-metal)"/>
+</g>
+
+<!-- Связь и техника -->
+<g id="l-wifi" fill="none" stroke-width="2.4" stroke-linecap="round">
+  <path d="M-12 -4 Q0 -14 12 -4 M-8 0 Q0 -7 8 0 M-4 4 Q0 1 4 4"/>
+  <circle cy="8" r="1.8" fill="var(--a-ink)" stroke="none"/>
+</g>
+<g id="l-nowifi">
+  <use href="#l-wifi" stroke="var(--a-mute)"/>
+  <path d="M-12 -12 L12 12" stroke="var(--a-red)" stroke-width="2.6"/>
+</g>
+<g id="l-router">
+  <rect x="-16" y="-5" width="32" height="10" rx="3" fill="var(--a-paper)"/>
+  <path d="M-10 -5 L-13 -16 M10 -5 L13 -16" stroke-width="2"/>
+  <circle cx="-8" r="1.3" fill="var(--a-green)" stroke="none"/><circle cx="-3" r="1.3" fill="var(--a-red)" stroke="none"/><circle cx="2" r="1.3" fill="var(--a-red)" stroke="none"/>
+</g>
+<g id="l-signal">
+  <rect x="-9" y="2" width="4" height="5" fill="var(--a-green)"/><rect x="-3" y="-3" width="4" height="10" fill="var(--a-green)"/><rect x="3" y="-8" width="4" height="15" fill="var(--a-green)"/>
+</g>
+<g id="l-bell">
+  <path d="M-9 6 Q-8 4 -8 -2 Q-8 -10 0 -10 Q8 -10 8 -2 Q8 4 9 6Z" fill="var(--a-yellow)"/>
+  <circle cy="9" r="2.4" fill="var(--a-yellow)"/><circle cy="-11" r="1.6" fill="var(--a-yellow)"/>
+</g>
+<g id="l-badge"><!-- красный кружок уведомлений -->
+  <circle r="6" fill="var(--a-red)"/>
+</g>
+<g id="l-radio">
+  <rect x="-18" y="-10" width="36" height="22" rx="4" fill="var(--radio,#c2502f)"/>
+  <circle cx="-7" cy="1" r="6.5" fill="var(--a-dark)"/>
+  <rect x="3" y="-4" width="11" height="6" rx="1" fill="var(--a-paper)"/>
+  <path d="M-12 -10 L6 -20" stroke-width="1.6"/>
+</g>
+<g id="l-mic">
+  <rect x="-4" y="-14" width="8" height="14" rx="4" fill="var(--a-dark)"/>
+  <path d="M-7 -5 Q-7 4 0 4 Q7 4 7 -5 M0 4 V10 M-5 10 H5" fill="none" stroke-width="1.6"/>
+</g>
+<g id="l-tools">
+  <path d="M-10 10 L6 -6" stroke-width="3.4" stroke="var(--a-metal)"/>
+  <path d="M6 -6 l6 -2 l-2 -4 l-4 4 l-4 -2 Z" fill="var(--a-metal)"/>
+  <path d="M10 10 L-6 -6" stroke-width="3.4" stroke="var(--a-red)"/>
+  <path d="M-6 -6 L-11 -11" stroke-width="2" stroke="var(--a-metal)"/>
+</g>
+<g id="l-toolbox">
+  <rect x="-16" y="-6" width="32" height="16" rx="2" fill="var(--a-red)"/>
+  <path d="M-6 -6 V-11 H6 V-6" fill="none" stroke-width="2"/>
+  <path d="M-16 0 H16" stroke-width="1.2"/>
+</g>
+<g id="l-van">
+  <path d="M-30 6 V-14 Q-30 -18 -26 -18 H10 L22 -6 Q28 -5 28 0 V6Z" fill="var(--van,var(--a-paper))"/>
+  <path d="M12 -15 L20 -7 H12Z" fill="var(--a-glass)"/>
+  <circle cx="-17" cy="7" r="5" fill="var(--a-dark)"/><circle cx="16" cy="7" r="5" fill="var(--a-dark)"/>
+</g>
+
+<!-- Транспорт -->
+<g id="l-car"><!-- 50 шириной, центр снизу -->
+  <path d="M-25 0 V-8 Q-25 -12 -20 -12 L-13 -21 Q-11 -23 -8 -23 H9 Q12 -23 14 -21 L20 -12 Q25 -12 25 -8 V0Z" fill="var(--carc,#e0533d)"/>
+  <path d="M-11 -12 L-7 -19 H-1 V-12Z M2 -12 V-19 H8 L13 -12Z" fill="var(--a-glass)"/>
+  <circle cx="-14" r="5.5" fill="var(--a-dark)"/><circle cx="14" r="5.5" fill="var(--a-dark)"/>
+  <circle cx="-14" r="2" fill="var(--a-metal)"/><circle cx="14" r="2" fill="var(--a-metal)"/>
+</g>
+<g id="l-bus"><!-- 80 шириной, центр снизу -->
+  <rect x="-40" y="-36" width="80" height="32" rx="5" fill="var(--busc,#3d9a5e)"/>
+  <rect x="-35" y="-31" width="12" height="11" rx="1.5" fill="var(--a-glass)"/>
+  <rect x="-20" y="-31" width="12" height="11" rx="1.5" fill="var(--a-glass)"/>
+  <rect x="-5" y="-31" width="12" height="11" rx="1.5" fill="var(--a-glass)"/>
+  <rect x="10" y="-31" width="12" height="11" rx="1.5" fill="var(--a-glass)"/>
+  <rect x="26" y="-31" width="10" height="22" rx="1.5" fill="var(--a-glass)"/>
+  <path d="M-40 -14 H24" stroke-width="1" fill="none"/>
+  <circle cx="-24" cy="-3" r="6" fill="var(--a-dark)"/><circle cx="24" cy="-3" r="6" fill="var(--a-dark)"/>
+</g>
+<g id="l-boat"><!-- рыбацкая лодка, ватерлиния в 0 -->
+  <path d="M-30 -8 H30 Q26 4 18 6 H-20 Q-28 2 -30 -8Z" fill="var(--boat,#e0533d)"/>
+  <path d="M-29 -4 H29" stroke="var(--a-paper)" stroke-width="2.4"/>
+  <rect x="-6" y="-20" width="16" height="12" rx="1" fill="var(--a-paper)"/>
+  <rect x="-2" y="-17" width="5" height="5" fill="var(--a-glass)" stroke-width=".8"/>
+  <path d="M-18 -8 V-34 M-18 -32 L-4 -8" fill="none" stroke-width="1.6"/>
+</g>
+<g id="l-sailboat">
+  <path d="M-16 -2 H16 Q12 6 -12 6Z" fill="var(--a-paper)"/>
+  <path d="M0 -2 V-30 L14 -6Z" fill="var(--a-paper)"/>
+  <path d="M-2 -26 L-12 -6 H-2Z" fill="var(--a-sea2)"/>
+</g>
+<g id="l-plane">
+  <path d="M-22 0 Q-22 -4 -16 -4 H18 Q24 -4 26 0 Q24 4 18 4 H-16 Q-22 4 -22 0Z" fill="var(--a-paper)"/>
+  <path d="M-2 -3 L-12 -16 H-6 L8 -3Z M-2 3 L-10 14 H-4 L8 3Z M-18 -3 L-22 -12 H-17 L-11 -3Z" fill="var(--a-blue)"/>
+  <path d="M18 -2 h4" stroke-width="1.4"/>
+</g>
+<g id="l-chains" fill="none" stroke-width="2.2" stroke="var(--a-metal)">
+  <ellipse cx="-12" rx="5" ry="3"/><ellipse cx="-4" rx="5" ry="3"/><ellipse cx="4" rx="5" ry="3"/><ellipse cx="12" rx="5" ry="3"/>
+</g>
+<g id="l-parking">
+  <rect x="-1.2" y="0" width="2.4" height="26" fill="var(--a-metal)"/>
+  <rect x="-9" y="-16" width="18" height="18" rx="3" fill="var(--a-blue)"/>
+  <text y="-2.5" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" stroke="none" font-family="system-ui,sans-serif">P</text>
+</g>
+<g id="l-busstop">
+  <rect x="-1.2" y="-40" width="2.4" height="40" fill="var(--a-metal)"/>
+  <circle cy="-44" r="7" fill="var(--a-yellow)"/>
+  <path d="M-3.5 -46 h7 v4 h-7Z" fill="var(--a-green)" stroke-width=".8"/>
+</g>
+
+<!-- Природа и город -->
+<g id="l-sun" stroke="none">
+  <circle r="13" fill="var(--a-sun)" opacity=".35"/>
+  <circle r="9" fill="var(--a-sun)"/>
+</g>
+<g id="l-sunrise" stroke="none">
+  <circle r="20" fill="var(--a-sun)" opacity=".3"/>
+  <circle r="13" fill="var(--a-sunrise)"/>
+</g>
+<g id="l-moon" stroke="none">
+  <path d="M4 -10 A10 10 0 1 0 10 6 A8 8 0 1 1 4 -10Z" fill="#f5e3a1"/>
+</g>
+<path id="l-cloud" d="M-14 4 Q-16 -4 -8 -4 Q-6 -11 2 -10 Q8 -12 10 -5 Q17 -5 16 4Z" fill="var(--a-cloud)" stroke="none"/>
+<g id="l-snow" fill="none" stroke="var(--a-snowf)" stroke-width="1.4">
+  <path d="M0 -5 V5 M-4.3 -2.5 L4.3 2.5 M-4.3 2.5 L4.3 -2.5"/>
+</g>
+<g id="l-drop">
+  <path d="M0 -10 Q7 -1 7 3 A7 7 0 0 1 -7 3 Q-7 -1 0 -10Z" fill="var(--a-sea2)"/>
+  <path d="M-3 2 Q-3 5 0 6" fill="none" stroke="var(--a-paper)" stroke-width="1.3"/>
+</g>
+<g id="l-pine">
+  <path d="M0 -36 L10 -20 H5 L13 -8 H6 L15 4 H-15 L-6 -8 H-13 L-5 -20 H-10Z" fill="var(--a-pine)"/>
+  <rect x="-2" y="4" width="4" height="6" fill="var(--a-wood2)"/>
+</g>
+<g id="l-tree">
+  <circle cy="-20" r="13" fill="var(--a-hill2)"/>
+  <rect x="-2" y="-8" width="4" height="12" fill="var(--a-wood2)"/>
+</g>
+<g id="l-palm">
+  <path d="M0 0 Q3 -16 1 -30" fill="none" stroke="var(--a-wood)" stroke-width="3"/>
+  <path d="M1 -30 Q-10 -36 -18 -28 Q-8 -32 1 -30Z M1 -30 Q12 -37 19 -28 Q10 -32 1 -30Z M1 -30 Q-4 -40 -12 -40 Q-4 -36 1 -30Z M1 -30 Q8 -42 14 -40 Q6 -36 1 -30Z" fill="var(--a-green)"/>
+</g>
+<g id="l-mountains" stroke="none">
+  <path d="M-60 30 L-22 -22 L4 8 L26 -14 L64 30Z" fill="var(--a-mount)"/>
+  <path d="M-22 -22 L-30 -11 L-25 -13 L-20 -9 L-15 -13 L-12 -9Z M26 -14 L20 -6 L24 -7 L28 -4 L31 -8Z" fill="var(--a-snow)"/>
+</g>
+<g id="l-house">
+  <rect x="-16" y="-20" width="32" height="20" fill="var(--house,var(--a-paper))"/>
+  <path d="M-20 -19 L0 -34 L20 -19Z" fill="var(--roof,#c2502f)"/>
+  <rect x="-4" y="-12" width="8" height="12" fill="var(--a-wood)"/>
+  <rect x="-13" y="-15" width="6" height="6" fill="var(--a-glass)"/><rect x="7" y="-15" width="6" height="6" fill="var(--a-glass)"/>
+</g>
+<g id="l-flats"><!-- многоквартирный дом, низ в 0 -->
+  <rect x="-20" y="-64" width="40" height="64" fill="var(--flats,#f3e3c3)"/>
+  <rect x="-22" y="-66" width="44" height="4" fill="var(--a-metal)"/>
+  <g fill="var(--a-glass)">
+    <rect x="-15" y="-58" width="9" height="8"/><rect x="-4" y="-58" width="9" height="8"/><rect x="7" y="-58" width="9" height="8"/>
+    <rect x="-15" y="-44" width="9" height="8"/><rect x="-4" y="-44" width="9" height="8"/><rect x="7" y="-44" width="9" height="8"/>
+    <rect x="-15" y="-30" width="9" height="8"/><rect x="-4" y="-30" width="9" height="8"/><rect x="7" y="-30" width="9" height="8"/>
+  </g>
+  <rect x="-5" y="-13" width="10" height="13" fill="var(--a-wood)"/>
+</g>
+<g id="l-office"><!-- офисное здание, низ в 0 -->
+  <rect x="-22" y="-70" width="44" height="70" fill="var(--a-glass)"/>
+  <path d="M-22 -56 H22 M-22 -42 H22 M-22 -28 H22 M-22 -14 H22 M-7 -70 V0 M8 -70 V0" fill="none" stroke-width="1"/>
+  <rect x="-6" y="-12" width="12" height="12" fill="var(--a-dark)"/>
+</g>
+<g id="l-church">
+  <rect x="-14" y="-22" width="28" height="22" fill="var(--a-paper)"/>
+  <path d="M-10 -22 A10 10 0 0 1 10 -22Z" fill="var(--a-blue)"/>
+  <path d="M0 -32 V-38 M-2.5 -36 H2.5" stroke-width="1.4"/>
+  <path d="M-4 0 V-9 A4 4 0 0 1 4 -9 V0Z" fill="var(--a-blue)"/>
+</g>
+<g id="l-tavern">
+  <rect x="-30" y="-26" width="60" height="26" fill="var(--a-paper)"/>
+  <path d="M-34 -25 L0 -40 L34 -25Z" fill="#c2502f"/>
+  <rect x="-24" y="-18" width="11" height="10" fill="var(--a-glass)"/><rect x="13" y="-18" width="11" height="10" fill="var(--a-glass)"/>
+  <rect x="-5" y="-16" width="10" height="16" fill="var(--a-blue)"/>
+</g>
+<g id="l-port">
+  <path d="M-60 0 H40 V8 H-60Z" fill="var(--a-metal)"/>
+  <path d="M-50 0 V-6 M-20 0 V-6 M10 0 V-6" stroke-width="2.4"/>
+</g>
+<g id="l-anchor" fill="none" stroke-width="2.6">
+  <circle cy="-12" r="3"/><path d="M0 -9 V12 M-7 -4 H7 M-11 4 Q-10 12 0 12 Q10 12 11 4"/>
+</g>
+<g id="l-fish">
+  <path d="M-12 0 Q-4 -9 6 -3 L13 -8 L12 0 L13 8 L6 3 Q-4 9 -12 0Z" fill="var(--fish,#7cc0ec)"/>
+  <circle cx="-6" cy="-1" r="1.3" fill="var(--a-ink)" stroke="none"/>
+</g>
+<g id="l-net" fill="none" stroke-width=".9" stroke="var(--a-ink)">
+  <path d="M-20 -14 Q0 -20 20 -14 L14 14 Q0 20 -14 14Z" fill="var(--a-sea2)" fill-opacity=".25"/>
+  <path d="M-12 -16 L-8 16 M-4 -17 L-2 17 M4 -17 L4 17 M12 -16 L9 16 M-18 -6 Q0 -10 18 -6 M-16 4 Q0 0 16 4"/>
+</g>
+<g id="l-fuel">
+  <rect x="-10" y="-14" width="20" height="26" rx="2" fill="var(--a-red)"/>
+  <rect x="-6" y="-10" width="12" height="7" fill="var(--a-paper)"/>
+  <path d="M10 -8 Q16 -8 16 0 V8 Q16 12 13 11" fill="none" stroke-width="1.8"/>
+</g>
+<g id="l-wave" fill="none" stroke="var(--a-sea2)" stroke-width="2.4">
+  <path d="M-30 0 q7.5 -5 15 0 t15 0 t15 0 t15 0"/>
+</g>
+<g id="l-tap">
+  <path d="M-14 -10 H4 Q10 -10 10 -4 V2 H5 V-4 Q5 -5 4 -5 H-14Z" fill="var(--a-metal)"/>
+  <rect x="-6" y="-16" width="8" height="5" rx="1" fill="var(--a-metal)"/>
+</g>
+<g id="l-shower">
+  <path d="M-20 30 V-12 Q-20 -20 -12 -20 H0 V-14" fill="none" stroke-width="2.4" stroke="var(--a-metal)"/>
+  <path d="M-8 -14 H8 L5 -10 H-5Z" fill="var(--a-metal)"/>
+  <path d="M-4 -6 l-2 6 M0 -6 v6 M4 -6 l2 6 M-3 4 l-1 4 M3 4 l1 4" stroke="var(--a-sea2)" stroke-width="1.6"/>
+</g>
+<g id="l-reservoir"><!-- водохранилище с низким уровнем, ширина 100, низ в 0 -->
+  <path d="M-50 -24 L-36 0 H36 L50 -24Z" fill="var(--a-sand)"/>
+  <path d="M-30 -8 Q0 -12 30 -8 L26 0 H-26Z" fill="var(--a-sea)"/>
+  <path d="M-44 -18 H44" stroke="var(--a-wood2)" stroke-dasharray="3 3" stroke-width="1"/>
+</g>
+<g id="l-desal"><!-- опреснительная станция, низ в 0 -->
+  <rect x="-30" y="-24" width="40" height="24" fill="var(--a-paper)"/>
+  <rect x="12" y="-36" width="8" height="36" fill="var(--a-metal)"/>
+  <circle cx="-18" cy="-12" r="6" fill="var(--a-glass)"/><circle cx="-2" cy="-12" r="6" fill="var(--a-glass)"/>
+  <path d="M16 -36 q-4 -6 2 -10 q6 -4 2 -10" fill="none" stroke="var(--a-cloud)" stroke-width="3"/>
+  <path d="M20 -8 H34" stroke-width="3" stroke="var(--a-sea2)"/>
+</g>
+<g id="l-bolt">
+  <path d="M2 -14 L-8 2 H-1 L-4 14 L8 -3 H1Z" fill="var(--a-yellow)"/>
+</g>
+<g id="l-factory">
+  <path d="M-24 0 V-20 L-12 -28 V-20 L0 -28 V-20 L12 -28 V0Z" fill="var(--a-metal)"/>
+  <rect x="14" y="-40" width="7" height="40" fill="var(--a-metal)"/>
+  <path d="M17 -42 q-6 -6 0 -12 q6 -6 0 -12" fill="none" stroke="var(--a-mute)" stroke-width="3" opacity=".6"/>
+</g>
+<g id="l-gov"><!-- здание с колоннами -->
+  <path d="M-28 -26 L0 -40 L28 -26Z" fill="var(--a-paper)"/>
+  <rect x="-26" y="-26" width="52" height="4" fill="var(--a-paper)"/>
+  <path d="M-20 -22 V-4 M-10 -22 V-4 M0 -22 V-4 M10 -22 V-4 M20 -22 V-4" stroke-width="3.4" stroke="var(--a-metal)"/>
+  <rect x="-28" y="-4" width="56" height="4" fill="var(--a-paper)"/>
+</g>
+<g id="l-sign-no"><!-- перечёркнутый круг -->
+  <circle r="12" fill="none" stroke="var(--a-red)" stroke-width="3"/>
+  <path d="M-8.5 -8.5 L8.5 8.5" stroke="var(--a-red)" stroke-width="3"/>
+</g>
+<g id="l-check">
+  <circle r="10" fill="var(--a-green)"/>
+  <path d="M-5 0 L-1.5 4 L5.5 -4" fill="none" stroke="#fff" stroke-width="2.4"/>
+</g>
+<g id="l-cross">
+  <circle r="10" fill="var(--a-red)"/>
+  <path d="M-4 -4 L4 4 M4 -4 L-4 4" fill="none" stroke="#fff" stroke-width="2.4"/>
+</g>
+<g id="l-heart">
+  <path d="M0 8 C-12 0 -11 -9 -5 -9 Q-2 -9 0 -5 Q2 -9 5 -9 C11 -9 12 0 0 8Z" fill="var(--a-red)"/>
+</g>
+<g id="l-star">
+  <path d="M0 -9 L2.6 -3 L9 -2.8 L4 1.4 L5.6 8 L0 4.4 L-5.6 8 L-4 1.4 L-9 -2.8 L-2.6 -3Z" fill="var(--a-yellow)"/>
+</g>
+<g id="l-bulb">
+  <circle cy="-4" r="9" fill="var(--a-yellow)"/>
+  <rect x="-4.5" y="4" width="9" height="6" rx="1" fill="var(--a-metal)"/>
+  <path d="M-12 -16 l3 3 M12 -16 l-3 3 M0 -20 v-4 M-16 -4 h-4 M16 -4 h4" stroke="var(--a-yellow)" stroke-width="1.8"/>
+</g>
+<g id="l-bubble"><!-- облачко реплики 34×20, хвост вниз-влево, центр -->
+  <path d="M-15 -10 H15 Q18 -10 18 -7 V5 Q18 8 15 8 H-4 L-10 14 L-9 8 H-15 Q-18 8 -18 5 V-7 Q-18 -10 -15 -10Z" fill="var(--a-paper)"/>
+</g>
+<g id="l-bubble-r"><!-- то же, хвост вниз-вправо -->
+  <path d="M-15 -10 H15 Q18 -10 18 -7 V5 Q18 8 15 8 H9 L10 14 L4 8 H-15 Q-18 8 -18 5 V-7 Q-18 -10 -15 -10Z" fill="var(--a-paper)"/>
+</g>
+<g id="l-think"><!-- облачко мысли -->
+  <path d="M-16 0 Q-20 -10 -10 -11 Q-6 -18 3 -15 Q12 -18 15 -10 Q22 -6 16 2 Q12 7 2 5 Q-6 8 -12 5 Q-19 6 -16 0Z" fill="var(--a-paper)"/>
+  <circle cx="-14" cy="11" r="2.4" fill="var(--a-paper)"/><circle cx="-18" cy="16" r="1.4" fill="var(--a-paper)"/>
+</g>
+<g id="l-question">
+  <circle r="10" fill="var(--a-blue)"/>
+  <text y="5" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" stroke="none" font-family="system-ui,sans-serif">?</text>
+</g>
+<g id="l-exclaim">
+  <circle r="10" fill="var(--a-red)"/>
+  <text y="5" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" stroke="none" font-family="system-ui,sans-serif">!</text>
+</g>
+<g id="l-zzz" fill="none" stroke-width="1.4">
+  <path d="M0 0 h6 l-6 6 h6 M8 -8 h4 l-4 4 h4 M14 -14 h3 l-3 3 h3"/>
+</g>
+<g id="l-sweat">
+  <path d="M0 -5 q3 4 0 6 q-3 -2 0 -6Z" fill="#7cc0ec" stroke-width=".8"/>
+</g>
+<g id="l-sparkle" stroke="none">
+  <path d="M0 -6 Q1 -1 6 0 Q1 1 0 6 Q-1 1 -6 0 Q-1 -1 0 -6Z" fill="var(--a-yellow)"/>
+</g>
+<g id="l-arrow-up" fill="none" stroke-width="3" stroke="var(--a-green)">
+  <path d="M-12 8 L-4 0 L2 4 L12 -8 M5 -8 H12 V-1"/>
+</g>
+<g id="l-arrow-down" fill="none" stroke-width="3" stroke="var(--a-red)">
+  <path d="M-12 -8 L-4 0 L2 -4 L12 8 M5 8 H12 V1"/>
+</g>
+<g id="l-chart">
+  <rect x="-16" y="-12" width="32" height="24" rx="2" fill="var(--a-paper)"/>
+  <rect x="-11" y="2" width="5" height="6" fill="var(--a-blue)" stroke="none"/><rect x="-3" y="-3" width="5" height="11" fill="var(--a-blue)" stroke="none"/><rect x="5" y="-8" width="5" height="16" fill="var(--a-green)" stroke="none"/>
+</g>
+<g id="l-hourglass">
+  <path d="M-8 -12 H8 M-8 12 H8" stroke-width="2.4"/>
+  <path d="M-6 -11 H6 Q6 -4 0 0 Q6 4 6 11 H-6 Q-6 4 0 0 Q-6 -4 -6 -11Z" fill="var(--a-glass)"/>
+  <path d="M-3.5 -7 H3.5 L0 -1Z M0 3 L-4 10 H4Z" fill="var(--a-sand2)" stroke="none"/>
+</g>
+<g id="l-map">
+  <path d="M-16 -10 L-6 -13 L6 -10 L16 -13 V10 L6 13 L-6 10 L-16 13Z" fill="var(--a-paper)"/>
+  <path d="M-6 -13 V10 M6 -10 V13" fill="none" stroke-width=".9"/>
+  <path d="M-12 4 Q-4 -2 2 2 T12 -4" fill="none" stroke="var(--a-red)" stroke-width="1.4" stroke-dasharray="2 1.6"/>
+</g>
+<g id="l-pin">
+  <path d="M0 10 Q-8 0 -8 -4 A8 8 0 0 1 8 -4 Q8 0 0 10Z" fill="var(--a-red)"/>
+  <circle cy="-4" r="3" fill="var(--a-paper)"/>
+</g>
+<g id="l-scales">
+  <path d="M0 -14 V12 M-8 12 H8 M-16 -10 H16" fill="none" stroke-width="1.8"/>
+  <path d="M-16 -10 L-22 2 H-10Z M16 -10 L10 2 H22Z" fill="none" stroke-width="1"/>
+  <path d="M-22 2 Q-16 7 -10 2Z M10 2 Q16 7 22 2Z" fill="var(--a-yellow)"/>
+</g>
+<g id="l-flask">
+  <path d="M-3 -14 H3 V-4 L10 10 Q11 13 8 13 H-8 Q-11 13 -10 10 L-3 -4Z" fill="var(--a-paper)"/>
+  <path d="M-6.5 3 H6.5 L10 10 Q11 13 8 13 H-8 Q-11 13 -10 10Z" fill="var(--a-green)"/>
+</g>
+<g id="l-grad"><!-- академическая шапочка -->
+  <path d="M-16 -4 L0 -11 L16 -4 L0 3Z" fill="var(--a-dark)"/>
+  <path d="M-9 -1 V6 Q0 11 9 6 V-1 L0 3Z" fill="var(--a-dark)"/>
+  <path d="M14 -3 V7" stroke="var(--a-yellow)" stroke-width="1.4"/>
+</g>
+<g id="l-tv">
+  <rect x="-20" y="-14" width="40" height="26" rx="2" fill="var(--a-dark)"/>
+  <rect x="-17" y="-11" width="34" height="20" fill="var(--a-screen)" stroke="none"/>
+  <path d="M-8 12 L-10 17 M8 12 L10 17" stroke-width="2"/>
+</g>
+<g id="l-aquarium">
+  <rect x="-30" y="-22" width="60" height="44" rx="3" fill="var(--a-glass)" fill-opacity=".55"/>
+  <path d="M-29 -14 Q-15 -17 0 -14 T29 -14" fill="none" stroke="var(--a-sea2)" stroke-width="1.4"/>
+  <rect x="-30" y="16" width="60" height="6" fill="var(--a-sand)" stroke="none"/>
+</g>
+<g id="l-bread">
+  <path d="M-14 4 Q-16 -8 0 -9 Q16 -8 14 4Z" fill="#e0a85a"/>
+  <path d="M-7 -6 l-3 6 M0 -7 l-2 7 M7 -6 l-2 6" stroke-width="1.1" fill="none"/>
+</g>
+<g id="l-plate"><!-- тарелка с едой, центр -->
+  <ellipse rx="16" ry="5" fill="var(--a-paper)"/>
+  <ellipse cy="-2" rx="9" ry="4" fill="var(--food,#e0a85a)"/>
+</g>
+<g id="l-grill"><!-- шашлык/сувла на тарелке -->
+  <ellipse rx="16" ry="5" fill="var(--a-paper)"/>
+  <rect x="-10" y="-6" width="20" height="5" rx="2.5" fill="#a5582c"/>
+  <path d="M-14 -3.5 H14" stroke-width="1"/>
+  <circle cx="9" cy="-1" r="2" fill="var(--a-green)" stroke="none"/>
+</g>
+<g id="l-flaouna">
+  <path d="M-12 -12 Q0 -16 12 -12 Q16 0 12 12 Q0 16 -12 12 Q-16 0 -12 -12Z" fill="#e8b25a"/>
+  <path d="M-6 -6 H6 V6 H-6Z" fill="#f7dc8a"/>
+  <g fill="var(--a-ink)" stroke="none"><circle cx="-8" cy="-9" r=".6"/><circle cx="2" cy="-11" r=".6"/><circle cx="9" cy="-4" r=".6"/><circle cx="-10" cy="3" r=".6"/><circle cx="6" cy="9" r=".6"/><circle cx="-3" cy="10" r=".6"/></g>
+</g>
+<g id="l-cheese">
+  <path d="M-12 6 V-2 L10 -8 L12 -4 V6Z" fill="#f7d36a"/>
+  <path d="M-12 -2 L12 -4" fill="none" stroke-width="1"/>
+  <circle cx="-4" cy="2" r="1.6" fill="#e6b93a" stroke="none"/><circle cx="5" cy="1" r="1.2" fill="#e6b93a" stroke="none"/>
+</g>
+<g id="l-egg">
+  <ellipse rx="5" ry="6.5" fill="#fff6e6"/>
+</g>
+<g id="l-bowl">
+  <path d="M-12 -2 H12 Q11 9 0 9 Q-11 9 -12 -2Z" fill="var(--bowl,var(--a-paper))"/>
+  <ellipse cy="-2" rx="12" ry="2.5" fill="var(--food,#7a4b2a)"/>
+</g>
+<g id="l-mint">
+  <path d="M0 8 V-6" stroke="var(--a-hill2)" stroke-width="1.4"/>
+  <path d="M0 -2 Q-8 -4 -7 -10 Q-1 -9 0 -2Z M0 -4 Q7 -6 7 -12 Q1 -11 0 -4Z M0 3 Q-7 2 -7 -3 Q-1 -3 0 3Z" fill="var(--a-green)"/>
+</g>
+<g id="l-dough">
+  <path d="M-18 4 Q-20 -6 -6 -8 Q10 -10 18 -2 Q20 6 0 7 Q-14 8 -18 4Z" fill="#f6e2b8"/>
+</g>
+<g id="l-rollingpin">
+  <rect x="-14" y="-3.5" width="28" height="7" rx="3.5" fill="var(--a-wood)"/>
+  <path d="M-14 0 H-20 M14 0 H20" stroke="var(--a-wood2)" stroke-width="3"/>
+</g>
+<g id="l-oven"><!-- дровяная печь во дворе, низ в 0 -->
+  <path d="M-22 0 V-10 Q-22 -32 0 -32 Q22 -32 22 -10 V0Z" fill="var(--a-oven)"/>
+  <path d="M-8 0 V-8 Q-8 -16 0 -16 Q8 -16 8 -8 V0Z" fill="var(--a-dark)"/>
+  <path d="M-5 0 Q-6 -6 -2 -9 Q-1 -5 1 -7 Q3 -9 2 -12 Q7 -7 5 0Z" fill="var(--a-fire)" stroke="none"/>
+</g>
+<g id="l-fire" stroke="none">
+  <path d="M-8 8 Q-12 -2 -4 -8 Q-4 -2 0 -3 Q-2 -10 4 -14 Q4 -6 8 -3 Q12 2 8 8Z" fill="var(--a-fire)"/>
+  <path d="M-3 8 Q-5 2 0 -2 Q1 3 4 3 Q6 6 3 8Z" fill="var(--a-yellow)"/>
+</g>
+<g id="l-smoke" fill="none" stroke="var(--a-mute)" stroke-width="2.4" opacity=".5">
+  <path d="M0 0 q-6 -6 0 -12 q6 -6 0 -12 M8 -4 q-5 -5 0 -10 q5 -5 0 -10"/>
+</g>
+<g id="l-boots">
+  <path d="M-12 -12 H-4 V-2 L2 0 V4 H-12Z M2 -12 H10 V-2 L16 0 V4 H2Z" fill="var(--a-wood2)"/>
+</g>
+<g id="l-gloves">
+  <path d="M-12 8 V-2 Q-14 -6 -12 -8 L-10 -4 V-10 Q-10 -12 -8 -12 Q-6 -12 -6 -10 V-4 L-3 -6 Q-1 -6 -2 -3 L-3 8Z" fill="var(--a-red)"/>
+  <path d="M3 8 V-2 Q1 -6 3 -8 L5 -4 V-10 Q5 -12 7 -12 Q9 -12 9 -10 V-4 L12 -6 Q14 -6 13 -3 L12 8Z" fill="var(--a-red)"/>
+  <path d="M-12 4 H-3 M3 4 H12" stroke="var(--a-paper)" stroke-width="2"/>
+</g>
+<g id="l-handshake">
+  <path d="M-24 2 L-12 -6 L0 -2 L-8 6 L-14 4Z" fill="var(--a-skin)"/>
+  <path d="M24 2 L12 -6 L-2 -4 Q-4 -1 -1 1 L6 -1 L10 6 L14 4Z" fill="var(--a-skin2)"/>
+  <path d="M-30 -2 L-24 2 L-28 10 L-34 6Z" fill="var(--a-blue)"/><path d="M30 -2 L24 2 L28 10 L34 6Z" fill="var(--a-dark)"/>
+</g>
+<g id="l-briefcase">
+  <rect x="-15" y="-9" width="30" height="20" rx="2.5" fill="var(--a-wood)"/>
+  <path d="M-5 -9 V-13 H5 V-9" fill="none" stroke-width="2"/>
+  <path d="M-15 -1 H15" stroke-width="1"/>
+  <rect x="-2" y="-3" width="4" height="4" fill="var(--a-yellow)" stroke-width=".8"/>
+</g>
+<g id="l-cv"><!-- резюме -->
+  <use href="#l-paper"/>
+  <circle cx="-4" cy="-6" r="2.6" fill="var(--a-skin)" stroke-width=".8"/>
+</g>
+<g id="l-flag-gr">
+  <path d="M0 14 V-14" stroke-width="1.6"/>
+  <rect x="0" y="-14" width="22" height="15" fill="#2f6fc6" stroke-width="1"/>
+  <path d="M0 -10.7 H22 M0 -7.4 H22 M0 -4.1 H22 M0 -0.8 H22" stroke="#fff" stroke-width="1.6" fill="none"/>
+  <rect x="0" y="-14" width="9" height="8.3" fill="#2f6fc6" stroke="none"/>
+  <path d="M4.5 -14 V-5.7 M0 -9.9 H9" stroke="#fff" stroke-width="1.6"/>
+</g>
+<g id="l-gamepad"><!-- кнопка звонка/номер -->
+  <rect x="-12" y="-12" width="24" height="24" rx="3" fill="var(--a-paper)"/>
+  <g fill="var(--a-metal)" stroke="none"><circle cx="-6" cy="-6" r="2"/><circle cx="0" cy="-6" r="2"/><circle cx="6" cy="-6" r="2"/><circle cx="-6" cy="0" r="2"/><circle cx="0" cy="0" r="2"/><circle cx="6" cy="0" r="2"/><circle cx="-6" cy="6" r="2"/><circle cx="0" cy="6" r="2"/><circle cx="6" cy="6" r="2"/></g>
+</g>
+<g id="l-plug">
+  <rect x="-6" y="-6" width="12" height="12" rx="2" fill="var(--a-paper)"/>
+  <path d="M-3 -6 V-12 M3 -6 V-12 M0 6 Q0 14 10 14" fill="none" stroke-width="1.8"/>
+</g>
+<g id="l-speaker" fill="none">
+  <path d="M-10 -5 H-5 L3 -12 V12 L-5 5 H-10Z" fill="var(--a-dark)"/>
+  <path d="M7 -6 Q11 0 7 6 M10 -10 Q17 0 10 10" stroke-width="1.8" stroke="var(--a-red)"/>
+</g>
+<g id="l-mask-cough" fill="none"><!-- облачко кашля -->
+  <path d="M0 0 q4 -3 8 0 q4 -3 8 0 M2 5 q4 -3 8 0" stroke-width="1.4" stroke="var(--a-mute)"/>
+</g>
+<g id="l-sofa-small">
+  <rect width="34" height="14" rx="5" fill="var(--sofa,#8a63d2)"/>
+  <rect x="-3" y="6" width="40" height="12" rx="4" fill="var(--sofa,#8a63d2)"/>
+</g>
+<g id="l-whiteboard">
+  <rect x="-24" y="-16" width="48" height="30" rx="2" fill="var(--a-paper)"/>
+  <path d="M-18 -8 h20 M-18 -2 h28 M-18 4 h14" stroke="var(--a-blue)" stroke-width="1.6"/>
+  <path d="M-12 14 L-16 26 M12 14 L16 26" stroke-width="2"/>
+</g>
+<g id="l-sticky">
+  <rect x="-6" y="-6" width="12" height="12" fill="var(--sticky,#ffe17a)"/>
+</g>
+
+<!-- ===== Добавлено для второй партии текстов ===== -->
+<g id="l-turtle">
+  <ellipse cx="13" cy="0" rx="5" ry="4" fill="var(--a-green)"/>
+  <path d="M-8 4 l-5 4 M8 4 l5 4 M-8 -4 l-5 -4 M8 -4 l5 -4" stroke="var(--a-green)" stroke-width="3.4"/>
+  <ellipse rx="11" ry="8.5" fill="var(--shell,#8a6a3a)"/>
+  <path d="M-4 -8 V8 M4 -8 V8 M-11 0 H11" fill="none" stroke-width=".9" opacity=".6"/>
+  <circle cx="15" cy="-1" r=".9" fill="var(--a-ink)" stroke="none"/>
+</g>
+<g id="l-tavli">
+  <rect x="-24" y="-14" width="48" height="28" rx="2" fill="var(--a-wood)"/>
+  <rect x="-21" y="-11" width="19" height="22" fill="#f3dfb4"/><rect x="2" y="-11" width="19" height="22" fill="#f3dfb4"/>
+  <path d="M-21 -11 l3 9 l3 -9 l3 9 l3 -9 l3 9 l3 -9 M2 -11 l3 9 l3 -9 l3 9 l3 -9 l3 9 l3 -9 M-21 11 l3 -9 l3 9 l3 -9 l3 9 l3 -9 l3 9 M2 11 l3 -9 l3 9 l3 -9 l3 9 l3 -9 l3 9" fill="#c2502f" stroke-width=".6"/>
+  <circle cx="-15" cy="6" r="2.2" fill="#fff"/><circle cx="-9" cy="6" r="2.2" fill="var(--a-dark)"/><circle cx="8" cy="-6" r="2.2" fill="#fff"/><circle cx="14" cy="-6" r="2.2" fill="var(--a-dark)"/>
+</g>
+<g id="l-dice">
+  <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#fff"/>
+  <g fill="var(--a-ink)" stroke="none"><circle cx="-2.4" cy="-2.4" r="1"/><circle r="1"/><circle cx="2.4" cy="2.4" r="1"/></g>
+</g>
+<g id="l-grapes">
+  <path d="M0 -14 q2 -4 6 -4" fill="none" stroke="var(--a-wood2)" stroke-width="1.6"/>
+  <path d="M2 -16 q8 -2 9 4 q-6 1 -9 -4Z" fill="var(--a-green)"/>
+  <g fill="var(--grape,#7a4fa8)"><circle cx="-5" cy="-9" r="3.6"/><circle cx="2" cy="-9" r="3.6"/><circle cx="-8" cy="-3" r="3.6"/><circle cx="-1" cy="-3" r="3.6"/><circle cx="6" cy="-3" r="3.6"/><circle cx="-4" cy="3" r="3.6"/><circle cx="3" cy="3" r="3.6"/><circle cx="0" cy="9" r="3.6"/></g>
+</g>
+<g id="l-bug">
+  <path d="M-6 -2 L-12 -6 M-6 2 L-12 2 M-6 5 L-11 10 M6 -2 L12 -6 M6 2 L12 2 M6 5 L11 10 M-2 -9 L-5 -14 M2 -9 L5 -14" fill="none" stroke-width="1.4"/>
+  <ellipse cy="2" rx="7" ry="9" fill="var(--a-red)"/><circle cy="-7" r="4" fill="var(--a-dark)"/>
+  <path d="M0 -6 V11" stroke-width="1"/><circle cx="-3" cy="2" r="1.4" fill="var(--a-ink)" stroke="none"/><circle cx="3.5" cy="6" r="1.4" fill="var(--a-ink)" stroke="none"/>
+</g>
+<g id="l-school">
+  <rect x="-40" y="-30" width="80" height="30" fill="var(--a-paper)"/>
+  <path d="M-12 -30 V-44 H12 V-30" fill="var(--a-paper)"/><path d="M-16 -43 L0 -54 L16 -43Z" fill="#c2502f"/>
+  <circle cy="-40" r="4" fill="var(--a-paper)"/><path d="M0 -40 V-42.5 M0 -40 H2" fill="none" stroke-width=".9"/>
+  <g fill="var(--a-glass)"><rect x="-34" y="-24" width="10" height="9"/><rect x="-20" y="-24" width="10" height="9"/><rect x="10" y="-24" width="10" height="9"/><rect x="24" y="-24" width="10" height="9"/></g>
+  <rect x="-6" y="-14" width="12" height="14" fill="var(--a-blue)"/>
+  <path d="M0 -54 V-62" stroke-width="1.2"/><path d="M0 -62 h8 v5 h-8Z" fill="#2f6fc6" stroke-width=".8"/>
+</g>
+<g id="l-masks">
+  <path d="M-16 -10 Q-8 -14 0 -10 V0 Q-8 10 -16 0Z" fill="var(--a-yellow)"/>
+  <path d="M-12 -5 h3 M-6 -5 h3 M-12 2 Q-8 6 -4 2" fill="none" stroke-width="1.2"/>
+  <path d="M2 -6 Q10 -10 18 -6 V4 Q10 14 2 4Z" fill="var(--a-purple)"/>
+  <path d="M5 -1 h3 M11 -1 h3 M6 8 Q10 4 14 8" fill="none" stroke-width="1.2"/>
+</g>
+<g id="l-envelope">
+  <rect x="-13" y="-9" width="26" height="18" rx="1.5" fill="var(--a-paper)"/>
+  <path d="M-13 -8 L0 2 L13 -8" fill="none"/>
+</g>
+<g id="l-passport">
+  <rect x="-9" y="-12" width="18" height="24" rx="2" fill="#8a2f3a"/>
+  <circle cy="-2" r="4.4" fill="none" stroke="var(--a-yellow)" stroke-width="1.1"/>
+  <path d="M-4 7 h8" stroke="var(--a-yellow)" stroke-width="1.1"/>
+</g>
+<g id="l-stamp">
+  <rect x="-5" y="-16" width="10" height="8" rx="3" fill="var(--a-wood)"/>
+  <rect x="-2" y="-8" width="4" height="5" fill="var(--a-wood2)"/>
+  <rect x="-10" y="-3" width="20" height="5" rx="1" fill="var(--a-red)"/>
+</g>
+<g id="l-tire">
+  <circle r="12" fill="var(--a-dark)"/><circle r="6" fill="var(--a-metal)"/><circle r="2" fill="var(--a-dark)"/>
+  <path d="M-12 0 h-0 M0 -12 v3 M0 12 v-3 M-12 0 h3 M12 0 h-3 M8.5 8.5 l-2 -2 M-8.5 -8.5 l2 2 M8.5 -8.5 l-2 2 M-8.5 8.5 l2 -2" stroke="var(--a-mute)" stroke-width="1.4"/>
+</g>
+<g id="l-wrench">
+  <path d="M-12 12 L4 -4" stroke="var(--a-metal)" stroke-width="5"/>
+  <path d="M2 -6 A7 7 0 1 1 6 -2 L9 -5 L5 -9Z" fill="var(--a-metal)"/>
+</g>
+<g id="l-notes" fill="var(--a-ink)">
+  <path d="M-8 6 V-8 L2 -10 V4" fill="none" stroke-width="1.6"/>
+  <ellipse cx="-10" cy="6" rx="3" ry="2.2"/><ellipse cx="0" cy="4" rx="3" ry="2.2"/>
+  <path d="M10 -2 V-12 L14 -10" fill="none" stroke-width="1.6"/><ellipse cx="8" cy="-2" rx="2.6" ry="2"/>
+</g>
+<g id="l-cake">
+  <rect x="-14" y="-6" width="28" height="12" rx="2" fill="#f2d4a0"/>
+  <path d="M-14 -2 Q-10 2 -6 -2 Q-2 2 2 -2 Q6 2 10 -2 Q12 1 14 -2 V-6 H-14Z" fill="var(--a-paper)"/>
+  <ellipse cy="7" rx="18" ry="3" fill="var(--a-paper)"/>
+  <circle cx="-6" cy="-8" r="2" fill="var(--a-red)"/><circle cx="4" cy="-8" r="2" fill="var(--a-red)"/>
+</g>
+<g id="l-firetruck">
+  <path d="M-40 -4 V-26 H8 V-4Z" fill="var(--a-red)"/>
+  <path d="M8 -4 V-26 H20 L30 -14 V-4Z" fill="var(--a-red)"/>
+  <path d="M12 -23 H19 L26 -15 H12Z" fill="var(--a-glass)"/>
+  <path d="M-36 -30 H6 M-36 -34 H6 M-30 -34 v4 M-22 -34 v4 M-14 -34 v4 M-6 -34 v4 M2 -34 v4" stroke="var(--a-metal)" stroke-width="2"/>
+  <rect x="-4" y="-34" width="6" height="8" fill="var(--a-blue)"/>
+  <circle cx="-26" cy="-3" r="6" fill="var(--a-dark)"/><circle cx="18" cy="-3" r="6" fill="var(--a-dark)"/>
+  <path d="M-36 -16 H4" stroke="var(--a-paper)" stroke-width="2.4"/>
+</g>
+<g id="l-trophy">
+  <path d="M-9 -14 H9 V-6 Q9 4 0 5 Q-9 4 -9 -6Z" fill="var(--a-yellow)"/>
+  <path d="M-9 -11 Q-15 -11 -14 -5 Q-13 0 -7 0 M9 -11 Q15 -11 14 -5 Q13 0 7 0" fill="none" stroke-width="1.6"/>
+  <path d="M-2 5 h4 v5 h-4Z" fill="var(--a-yellow)"/><rect x="-7" y="10" width="14" height="4" rx="1" fill="var(--a-wood)"/>
+</g>
+<g id="l-cage"><!-- защитная сетка над гнездом -->
+  <path d="M-16 4 V-8 Q0 -16 16 -8 V4Z" fill="none" stroke="var(--a-metal)" stroke-width="1.4"/>
+  <path d="M-8 4 V-12 M0 4 V-13 M8 4 V-12 M-16 -2 H16" fill="none" stroke="var(--a-metal)" stroke-width="1.1"/>
+</g>
+<g id="l-megaphone">
+  <path d="M-12 -4 L8 -12 V12 L-12 4Z" fill="var(--a-red)"/>
+  <rect x="-16" y="-5" width="5" height="10" rx="1" fill="var(--a-paper)"/>
+  <path d="M-8 4 L-6 12 H-2 L-3 5" fill="var(--a-dark)"/>
+  <path d="M12 -8 q4 8 0 16 M16 -12 q6 12 0 24" fill="none" stroke-width="1.4"/>
+</g>
+<g id="l-city"><!-- силуэт города, низ в 0, ширина 100 -->
+  <g fill="var(--a-metal)" opacity=".85">
+    <rect x="-50" y="-30" width="18" height="30"/><rect x="-30" y="-50" width="16" height="50"/><rect x="-12" y="-38" width="20" height="38"/>
+    <rect x="10" y="-60" width="14" height="60"/><rect x="26" y="-28" width="24" height="28"/>
+  </g>
+  <g fill="var(--a-glass)" stroke="none"><rect x="-26" y="-44" width="4" height="4"/><rect x="-20" y="-44" width="4" height="4"/><rect x="-26" y="-34" width="4" height="4"/><rect x="14" y="-54" width="6" height="4"/><rect x="14" y="-44" width="6" height="4"/><rect x="14" y="-34" width="6" height="4"/><rect x="-8" y="-30" width="5" height="4"/><rect x="0" y="-30" width="5" height="4"/></g>
+</g>
+<g id="l-bank">
+  <use href="#l-gov"/>
+  <circle cy="-31" r="4.6" fill="var(--a-yellow)"/>
+  <text y="-28.6" text-anchor="middle" font-size="6.4" font-weight="800" fill="var(--a-wood2)" stroke="none" font-family="system-ui,sans-serif">€</text>
+</g>
+<g id="l-warning">
+  <path d="M0 -12 L12 9 H-12Z" fill="var(--a-yellow)"/>
+  <path d="M0 -4 V2" stroke-width="2.2"/><circle cy="5.5" r="1.2" fill="var(--a-ink)" stroke="none"/>
+</g>
+<g id="l-lamp-warn"><!-- лампочка на приборной панели -->
+  <rect x="-14" y="-10" width="28" height="20" rx="4" fill="var(--a-dark)"/>
+  <path d="M-6 3 Q-8 -6 0 -6 Q8 -6 6 3Z M-7 3 H7" fill="#ffb020" stroke="#ffb020" stroke-width="1"/>
+</g>
+</defs>
+</svg>

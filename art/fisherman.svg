@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Рыбак из Пафоса. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-sea"/>
+  <use href="#l-sunrise" transform="translate(196 60)"/>
+  <use href="#l-boat" transform="translate(110 68) scale(1.2)"/>
+  <rect x="0" y="74" width="84" height="26" fill="var(--a-wood)"/>
+  <g transform="translate(38 64)" style="--top:#2f4f6f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-beard"/><use href="#l-cap"/></g>
+  <use href="#l-fish" transform="translate(190 86)" style="--fish:#f08a33"/>
+  <use href="#l-fish" transform="translate(214 80) scale(0.7)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="240" height="60" fill="var(--a-night)" stroke="none"/>
+  <use href="#l-sunrise" transform="translate(120 60) scale(0.9)"/>
+  <path d="M0 60 H160 V100 H0Z" fill="var(--a-sea)" stroke="none"/>
+  <use href="#l-wave" transform="translate(40 80)"/>
+  <use href="#l-boat" transform="translate(70 70) scale(1.1)"/>
+  <use href="#l-moon" transform="translate(30 16) scale(0.7)"/>
+  <text x="130" y="30" font-size="14" font-weight="800" fill="#fff" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">50</text>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <use href="#l-port" transform="translate(80 60)"/>
+  <use href="#l-sailboat" transform="translate(30 62) scale(0.9)"/>
+  <use href="#l-sailboat" transform="translate(56 62) scale(0.8)"/>
+  <use href="#l-boat" transform="translate(120 66) scale(0.7)"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <use href="#l-fish" transform="translate(40 38) scale(1.4)"/>
+  <use href="#l-arrow-down" transform="translate(40 66)"/>
+  <use href="#l-fuel" transform="translate(110 40) scale(1.3)"/>
+  <use href="#l-arrow-up" transform="translate(128 70)"/>
+  <use href="#l-euro" transform="translate(140 26) scale(0.8)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <path d="M0 72 H90 V100 H0Z" fill="var(--a-sand)" stroke="none"/>
+  <use href="#l-boat" transform="translate(130 64) scale(0.7)"/>
+  <g transform="translate(50 64)" style="--top:#2f4f6f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-beard"/><use href="#l-cap"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <use href="#l-port" transform="translate(80 72)"/>
+  <g transform="translate(50 64)" style="--top:#f08a33;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-short"/></g>
+  <use href="#l-bulb" transform="translate(80 26)"/>
+  <g transform="translate(120 76) scale(0.6)" style="--top:#f28fb0;--hair:#e0b050"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <g transform="translate(146 76) scale(0.6)" style="--top:#e0533d;--hair:#c98a3a"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-glasses"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <rect x="0" y="74" width="160" height="26" fill="var(--a-wood)"/>
+  <g transform="translate(60 64)" style="--top:#2f4f6f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-angry"/><use href="#l-beard"/><use href="#l-cap"/><use href="#l-bust-wave"/></g>
+  <use href="#l-bubble-r" transform="translate(112 30) scale(1.1)"/>
+  <text x="112" y="32" font-size="9" font-weight="700" fill="var(--a-red)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">Όχι!</text>
+  <g transform="translate(136 78) scale(0.6)" style="--top:#f08a33;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <use href="#l-boat" transform="translate(80 70) scale(1.5)"/>
+  <g transform="translate(64 46) scale(0.4)" style="--top:#f28fb0;--hair:#e0b050"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <g transform="translate(86 46) scale(0.4)" style="--top:#e0533d;--hair:#c98a3a"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-glasses"/><use href="#l-hair-short"/></g>
+  <use href="#l-net" transform="translate(134 80) scale(0.9)"/>
+  <use href="#l-fish" transform="translate(136 82) scale(0.5)"/>
+</symbol>
+<symbol id="s8" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <rect x="0" y="74" width="160" height="26" fill="var(--a-wood)"/>
+  <g transform="translate(60 64)" style="--top:#2f4f6f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-beard"/><use href="#l-cap"/></g>
+  <use href="#l-plate" transform="translate(120 86) scale(1.1)" style="--food:#7cc0ec"/>
+  <use href="#l-fish" transform="translate(120 82) scale(0.6)"/>
+  <use href="#l-sparkle" transform="translate(90 40)"/>
+</symbol>
+</svg>

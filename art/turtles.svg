@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Лето с черепахами. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-sea"/>
+  <path d="M0 70 Q120 60 240 72 V100 H0Z" fill="var(--a-sand)"/>
+  <use href="#l-turtle" transform="translate(80 84) scale(1.6)"/>
+  <use href="#l-turtle" transform="translate(130 90) scale(0.6)"/>
+  <use href="#l-turtle" transform="translate(150 88) scale(0.5)"/>
+  <use href="#l-moon" transform="translate(200 20)"/>
+  <g transform="translate(214 70) scale(0.8)" style="--top:#1a9e8f;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-curly"/></g>
+  <use href="#l-cage" transform="translate(40 86)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-megaphone" transform="translate(50 40) scale(1.4)"/>
+  <use href="#l-paper" transform="translate(100 44) scale(1.4)"/>
+  <use href="#l-turtle" transform="translate(100 44) scale(0.5)"/>
+  <g transform="translate(140 74) scale(0.7)" style="--top:#1a9e8f;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-curly"/></g>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <path d="M0 70 Q80 62 160 72 V100 H0Z" fill="var(--a-sand)"/>
+  <use href="#l-turtle" transform="translate(70 82) scale(1.2)"/>
+  <use href="#l-palm" transform="translate(140 70) scale(0.9)"/>
+  <use href="#l-sun" transform="translate(30 18)"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-night"/>
+  <path d="M0 60 H160 V100 H0Z" fill="var(--a-sea)" stroke="none"/>
+  <path d="M0 74 Q80 66 160 76 V100 H0Z" fill="var(--a-sand)"/>
+  <use href="#l-moon" transform="translate(130 18)"/>
+  <g transform="translate(50 28) scale(0.9)" style="--top:#1a9e8f;--hair:#3a2a20"><use href="#l-body"/><use href="#l-arms-down"/><use href="#l-face-neutral"/><use href="#l-hair-curly"/></g>
+  <path d="M64 50 L100 70 L110 62Z" fill="var(--a-yellow)" stroke="none" opacity=".5"/>
+  <use href="#l-turtle" transform="translate(110 84) scale(0.9)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <path d="M0 70 Q80 62 160 72 V100 H0Z" fill="var(--a-sand)"/>
+  <use href="#l-cage" transform="translate(60 82) scale(1.4)"/>
+  <use href="#l-egg" transform="translate(54 82) scale(0.5)"/>
+  <use href="#l-egg" transform="translate(62 84) scale(0.5)"/>
+  <use href="#l-egg" transform="translate(68 82) scale(0.5)"/>
+  <g transform="translate(126 66) scale(0.8)" style="--top:#1a9e8f;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-curly"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <path d="M0 70 Q80 62 160 72 V100 H0Z" fill="var(--a-sand)"/>
+  <use href="#l-warning" transform="translate(30 30) scale(1.2)"/>
+  <use href="#l-bag" transform="translate(80 84) scale(0.7)" style="--bag:#c3cdda"/>
+  <use href="#l-car" transform="translate(120 80) scale(0.6)"/>
+  <use href="#l-bulb" transform="translate(130 26) scale(0.7)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-night"/>
+  <path d="M0 60 H160 V100 H0Z" fill="var(--a-sea)" stroke="none"/>
+  <path d="M0 74 Q80 66 160 76 V100 H0Z" fill="var(--a-sand)"/>
+  <use href="#l-turtle" transform="translate(40 86) scale(0.5)"/>
+  <use href="#l-turtle" transform="translate(70 82) scale(0.5)"/>
+  <use href="#l-turtle" transform="translate(100 88) scale(0.5)"/>
+  <use href="#l-turtle" transform="translate(124 80) scale(0.5)"/>
+  <use href="#l-moon" transform="translate(130 18)"/>
+  <use href="#l-heart" transform="translate(40 34) scale(0.7)"/>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <path d="M0 70 Q80 62 160 72 V100 H0Z" fill="var(--a-sand)"/>
+  <g transform="translate(40 68) scale(0.8)" style="--top:#1a9e8f;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-curly"/></g>
+  <g transform="translate(120 68) scale(0.8)" style="--top:#3b7dd8;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-moustache"/><use href="#l-hair-side"/></g>
+  <use href="#l-bubble" transform="translate(80 30) scale(0.8)"/>
+  <text x="80" y="31" font-size="6.4" font-weight="700" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">Μπράβο!</text>
+</symbol>
+<symbol id="s8" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <path d="M0 70 Q80 62 160 72 V100 H0Z" fill="var(--a-sand)"/>
+  <use href="#l-sunrise" transform="translate(80 62) scale(0.8)"/>
+  <use href="#l-turtle" transform="translate(64 84) rotate(-20) scale(0.8)"/>
+  <g transform="translate(130 70) scale(0.8)" style="--top:#1a9e8f;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-curly"/></g>
+</symbol>
+</svg>

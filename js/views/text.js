@@ -1,6 +1,7 @@
 /* Страница текста: шаги «Слушать», «Повторять», «Роль», «Перевод → речь», «Говорить»,
    сюжет в картинках, ключевые слова и плеер внизу. */
 import { $, app, esc, pad } from '../util.js';
+import { art } from '../art.js';
 import { S, save, markDone, addCard, inDeck } from '../store.js';
 import { T, modesFor } from '../content.js';
 import { P, say, wait, stop, beep, voiceOpts, hasVoices, setOnStop } from '../player.js';
@@ -37,7 +38,9 @@ function settingsHtml(){
 }
 const scEnd=(t,k)=>k+1<t.sc.length?t.sc[k+1][0]:t.lines.length;
 const scRange=(t,k)=>{const a=t.sc[k][0]+1,b=scEnd(t,k);const w=t.kind==='d'?'реплик':'фраз';return a===b?w+'а '+a:w+'и '+a+'–'+b};
-function stripHtml(t){return `<h2><span class="e" aria-hidden="true">🖼️</span>Сюжет в картинках</h2><div class="strip" style="--c:${t.c}">${t.sc.map(([i,e,ru],k)=>`<button class="sc" style="--c:${t.c}" data-act="scene" data-i="${i}"><span class="e" aria-hidden="true">${e}</span><span class="n">${k+1}. ${scRange(t,k)}</span><span class="t">${esc(ru)}</span></button>`).join('')}</div>`}
+const scArt=(t,k)=>art(t.id,'s'+(k+1));
+const scPic=(t,k,e)=>{const a=scArt(t,k);return a?`<span class="pic">${a}</span>`:`<span class="e" aria-hidden="true">${e}</span>`};
+function stripHtml(t){return `<h2><span class="e" aria-hidden="true">🖼️</span>Сюжет в картинках</h2><div class="strip" style="--c:${t.c}">${t.sc.map(([i,e,ru],k)=>`<button class="sc${scArt(t,k)?' has-art':''}" style="--c:${t.c}" data-act="scene" data-i="${i}">${scPic(t,k,e)}<span class="n">${k+1}. ${scRange(t,k)}</span><span class="t">${esc(ru)}</span></button>`).join('')}</div>`}
 function kwHtml(t){
  return `<details class="panel${S.kwHide?' kwhide':''}" id="kwd" ${S.kwOpen?'open':''}><summary><span class="e" aria-hidden="true">🔤</span>&nbsp;Ключевые слова (${t.kw.length})</summary>
  <div class="kwg">${t.kw.map(([el,ru],k)=>`<div class="kw"><button class="pl" data-act="saykw" data-k="${k}" aria-label="Прослушать слово">▶</button><div><div class="el" lang="el">${esc(el)}</div><div class="ru">${esc(ru)}</div></div><button class="add${inDeck(el)?' in':''}" data-act="addkw" data-k="${k}" aria-label="Добавить слово в колоду повторения" title="В колоду повторения">${inDeck(el)?'✓':'+'}</button></div>`).join('')}</div>
@@ -53,7 +56,7 @@ function lineHtml(t,l,i){
  if(cur.mode==='role'&&mine&&i===cur.i&&P.playing){
   ctl=roleCtl(i)}
  const g=cur.mode==='tr'&&cur.score[i]?`<span class="mark ${cur.score[i]}">${{ok:'✓ получилось',mid:'≈ почти',no:'✗ повторить'}[cur.score[i]]}</span>`:'';
- const sk=t.sc.findIndex(x=>x[0]===i);const scn=sk>=0?`<div class="scn" style="--c:${t.c}"><span class="e" aria-hidden="true">${t.sc[sk][1]}</span><span>${esc(t.sc[sk][2])}</span></div>`:'';
+ const sk=t.sc.findIndex(x=>x[0]===i);const scn=sk>=0?`<div class="scn" style="--c:${t.c}">${scPic(t,sk,t.sc[sk][1])}<span>${esc(t.sc[sk][2])}</span></div>`:'';
  return `${scn}<div class="${cls}" data-i="${i}">${sp?`<div class="who">${esc(t.sp[sp])}${mine?' · вы':''}</div>`:''}
  <div><p class="el" lang="el">${srDone(i)?srWords(cur.sr.res):esc(el)}</p><p class="ru">${esc(ru)}</p>${g}</div>
  <button class="pl" data-act="one" data-i="${i}" aria-label="Прослушать реплику">▶</button>${ctl}<span class="gap"></span></div>`;
@@ -94,7 +97,7 @@ function renderText(){
   body+=`<div class="lines ${cur.mode==='tr'?'':'tr-'+S.trans}">${t.lines.map((l,i)=>(cur.mode==='tr'&&cur.tq.length&&!cur.tq.includes(i))?'':lineHtml(t,l,i)).join('')}</div>`;
  }
  app.innerHTML=`<a class="back" href="#home">← Все тексты</a>
- <div class="cov" style="--c:${t.c}"><div class="art" aria-hidden="true">${t.ico}</div>
+ <div class="cov" style="--c:${t.c}">${art(t.id,'cover')?`<div class="pic">${art(t.id,'cover')}</div>`:`<div class="art" aria-hidden="true">${t.ico}</div>`}
  <div class="row"><span class="tag ${t.lvl==='B2'?'b2':''}">${t.lvl}</span><small>${t.kind==='d'?'Диалог':'Рассказ'} · ${esc(t.topic)}</small></div>
  <h1 lang="el">${esc(t.el)}</h1><p class="sub">${esc(t.ru)}</p></div>
  <div class="modes" role="tablist">${ms.map((m,k)=>`<button class="chip${cur.mode===m?' on':''}" role="tab" aria-selected="${cur.mode===m}" data-act="mode" data-v="${m}">${k+1}. ${MODES[m]}${S.prog[t.id]&&S.prog[t.id][m]?' ✓':''}</button>`).join('')}</div>
@@ -136,7 +139,7 @@ function speakHtml(t){
  <p class="hint">Постарайтесь использовать фразы выше. Говорите без остановки до конца таймера; если не знаете слово — опишите его другими словами.</p>
  <div class="timer" id="tm">0:00</div><div class="row"><button class="btn" data-act="tm" data-s="60">1 минута</button><button class="btn" data-act="tm" data-s="120">2 минуты</button><button class="btn ghost" data-act="tmstop">Стоп</button></div></div>
  <h2><span class="e" aria-hidden="true">🖼️</span>Пересказ по картинкам</h2><p class="hint">Расскажите ${t.kind==='d'?'содержание диалога':'историю'} по-гречески, глядя только на картинки. На каждую картинку 1–2 предложения. Нажмите на картинку, чтобы услышать её часть текста.</p>
- <div class="strip">${t.sc.map(([i,e,ru],k)=>`<button class="sc" style="--c:${t.c}" data-act="scsay" data-k="${k}"><span class="e" aria-hidden="true">${e}</span><span class="n">${k+1}</span><span class="t">${esc(ru)}</span></button>`).join('')}</div>
+ <div class="strip">${t.sc.map(([i,e,ru],k)=>`<button class="sc${scArt(t,k)?' has-art':''}" style="--c:${t.c}" data-act="scsay" data-k="${k}">${scPic(t,k,e)}<span class="n">${k+1}</span><span class="t">${esc(ru)}</span></button>`).join('')}</div>
  <h2>Вопросы для обсуждения</h2><div class="panel tr-tap">${t.q.map(([el,ru],k)=>`<div class="ph"><button class="pl" data-act="sayq" data-k="${k}" aria-label="Прослушать вопрос">▶</button><div><div class="el" lang="el">${esc(el)}</div><div class="ru">${esc(ru)}</div></div><span></span></div>`).join('')}
  <p class="hint">Ответьте на каждый вопрос вслух 3–5 предложениями: мнение, причина, пример. Перевод открывается нажатием.</p></div>`;
 }
