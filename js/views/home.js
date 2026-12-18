@@ -4,6 +4,7 @@ import { S, save, due } from '../store.js';
 import { TEXTS, PROBLEMS, modesFor } from '../content.js';
 import { MODES } from './text.js';
 import { art } from '../art.js';
+import { streak, todaySec, todayDone, dueCount, learned } from './daily.js';
 
 const cover=t=>{const a=art(t.id,'cover');return `<div class="cv${a?' has-art':''}" style="--c:${t.c}" aria-hidden="true">${a||t.ico}</div>`};
 
@@ -16,6 +17,7 @@ export function home(){
  app.innerHTML=`
  <h1>Тренируйте устный греческий</h1>
  <p class="sub">${TEXTS.length} текстов уровня B1–B2 с переводом, озвучкой, сюжетом в картинках и ключевыми словами. Каждый текст проходится в 4–5 шагов: от слушания до свободной речи.</p>
+ <a class="dtile" href="#daily"><span class="e" aria-hidden="true">${todayDone()?'✅':'⏱️'}</span><span><b>Занятие дня · 15 минут на слова</b><small>${todayDone()?'Сегодня пройдено':`Сегодня ${Math.floor(todaySec()/60)} из 15 мин`}${dueCount()?` · на повторение ${dueCount()}`:''} · слов в работе ${learned()}</small></span>${streak()?`<span class="fire">🔥 ${streak()}</span>`:''}</a>
  <div class="today">
   <a href="#review"><b>Повторение фраз: ${due().length}</b><small>${S.deck.length?`всего в колоде ${S.deck.length}, на сегодня ${due().length}`:'Фразы добавляются из шага «Говорить»'}</small></a>
   <a href="#method"><b>Как заниматься</b><small>Метод и устройство приложения</small></a>
