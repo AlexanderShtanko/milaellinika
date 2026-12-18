@@ -9,22 +9,25 @@ import { initVoices, stop } from './player.js';
 import * as homeView from './views/home.js';
 import * as textView from './views/text.js';
 import * as reviewView from './views/review.js';
+import * as dailyView from './views/daily.js';
 import { method } from './views/method.js';
 
-const actions = {theme: toggleTheme, ...homeView.actions, ...textView.actions, ...reviewView.actions};
+const actions = {theme: toggleTheme, ...homeView.actions, ...textView.actions, ...reviewView.actions, ...dailyView.actions};
+const settings = {...textView.settings, ...dailyView.settings};
 
 function route() {
-  stop(); textView.stopTimer();
+  stop(); textView.stopTimer(); dailyView.leave();
   const h = location.hash.slice(1);
   if (h.startsWith('t-')) textView.openText(h.slice(2));
   else if (h === 'review') reviewView.review(true);
+  else if (h === 'daily') dailyView.daily();
   else if (h === 'method') method();
   else homeView.home();
   window.scrollTo(0, 0);
 }
 
 function bindEvents() {
-  document.addEventListener('change', e => { const fn = textView.settings[e.target.id]; if (fn) fn(e.target.value); });
+  document.addEventListener('change', e => { const fn = settings[e.target.id]; if (fn) fn(e.target.value); });
   document.addEventListener('click', e => {
     const ru = e.target.closest('.tr-tap .ru,.kwhide .kw .ru'); if (ru) { ru.classList.toggle('on'); return; }
     const b = e.target.closest('[data-act]'); if (!b) return;
