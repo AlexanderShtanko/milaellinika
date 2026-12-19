@@ -2,7 +2,7 @@
 import { day } from './util.js';
 
 const KEY = 'mila-v1';   // не менять: под этим ключом лежит сохранённый прогресс
-export const S = {lvl:'all',kind:'all',theme:'',kwOpen:true,kwHide:false,rate:0.9,trans:'tap',voice:'',gap:1.5,reps:1,prog:{},deck:[]};
+export const S = {lvl:'all',kind:'all',theme:'',kwOpen:true,kwHide:false,rate:0.9,trans:'tap',voice:'',gap:1.5,reps:1,prog:{},deck:[],words:{},daily:{newN:8,days:{}}};
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 
 export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
