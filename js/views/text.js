@@ -2,7 +2,7 @@
    сюжет в картинках, ключевые слова и плеер внизу. */
 import { $, app, esc, pad } from '../util.js';
 import { art } from '../art.js';
-import { S, save, markDone, addCard, inDeck } from '../store.js';
+import { S, save, markDone, addCard, inDeck, savePos, finishPos } from '../store.js';
 import { T, modesFor } from '../content.js';
 import { P, say, wait, stop, beep, voiceOpts, hasVoices, setOnStop } from '../player.js';
 import * as SR from '../speech.js';
@@ -18,15 +18,37 @@ speak:'Главный этап: свободная речь. Повторите 
 
 /* Состояние открытого текста: шаг, текущая реплика, роль, оценки и открытые фразы. */
 /* cur.sr — попытка распознавания на текущей реплике: {i, st:'listen'|'done', res, err}. */
-let cur={id:null,mode:'listen',i:0,me:'A',score:[],shown:new Set(),tq:[],stage:0,sr:null};
+/* cur.back — реплика, с которой продолжаем после возвращения: над ней стоит пометка «Вы остановились здесь». */
+const fresh=(id,mode='listen',me='A')=>({id,mode,i:0,me,score:[],shown:new Set(),tq:[],stage:0,sr:null,back:-1});
+let cur=fresh(null);
 export const isOpen=()=>!!cur.id;
 export const playerMode=()=>['listen','shadow','role'].includes(cur.mode);
 
 export function openText(id){
  const t=T(id);if(!t){location.hash='home';return}
- if(cur.id!==id){cur={id,mode:'listen',i:0,me:'A',score:[],shown:new Set(),tq:[],stage:0,sr:null}}
- renderText();
+ const p=S.pos[id];restore(id,p&&modesFor(t).includes(p.mode)?p.mode:'listen');
+ renderText();toBack();
 }
+/* Запоминает место в текущем шаге; вызывается при каждом движении по тексту. */
+function keep(){
+ const {i,me,score,shown,tq,mode}=cur;
+ const st={i};
+ if(mode==='role')Object.assign(st,{me,shown:[...shown]});
+ if(mode==='tr')Object.assign(st,{score:[...score],shown:[...shown],tq});
+ savePos(cur.id,mode,i>0||shown.size||tq.length||me!=='A'?st:null);
+}
+/* Открывает шаг на сохранённом месте. Текст мог измениться, поэтому номера реплик проверяются. */
+function restore(id,mode){
+ const n=T(id).lines.length,p=S.pos[id],st=p&&p.m[mode];cur=fresh(id,mode);
+ if(!st)return;
+ const ok=k=>Number.isInteger(k)&&k>=0&&k<n;
+ cur.i=ok(st.i)?st.i:0;if(st.me==='B')cur.me='B';
+ cur.shown=new Set((st.shown||[]).filter(ok));cur.score=(st.score||[]).slice(0,n);cur.tq=(st.tq||[]).filter(ok);
+ if(cur.tq.length&&!cur.tq.includes(cur.i))cur.i=cur.tq[0];
+ if(cur.i>0)cur.back=cur.i;
+}
+function toBack(){if(cur.back<0)return;setActive(cur.back,true)}
+function dropBack(){cur.back=-1;const e=$('#back');if(e)e.remove()}
 function settingsHtml(){
  const o=(arr,val)=>arr.map(([v,l])=>`<option value="${v}"${String(val)===String(v)?' selected':''}>${l}</option>`).join('');
  return `<div class="set">
@@ -57,7 +79,8 @@ function lineHtml(t,l,i){
   ctl=roleCtl(i)}
  const g=cur.mode==='tr'&&cur.score[i]?`<span class="mark ${cur.score[i]}">${{ok:'✓ получилось',mid:'≈ почти',no:'✗ повторить'}[cur.score[i]]}</span>`:'';
  const sk=t.sc.findIndex(x=>x[0]===i);const scn=sk>=0?`<div class="scn" style="--c:${t.c}">${scPic(t,sk,t.sc[sk][1])}<span>${esc(t.sc[sk][2])}</span></div>`:'';
- return `${scn}<div class="${cls}" data-i="${i}">${sp?`<div class="who">${esc(t.sp[sp])}${mine?' · вы':''}</div>`:''}
+ const bk=i===cur.back?`<div class="backto" id="back"><span>📍 Вы остановились здесь</span><button class="btn ghost sm" data-act="restart">Начать шаг сначала</button></div>`:'';
+ return `${scn}${bk}<div class="${cls}" data-i="${i}">${sp?`<div class="who">${esc(t.sp[sp])}${mine?' · вы':''}</div>`:''}
  <div><p class="el" lang="el">${srDone(i)?srWords(cur.sr.res):esc(el)}</p><p class="ru">${esc(ru)}</p>${g}</div>
  <button class="pl" data-act="one" data-i="${i}" aria-label="Прослушать реплику">▶</button>${ctl}<span class="gap"></span></div>`;
 }
@@ -105,16 +128,16 @@ function renderText(){
  $('#player').hidden=!['listen','shadow','role'].includes(cur.mode);
  updPlayer();
 }
-function setActive(k){document.querySelectorAll('.ln').forEach(e=>e.classList.toggle('act',+e.dataset.i===k));const e=document.querySelector(`.ln[data-i="${k}"]`);if(e)e.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+function setActive(k,instant){document.querySelectorAll('.ln').forEach(e=>e.classList.toggle('act',+e.dataset.i===k));const e=document.querySelector(`.ln[data-i="${k}"]`);if(e)e.scrollIntoView({block:'center',behavior:instant||matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
 function updPlayer(){const b=$('#pbtn'),st=$('#pst');if(!b||!cur.id)return;const t=T(cur.id);if(!t)return;
  b.textContent=P.playing?'⏸ Стоп':(cur.i>0?'▶ Продолжить':'▶ Начать');
  if(!st.dataset.lock)st.textContent=`Реплика ${Math.min(cur.i+1,t.lines.length)} из ${t.lines.length}`}
 function status(s){const st=$('#pst');if(st){st.textContent=s}}
 function gapBar(k,sec){const g=document.querySelector(`.ln[data-i="${k}"] .gap`);if(!g)return;g.style.transition='none';g.style.width='0';void g.offsetWidth;g.style.transition=`width ${sec}s linear`;g.style.width='100%'}
 async function playFrom(i){
- const t=T(cur.id);stop();const tok=P.run;P.playing=true;updPlayer();
+ const t=T(cur.id);stop();dropBack();const tok=P.run;P.playing=true;updPlayer();
  for(let k=i;k<t.lines.length;k++){
-  cur.i=k;const [sp,el]=t.lines[k];
+  cur.i=k;keep();const [sp,el]=t.lines[k];
   if(cur.mode==='role'&&sp===cur.me){renderText();setActive(k);status('Ваша очередь: скажите реплику вслух');
    await new Promise(r=>{P.nextRes=r});if(tok!==P.run)return;continue}
   setActive(k);updPlayer();
@@ -127,7 +150,7 @@ async function playFrom(i){
    if(tok!==P.run)return;
   }
  }
- P.playing=false;cur.i=0;markDone(t.id,cur.mode);renderText();status('Готово! Шаг отмечен как пройденный.');
+ P.playing=false;cur.i=0;markDone(t.id,cur.mode);finishPos(t.id,cur.mode,modesFor(t));renderText();status('Готово! Шаг отмечен как пройденный.');
 }
 
 /* ---------- speak mode ---------- */
@@ -144,7 +167,7 @@ function speakHtml(t){
  <p class="hint">Ответьте на каждый вопрос вслух 3–5 предложениями: мнение, причина, пример. Перевод открывается нажатием.</p></div>`;
 }
 function startTimer(sec){clearInterval(tmr);let left=sec;const el=$('#tm');const show=()=>{if(el)el.textContent=`${Math.floor(left/60)}:${pad(left%60)}`};show();
- tmr=setInterval(()=>{left--;show();if(left<=0){clearInterval(tmr);beep();markDone(cur.id,'speak');const b=document.querySelector('[data-act="mode"][data-v="speak"]');if(b&&!b.textContent.includes('✓'))b.textContent+=' ✓'}},1000)}
+ tmr=setInterval(()=>{left--;show();if(left<=0){clearInterval(tmr);beep();markDone(cur.id,'speak');finishPos(cur.id,'speak',modesFor(tx()));const b=document.querySelector('[data-act="mode"][data-v="speak"]');if(b&&!b.textContent.includes('✓'))b.textContent+=' ✓'}},1000)}
 export const stopTimer=()=>clearInterval(tmr);
 /* «Дальше» в шаге «Роль»: отпускает паузу, в которой приложение ждёт реплику ученика. */
 export function advance(){SR.abort();cur.sr=null;if(P.nextRes){const r=P.nextRes;P.nextRes=null;r();return true}return false}
@@ -152,21 +175,22 @@ setOnStop(()=>{SR.abort();cur.sr=null;updPlayer()});
 
 const tx=()=>T(cur.id);
 export const actions={
- mode(b){stop();stopTimer();cur.mode=b.dataset.v;cur.i=0;cur.shown=new Set();cur.score=[];cur.stage=0;cur.tq=[];renderText()},
- me(b){stop();cur.me=b.dataset.v;cur.i=0;cur.shown=new Set();renderText()},
- one(b){const i=+b.dataset.i;stop();cur.i=i;if(cur.mode!=='tr'&&cur.mode!=='role')setActive(i);updPlayer();say(tx().lines[i][1])},
+ mode(b){stop();stopTimer();restore(cur.id,b.dataset.v);keep();renderText();toBack()},
+ restart(){stop();cur=fresh(cur.id,cur.mode,cur.me);keep();renderText();window.scrollTo(0,0)},
+ me(b){stop();cur=fresh(cur.id,'role',b.dataset.v);keep();renderText()},
+ one(b){const i=+b.dataset.i;stop();if(cur.mode!=='tr'){cur.i=i;dropBack();keep()}if(playerMode()&&cur.mode!=='role')setActive(i);updPlayer();say(tx().lines[i][1])},
  play(){if(P.playing){stop();updPlayer()}else playFrom(cur.i>=tx().lines.length?0:cur.i)},
  prev(){step(-1)},
  next(){step(1)},
- reveal(b){const i=+b.dataset.i;cur.shown.add(i);renderText();setActive(i);say(tx().lines[i][1])},
+ reveal(b){const i=+b.dataset.i;cur.shown.add(i);cur.back=-1;keep();renderText();setActive(i);say(tx().lines[i][1])},
  go(){advance()},
  rec(b){recLine(+b.dataset.i)},
  srstop(){SR.finish()},
  sayln(b){say(tx().lines[+b.dataset.i][1])},
  grade(b){const t=tx();cur.score[cur.i]=b.dataset.g;const order=cur.tq.length?cur.tq:t.lines.map((_,k)=>k);const p=order.indexOf(cur.i);
-  if(p+1<order.length){cur.i=order[p+1];renderText();setActive(cur.i)}else{cur.stage=2;cur.i=-1;markDone(t.id,'tr');renderText();window.scrollTo(0,0)}},
- trreset(){cur.i=0;cur.shown=new Set();cur.score=[];cur.stage=0;cur.tq=[];renderText()},
- trweak(){cur.tq=tx().lines.map((_,k)=>k).filter(k=>cur.score[k]!=='ok');cur.i=cur.tq[0];cur.shown=new Set();cur.tq.forEach(k=>delete cur.score[k]);cur.stage=0;renderText()},
+  if(p+1<order.length){cur.i=order[p+1];cur.back=-1;keep();renderText();setActive(cur.i)}else{cur.stage=2;cur.i=-1;markDone(t.id,'tr');finishPos(t.id,'tr',modesFor(t));renderText();window.scrollTo(0,0)}},
+ trreset(){cur=fresh(cur.id,'tr');keep();renderText()},
+ trweak(){cur.tq=tx().lines.map((_,k)=>k).filter(k=>cur.score[k]!=='ok');cur.i=cur.tq[0];cur.shown=new Set();cur.tq.forEach(k=>delete cur.score[k]);cur.stage=0;keep();renderText()},
  sayph(b){say(tx().ph[+b.dataset.k][0])},
  sayq(b){say(tx().q[+b.dataset.k][0])},
  add(b){const [el,ru]=tx().ph[+b.dataset.k];addCard(el,ru);b.classList.add('in');b.textContent='✓ в колоде'},
@@ -175,12 +199,15 @@ export const actions={
  addkw(b){const [el,ru]=tx().kw[+b.dataset.k];addCard(el,ru);b.classList.add('in');b.textContent='✓'},
  addallkw(b){tx().kw.forEach(([el,ru])=>addCard(el,ru));b.closest('.panel').querySelectorAll('.add').forEach(x=>{x.classList.add('in');x.textContent='✓'})},
  kwhide(b){S.kwHide=!S.kwHide;save();const d=$('#kwd');d.classList.toggle('kwhide',S.kwHide);d.querySelectorAll('.ru.on').forEach(x=>x.classList.remove('on'));b.textContent=S.kwHide?'Показать перевод':'Проверить себя: скрыть перевод'},
- scene(b){const i=+b.dataset.i;if(P.playing){stop();cur.i=i;playFrom(i)}else{cur.i=i;setActive(i);updPlayer()}},
+ scene(b){const i=+b.dataset.i;if(P.playing){stop();cur.i=i;playFrom(i)}else{cur.i=i;dropBack();keep();setActive(i);updPlayer()}},
  scsay(b){const t=tx();const k=+b.dataset.k;stop();const tok=P.run;(async()=>{for(let i=t.sc[k][0];i<scEnd(t,k);i++){await say(t.lines[i][1]);if(tok!==P.run)return;await wait(300);if(tok!==P.run)return}})()},
  tm(b){startTimer(+b.dataset.s)},
  tmstop(){stopTimer()},
 };
-function step(d){const t=tx();const was=P.playing;stop();cur.i=Math.max(0,Math.min(t.lines.length-1,cur.i+d));if(was)playFrom(cur.i);else{if(cur.mode==='role')renderText();setActive(cur.i);updPlayer()}}
+function step(d){const t=tx();const was=P.playing;stop();cur.i=Math.max(0,Math.min(t.lines.length-1,cur.i+d));dropBack();keep();if(was)playFrom(cur.i);else{if(cur.mode==='role')renderText();setActive(cur.i);updPlayer()}}
+
+/* Читают без озвучки: открытый перевод тоже отмечает место в шагах «Слушать» и «Повторять». */
+export function readAt(i){if(P.playing||!['listen','shadow'].includes(cur.mode))return;cur.i=i;keep();updPlayer()}
 
 /* Выпадающие списки настроек; ключ совпадает с id элемента <select>. */
 export const settings={

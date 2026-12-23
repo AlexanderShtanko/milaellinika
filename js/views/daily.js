@@ -116,6 +116,17 @@ function grade(el, g) {
   save();
 }
 
+/* Незаконченное занятие хранится до конца дня в S.daily.sess, чтобы продолжить его после закрытия страницы. */
+function keep() {
+  S.daily.sess = D && D.started && D.step < 5 ? {date: day(), step: D.step, q: D.q, fresh: D.fresh, res: D.res, graded: [...D.graded], revT: D.revT} : null;
+  save();
+}
+function saved() {
+  const s = S.daily.sess;
+  return s && s.date === day() && s.q.length && [...s.q, ...s.fresh].every(W) ? s : null;
+}
+export const openStep = () => { const s = saved(); return s ? STEPS[s.step] : ''; };
+
 /* ---------- отрисовка ---------- */
 
 function header() {
@@ -226,7 +237,8 @@ function body() {
 }
 
 function render() {
-  app.innerHTML = D && D.started ? header() + body() : intro();
+  if (D) keep();
+  app.innerHTML = D && D.started ? header() + (D.back ? '<div class="backto"><span>📍 Продолжаем с места остановки</span><button class="btn ghost sm" data-act="dstart">Начать заново</button></div>' : '') + body() : intro();
   $('#player').hidden = true;
 }
 
@@ -250,6 +262,8 @@ export function leave() { clearInterval(tick); SR.abort(); save(); }
 
 export function daily() {
   if (D && D.step === 5) D = null;   // после итога снова показываем вступление
+  const s = !D && saved();
+  if (s) D = {...s, q: s.q.slice(), res: {...s.res}, graded: new Set(s.graded), show: false, pick: null, opts: null, sr: null, started: true, back: true};
   render(); startTick();
 }
 

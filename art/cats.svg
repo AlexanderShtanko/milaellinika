@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Кошки святого Николая. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-church" transform="translate(64 82) scale(1.5)"/>
+  <use href="#l-bell" transform="translate(122 26)"/>
+  <use href="#l-cat" transform="translate(120 94) scale(1.05)" style="--cat:#e39a4a"/>
+  <use href="#l-cat" transform="translate(156 94) scale(1.15)" style="--cat:#8d97a5"/>
+  <use href="#l-cat" transform="translate(194 94)" style="--cat:#f1ece2"/>
+  <use href="#l-snake" transform="translate(26 96) scale(0.8)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-church" transform="translate(44 80) scale(1.2)"/>
+  <g transform="translate(96 60) scale(0.95)" style="--top:#2b3440"><use href="#l-bust"/><path d="M-15 24 Q-17 -15 0 -16 Q17 -15 15 24 Q8 18 9 2 Q8 -8 0 -8 Q-8 -8 -9 2 Q-8 18 -15 24Z" fill="#2b3440"/><use href="#l-face-smile"/></g>
+  <use href="#l-cat" transform="translate(138 92)" style="--cat:#e39a4a"/>
+  <use href="#l-cat" transform="translate(66 94) scale(0.8)" style="--cat:#8d97a5"/>
+  <use href="#l-cat" transform="translate(24 95) scale(0.7)" style="--cat:#f1ece2"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-sand)" stroke="none"/>
+  <rect x="0" y="0" width="160" height="54" fill="var(--a-sky)" stroke="none"/>
+  <use href="#l-sun" transform="translate(118 26) scale(1.4)"/>
+  <use href="#l-house" transform="translate(36 62) scale(0.8)"/>
+  <path d="M10 78 l16 6 l10 -5 l18 9 M70 70 l12 8 l16 -4 l10 10 M118 72 l10 8 l18 -3 M36 94 l14 -6" fill="none" stroke="var(--a-wood2)" stroke-width="2"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <g transform="translate(34 60) scale(0.9)" style="--top:#a8743a;--hair:#4a3426;--skin:var(--a-skin2)"><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+  <use href="#l-snake" transform="translate(86 92) scale(1.1)"/>
+  <use href="#l-snake" transform="translate(130 94)"/>
+  <use href="#l-snake" transform="translate(118 72) scale(0.7)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <use href="#l-sailboat" transform="translate(104 68) scale(1.9)"/>
+  <use href="#l-cat" transform="translate(88 64) scale(0.5)" style="--cat:#e39a4a"/>
+  <use href="#l-cat" transform="translate(104 64) scale(0.5)" style="--cat:#8d97a5"/>
+  <use href="#l-cat" transform="translate(120 64) scale(0.5)" style="--cat:#f1ece2"/>
+  <g transform="translate(34 62) scale(0.9)" style="--top:#8a3f7a;--hair:#8a5a34"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-long"/></g><g transform="translate(34 62) scale(0.9)"><path d="M-9 -11 L-10 -21 L-5 -16 L0 -23 L5 -16 L10 -21 L9 -11Z" fill="var(--a-yellow)"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-bell" transform="translate(80 26) scale(2)"/>
+  <use href="#l-fish" transform="translate(34 48) scale(0.9)"/>
+  <use href="#l-bowl" transform="translate(34 86)"/>
+  <use href="#l-cat" transform="translate(58 94) scale(0.8)" style="--cat:#e39a4a"/>
+  <use href="#l-cat" transform="translate(104 94) scale(0.9)" style="--cat:#4b4f5c"/>
+  <use href="#l-snake" transform="translate(138 92) scale(0.9)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-sand2)" stroke="none"/>
+  <rect x="0" y="0" width="160" height="26" fill="var(--a-sky)" stroke="none"/>
+  <ellipse cx="80" cy="64" rx="62" ry="28" fill="var(--a-wood2)"/>
+  <g fill="var(--a-paper)"><circle cx="40" cy="56" r="8"/><path d="M50 60 Q66 54 78 62 M56 56 l3 10 M63 55 l2 10 M70 57 l0 9 M78 62 l12 -8 l-2 16" fill="none" stroke="var(--a-paper)" stroke-width="3.4"/><circle cx="116" cy="60" r="5"/><path d="M112 57 l0 -6 l4 4 l4 -4 l0 6" stroke-width="1"/><path d="M117 66 q8 4 4 12 M121 72 l-9 2 M121 77 l-7 4" fill="none" stroke="var(--a-paper)" stroke-width="2.6"/></g><circle cx="38" cy="56" r="1.6" fill="var(--a-ink)" stroke="none"/><circle cx="43" cy="56" r="1.6" fill="var(--a-ink)" stroke="none"/>
+  <text x="80" y="18" font-size="14" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">9 500</text>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-tavern" transform="translate(38 80) scale(0.9)"/>
+  <use href="#l-car" transform="translate(112 90) scale(1.4)" style="--carc:#4f8fc4"/>
+  <use href="#l-cat" transform="translate(104 62) scale(0.75)" style="--cat:#e39a4a"/>
+  <use href="#l-cat" transform="translate(32 96) scale(0.7)" style="--cat:#8d97a5"/>
+  <use href="#l-cat" transform="translate(150 96) scale(0.7)" style="--cat:#4b4f5c"/>
+</symbol>
+<symbol id="s8" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <rect x="20" y="40" width="120" height="8" fill="var(--a-wood)"/>
+  <rect x="28" y="48" width="6" height="46" fill="var(--a-wood2)"/>
+  <rect x="126" y="48" width="6" height="46" fill="var(--a-wood2)"/>
+  <use href="#l-grill" transform="translate(52 38)"/>
+  <use href="#l-glass" transform="translate(96 40)"/>
+  <use href="#l-cat" transform="translate(80 94) scale(1.25)" style="--cat:#e39a4a"/>
+  <path d="M71.5 65 l6 2.4 M88.5 65 l-6 2.4" fill="none" stroke-width="1.8"/>
+  <use href="#l-fish" transform="translate(112 86) scale(0.7)"/>
+</symbol>
+</svg>

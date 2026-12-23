@@ -17,19 +17,19 @@ const settings = {...textView.settings, ...dailyView.settings};
 
 function route() {
   stop(); textView.stopTimer(); dailyView.leave();
+  window.scrollTo(0, 0);   // до отрисовки: текст сам прокручивается к месту остановки
   const h = location.hash.slice(1);
   if (h.startsWith('t-')) textView.openText(h.slice(2));
   else if (h === 'review') reviewView.review(true);
   else if (h === 'daily') dailyView.daily();
   else if (h === 'method') method();
   else homeView.home();
-  window.scrollTo(0, 0);
 }
 
 function bindEvents() {
   document.addEventListener('change', e => { const fn = settings[e.target.id]; if (fn) fn(e.target.value); });
   document.addEventListener('click', e => {
-    const ru = e.target.closest('.tr-tap .ru,.kwhide .kw .ru'); if (ru) { ru.classList.toggle('on'); return; }
+    const ru = e.target.closest('.tr-tap .ru,.kwhide .kw .ru'); if (ru) { ru.classList.toggle('on'); const ln = ru.closest('.ln'); if (ln && ru.classList.contains('on')) textView.readAt(+ln.dataset.i); return; }
     const b = e.target.closest('[data-act]'); if (!b) return;
     const fn = actions[b.dataset.act]; if (fn) fn(b, e);
   });

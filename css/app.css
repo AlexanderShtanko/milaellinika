@@ -149,3 +149,11 @@ h2 .e{margin-right:6px}
 .dopt{border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;min-height:48px;text-align:left}
 .dopt:hover:not(:disabled){border-color:var(--sea)}.dopt.ok{border-color:var(--ok);background:light-dark(#e3f5ea,#123222)}.dopt.no{border-color:var(--no);background:light-dark(#fbe7e4,#3a1612)}
 .flash .warn-t{color:light-dark(#9a6500,#ffcf6b)}
+/* Продолжение с места остановки */
+.rtile{--c:var(--sea);display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:color-mix(in srgb,var(--c) 12%,var(--card));border:1.5px solid color-mix(in srgb,var(--c) 55%,var(--line));border-radius:16px;padding:12px 16px 12px 12px;margin:6px 0 12px}
+.rtile .pic{flex:none;width:168px;height:70px;border-radius:10px;overflow:hidden;display:grid;place-items:center;font-size:24px}.rtile .pic svg{width:100%;height:100%;display:block}
+.rtile .tx{flex:1;display:flex;flex-direction:column;line-height:1.35}.rtile b{font-size:18px}.rtile small{color:var(--mute);font-size:14px}
+.rtile .go{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sea);color:light-dark(#fff,#04121f)}
+@media(max-width:480px){.rtile .pic{width:96px;height:40px}.rtile{gap:10px}}
+.card .plc{font-size:13px;font-weight:600;color:var(--sea)}
+.backto{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:600;font-size:15px;margin:6px 0 0}
