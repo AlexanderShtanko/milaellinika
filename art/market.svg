@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- На рынке. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-stall" transform="translate(92 92) scale(1.15)"/>
+  <g transform="translate(92 52) scale(0.7)" style="--top:#4f8f4a;--hair:#8f949c;--skin:var(--a-skin2)"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-cap"/><use href="#l-moustache"/></g>
+  <use href="#l-tomato" transform="translate(58 64) scale(0.8)"/>
+  <use href="#l-tomato" transform="translate(74 64) scale(0.8)"/>
+  <use href="#l-cucumber" transform="translate(104 64) scale(0.8)"/>
+  <use href="#l-lemon" transform="translate(128 64) scale(0.8)"/>
+  <g transform="translate(200 60) scale(0.95)" style="--top:#b0508a;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <g transform="translate(42 62)" style="--top:#4f8f4a;--hair:#8f949c;--skin:var(--a-skin2)"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-cap"/><use href="#l-moustache"/></g>
+  <use href="#l-tomato" transform="translate(100 50) scale(2.4)"/>
+  <use href="#l-sparkle" transform="translate(132 30)"/>
+  <use href="#l-sparkle" transform="translate(72 32)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <g transform="translate(34 62) scale(0.95)" style="--top:#4f8f4a;--hair:#8f949c;--skin:var(--a-skin2)"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-cap"/><use href="#l-moustache"/></g>
+  <g transform="translate(126 62) scale(0.95)" style="--top:#b0508a;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <use href="#l-scales" transform="translate(80 40) scale(1.1)"/>
+  <text x="80" y="80" font-size="13" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">2 €</text>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-stall" transform="translate(80 96) scale(1.3)"/>
+  <use href="#l-cucumber" transform="translate(56 62) scale(1.1)"/>
+  <use href="#l-tomato" transform="translate(84 62)"/>
+  <use href="#l-greens" transform="translate(112 58)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <g transform="translate(42 62)" style="--top:#b0508a;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <use href="#l-greens" transform="translate(106 56) scale(2.2)"/>
+  <use href="#l-question" transform="translate(138 28)"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-tree" transform="translate(52 92) scale(1.9)"/>
+  <g fill="var(--a-yellow)"><circle cx="38" cy="48" r="4"/><circle cx="56" cy="40" r="4"/><circle cx="66" cy="54" r="4"/></g>
+  <use href="#l-lemon" transform="translate(112 42) scale(1.3)"/>
+  <use href="#l-lemon" transform="translate(134 58) scale(1.3)"/>
+  <use href="#l-lemon" transform="translate(104 68) scale(1.3)"/>
+  <use href="#l-heart" transform="translate(142 26) scale(0.9)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <g transform="translate(40 62)" style="--top:#b0508a;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <g transform="translate(120 62)" style="--top:#4f8f4a;--hair:#8f949c;--skin:var(--a-skin2)"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-cap"/><use href="#l-moustache"/></g>
+  <use href="#l-cash" transform="translate(80 40) scale(1.2)"/>
+  <text x="80" y="74" font-size="11" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">4,50 €</text>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <g transform="translate(46 62)" style="--top:#b0508a;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <use href="#l-bag" transform="translate(112 92) scale(2.2)"/>
+  <use href="#l-tomato" transform="translate(98 40) scale(0.9)"/>
+  <use href="#l-tomato" transform="translate(114 34) scale(0.9)"/>
+  <use href="#l-tomato" transform="translate(127 42) scale(0.9)"/>
+</symbol>
+</svg>

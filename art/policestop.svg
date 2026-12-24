@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Бывший ученик. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-policecar" transform="translate(52 92) scale(1.4)"/>
+  <g transform="translate(112 60) scale(0.95)" style="--top:#2b4a7a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-cap"/></g>
+  <g transform="translate(192 60) scale(0.95)" style="--top:#8a6a4a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-side"/><use href="#l-glasses"/><use href="#l-moustache"/></g>
+  <use href="#l-sign-no" transform="translate(152 28) scale(0.9)"/>
+  <text x="152" y="58" font-size="14" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">50</text>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-car" transform="translate(56 92) scale(1.6)" style="--carc:#a8553a"/>
+  <g transform="translate(124 60) scale(0.95)" style="--top:#2b4a7a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-cap"/></g>
+  <use href="#l-idcard" transform="translate(90 34) scale(1.2)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <circle cx="46" cy="42" r="20" fill="var(--a-paper)" stroke="var(--a-red)" stroke-width="5"/>
+  <text x="46" y="49" font-size="19" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">50</text>
+  <path d="M46 65 V92" fill="none" stroke="var(--a-metal)" stroke-width="4"/>
+  <use href="#l-school" transform="translate(112 82)"/>
+  <text x="142" y="30" font-size="14" font-weight="800" fill="var(--a-red)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">71!</text>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <g transform="translate(44 62)" style="--top:#2b4a7a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-cap"/></g>
+  <g transform="translate(116 62)" style="--top:#8a6a4a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-hair-side"/><use href="#l-glasses"/><use href="#l-moustache"/></g>
+  <use href="#l-bulb" transform="translate(80 32)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <rect x="16" y="12" width="82" height="50" fill="#2f6b4f"/>
+  <circle cx="40" cy="37" r="13" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="74" y="43" font-size="12" font-weight="800" fill="#ffffff" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">= 4 ?</text>
+  <g transform="translate(124 62) scale(0.95)" style="--top:#e0b030;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-sea"/>
+  <rect x="0" y="0" width="80" height="100" fill="var(--a-wall)" stroke="none"/>
+  <rect x="79" y="0" width="2" height="100" fill="var(--a-ink)" stroke="none"/>
+  <g transform="translate(40 64) scale(0.85)" style="--top:#e0b030;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-short"/></g>
+  <use href="#l-book" transform="translate(40 90) scale(1.2)"/>
+  <use href="#l-sun" transform="translate(140 20) scale(0.8)"/>
+  <g transform="translate(104 66) scale(0.6)" style="--top:#f28fb0;--hair:#8a5a34"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <g transform="translate(134 66) scale(0.6)" style="--top:#4f7fc4;--hair:#6b4226"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <g transform="translate(42 62)" style="--top:#2b4a7a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-cap"/></g>
+  <rect x="80" y="18" width="56" height="64" fill="var(--a-paper)"/>
+  <text x="108" y="34" font-size="8" font-weight="800" fill="#c23b26" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">ΠΡΟΣΤΙΜΟ</text>
+  <path d="M88 46 H128 M88 54 H128 M88 62 H112" fill="none" stroke="#8a99ad" stroke-width="2"/>
+  <path d="M100 76 q6 -8 10 0 t14 -4" fill="none" stroke="#3b7dd8" stroke-width="2"/>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <g transform="translate(40 62)" style="--top:#2b4a7a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-cap"/></g>
+  <g transform="translate(120 62)" style="--top:#8a6a4a;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-side"/><use href="#l-glasses"/><use href="#l-moustache"/></g>
+  <use href="#l-handshake" transform="translate(80 90) scale(0.9)"/>
+  <text x="80" y="38" font-size="14" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">½ + ¼</text>
+</symbol>
+</svg>

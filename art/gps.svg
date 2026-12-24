@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Поверните налево. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-out"/>
+  <path d="M0 100 L240 100 V84 Q120 74 0 84Z" fill="var(--a-sand2)" stroke="none"/>
+  <use href="#l-car" transform="translate(74 94) scale(1.6)" style="--carc:#2f8f9d"/>
+  <use href="#l-sheep" transform="translate(140 96) scale(1.1)"/>
+  <use href="#l-sheep" transform="translate(178 92)"/>
+  <use href="#l-sheep" transform="translate(214 97) scale(1.1)"/>
+  <use href="#l-phone" transform="translate(120 30) scale(1.5)"/>
+  <use href="#l-pin" transform="translate(120 28) scale(0.8)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-dark)" stroke="none"/><rect x="10" y="8" width="140" height="44" fill="var(--a-sky)"/><g transform="translate(48 62)" style="--top:#2f8f9d;--hair:#6b4226"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-short"/></g><g transform="translate(114 62)" style="--top:#d9822b;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-glasses"/><use href="#l-hair-long"/></g>
+  <use href="#l-clock" transform="translate(80 28)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-church" transform="translate(80 66)"/>
+  <path d="M80 96 V84 H34 M44 76 L34 84 L44 92" fill="none" stroke="var(--a-red)" stroke-width="4"/>
+  <path d="M80 96 V84 H126 M116 76 L126 84 L116 92" fill="none" stroke="var(--a-green)" stroke-width="4"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-sheep" transform="translate(34 72)"/>
+  <use href="#l-sheep" transform="translate(80 66)"/>
+  <use href="#l-sheep" transform="translate(126 72)"/>
+  <use href="#l-sheep" transform="translate(54 96) scale(1.4)"/>
+  <use href="#l-sheep" transform="translate(106 96) scale(1.4)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-phone" transform="translate(56 50) scale(2.6)"/>
+  <use href="#l-nowifi" transform="translate(56 48) scale(0.9)"/>
+  <g transform="translate(116 62)" style="--top:#2f8f9d;--hair:#6b4226"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <g transform="translate(48 60)" style="--top:#7a5a3a;--hair:#d6d8dc;--skin:var(--a-skin2)"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-cap"/><use href="#l-beard"/></g>
+  <path d="M78 100 V44 Q78 34 87 36" fill="none" stroke="var(--a-wood2)" stroke-width="4"/>
+  <path d="M96 46 H136 M126 38 L136 46 L126 54" fill="none" stroke="var(--a-green)" stroke-width="4"/>
+  <use href="#l-sheep" transform="translate(118 94) scale(1.2)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-dark)" stroke="none"/><rect x="10" y="8" width="140" height="44" fill="var(--a-sky)"/><g transform="translate(48 62)" style="--top:#2f8f9d;--hair:#6b4226"><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-short"/></g><g transform="translate(114 62)" style="--top:#d9822b;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-glasses"/><use href="#l-hair-long"/></g>
+  <use href="#l-bubble" transform="translate(114 24) scale(1.1)"/><text x="114" y="26" font-size="14" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">…</text>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-house" transform="translate(122 80) scale(1.1)"/>
+  <g transform="translate(34 62) scale(0.9)" style="--top:#2f8f9d;--hair:#6b4226"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-hair-short"/></g>
+  <g transform="translate(76 62) scale(0.9)" style="--top:#d9822b;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-glasses"/><use href="#l-hair-long"/></g>
+  <use href="#l-grill" transform="translate(124 92)"/>
+</symbol>
+</svg>
