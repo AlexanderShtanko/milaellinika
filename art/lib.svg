@@ -1074,5 +1074,50 @@
 <g id="l-medal"><!-- медаль, центр -->
   <path d="M-8 -22 L-2 -6 M8 -22 L2 -6" stroke="var(--a-blue)" stroke-width="4"/><circle r="9" fill="var(--a-yellow)"/><circle r="6" fill="none" stroke-width=".9"/>
 </g>
+
+<!-- ===== Добавлено для пятой партии текстов ===== -->
+<g id="l-dumbbell"><!-- гантель, центр, ширина 44 -->
+  <rect x="-14" y="-2.5" width="28" height="5" fill="var(--a-metal)"/><rect x="-18" y="-10" width="7" height="20" rx="2" fill="var(--a-dark)"/><rect x="11" y="-10" width="7" height="20" rx="2" fill="var(--a-dark)"/><rect x="-22" y="-6" width="4" height="12" rx="1.5" fill="var(--a-dark)"/><rect x="18" y="-6" width="4" height="12" rx="1.5" fill="var(--a-dark)"/>
+</g>
+<g id="l-treadmill"><!-- беговая дорожка, низ в 0, ширина 64 -->
+  <path d="M24 -6 L30 -46 H18" fill="none" stroke-width="4" stroke="var(--a-metal)"/><rect x="12" y="-52" width="14" height="8" rx="2" fill="var(--a-dark)"/><rect x="-32" y="-8" width="62" height="7" rx="3" fill="var(--a-dark)"/>
+</g>
+<g id="l-tomato"><!-- помидор, центр -->
+  <path d="M0 -6 Q9 -10 11 0 Q11 10 0 10 Q-11 10 -11 0 Q-9 -10 0 -6Z" fill="var(--a-red)"/><path d="M0 -6 l-5 -2 M0 -6 l5 -2 M0 -6 v-5" fill="none" stroke="var(--a-green)" stroke-width="2.4"/>
+</g>
+<g id="l-lemon"><!-- лимон, центр -->
+  <path d="M-12 1 Q-9 -8 0 -8 Q9 -8 11 -2 L14 -1 L11 3 Q8 9 0 9 Q-9 9 -12 1Z" fill="var(--a-yellow)"/><path d="M-11 0 q-3 -7 3 -9 q3 5 -3 9Z" fill="var(--a-green)"/>
+</g>
+<g id="l-cucumber"><!-- огурец, центр -->
+  <path d="M-15 4 Q-16 -3 -9 -3 Q2 -3 9 -8 Q16 -9 15 -2 Q9 7 -7 9 Q-14 9 -15 4Z" fill="var(--a-green)"/><path d="M-9 3 h2 M-2 2 h2 M5 -1 h2" stroke="var(--a-paper)" stroke-width="1.2"/>
+</g>
+<g id="l-greens"><!-- пучок зелени, центр -->
+  <path d="M-3 12 Q-6 0 -11 -9 M0 12 V-13 M3 12 Q6 0 11 -9" fill="none" stroke="var(--a-green)" stroke-width="2"/>
+  <g fill="var(--a-green)" stroke-width=".8"><path d="M-11 -9 q-7 -3 -5 -9 q7 1 5 9Z M-8 -3 q-8 1 -9 -4 q6 -3 9 4Z M-7 -4 q1 -7 5 -8 q1 6 -5 8Z M0 -13 q-5 -4 0 -9 q5 5 0 9Z M0 -5 q-6 -1 -6 -6 q6 0 6 6Z M0 -5 q6 -1 6 -6 q-6 0 -6 6Z M11 -9 q-2 -8 5 -9 q2 6 -5 9Z M8 -3 q3 -7 9 -4 q-1 5 -9 4Z"/></g>
+  <rect x="-5" y="3" width="10" height="4" fill="var(--a-paper)"/>
+</g>
+<g id="l-stall"><!-- рыночный прилавок с навесом, ширина 100, низ в 0 -->
+  <path d="M-44 0 V-66 M44 0 V-66" stroke="var(--a-wood2)" stroke-width="4"/><path d="M-50 -58 L-42 -76 H42 L50 -58Z" fill="var(--a-paper)"/><path d="M-30 -58 L-25 -76 H-8 L-10 -58Z M10 -58 L8 -76 H25 L30 -58Z" fill="var(--a-red)"/><rect x="-48" y="-22" width="96" height="22" fill="var(--a-wood)"/>
+</g>
+<g id="l-teddy"><!-- плюшевый мишка, центр, высота 36 -->
+  <circle cx="-7" cy="-14" r="4" fill="#b98a5a"/><circle cx="7" cy="-14" r="4" fill="#b98a5a"/><ellipse cx="-10" cy="6" rx="5" ry="4" fill="#b98a5a"/><ellipse cx="10" cy="6" rx="5" ry="4" fill="#b98a5a"/><ellipse cy="9" rx="10" ry="10" fill="#b98a5a"/><circle cy="-7" r="9.5" fill="#b98a5a"/><ellipse cy="-4" rx="4.4" ry="3.4" fill="#efdcc2"/>
+  <circle cy="-5.4" r="1.3" fill="var(--a-ink)" stroke="none"/><circle cx="-4" cy="-9" r="1.1" fill="var(--a-ink)" stroke="none"/><circle cx="4" cy="-9" r="1.1" fill="var(--a-ink)" stroke="none"/>
+</g>
+<g id="l-sheep"><!-- овца, копыта в 0, высота 28 -->
+  <path d="M-9 -8 V0 M-4 -8 V0 M5 -8 V0 M9 -8 V0" fill="none" stroke-width="2.6"/><path d="M-14 -12 Q-18 -20 -10 -22 Q-7 -28 0 -25 Q7 -28 10 -22 Q17 -19 13 -12 Q10 -5 0 -7 Q-10 -5 -14 -12Z" fill="var(--a-paper)"/>
+  <path d="M11 -26 Q20 -28 21 -20 Q21 -13 16 -13 Q11 -14 11 -26Z" fill="var(--a-dark)"/><circle cx="17" cy="-21" r="1.2" fill="#fff" stroke="none"/>
+</g>
+<g id="l-bee"><!-- пчела, центр, ширина 26 -->
+  <ellipse cx="-2" cy="-8" rx="5" ry="7" fill="var(--a-glass)" transform="rotate(-20)"/><ellipse cx="5" cy="-8" rx="5" ry="7" fill="var(--a-glass)" transform="rotate(14)"/><ellipse rx="11" ry="7.4" fill="var(--a-yellow)"/><path d="M-4 -7 V7 M1 -7.4 V7.4" stroke-width="3"/><circle cx="7" cy="-1.5" r="1.3" fill="var(--a-ink)" stroke="none"/><path d="M9 -5 q2 -5 5 -5" fill="none" stroke-width="1.2"/>
+</g>
+<g id="l-hive"><!-- улей, низ в 0, ширина 40 -->
+  <path d="M-15 0 V-5 M15 0 V-5" stroke-width="4"/><rect x="-18" y="-20" width="36" height="16" fill="var(--hive,#7cc0ec)"/><rect x="-18" y="-35" width="36" height="15" fill="var(--a-paper)"/><rect x="-21" y="-40" width="42" height="6" rx="1" fill="var(--a-metal)"/><rect x="-8" y="-9" width="16" height="3.4" rx="1.5" fill="var(--a-dark)"/>
+</g>
+<g id="l-honey"><!-- банка мёда, низ в 0, высота 30 -->
+  <path d="M-11 -22 Q-13 -20 -13 -16 V-3 Q-13 0 -10 0 H10 Q13 0 13 -3 V-16 Q13 -20 11 -22Z" fill="#f0a52a"/><rect x="-11" y="-29" width="22" height="7" rx="2" fill="var(--a-red)"/><rect x="-9" y="-16" width="18" height="10" rx="1.5" fill="var(--a-paper)"/><path d="M0 -14 l3 1.6 v3 l-3 1.6 l-3 -1.6 v-3Z" fill="var(--a-yellow)" stroke-width=".8"/>
+</g>
+<g id="l-policecar"><!-- полицейская машина, 50 шириной, центр снизу -->
+  <use href="#l-car" style="--carc:#f4f6f9"/><rect x="-8" y="-29" width="8" height="5" rx="1" fill="var(--a-red)"/><rect y="-29" width="8" height="5" rx="1" fill="var(--a-blue)"/>
+</g>
 </defs>
 </svg>

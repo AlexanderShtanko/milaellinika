@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Уехать или остаться. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-house" transform="translate(38 84)"/>
+  <g transform="translate(92 60) scale(0.95)" style="--top:#4c8f7d;--hair:#8a3f2a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/></g>
+  <g transform="translate(148 60) scale(0.95)" style="--top:#8a6a4f;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+  <use href="#l-plane" transform="translate(198 28) scale(1.1)"/>
+  <use href="#l-city" transform="translate(204 90) scale(0.6)"/>
+  <use href="#l-question" transform="translate(120 24)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(44 62)" style="--top:#4c8f7d;--hair:#8a3f2a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/></g>
+  <use href="#l-laptop" transform="translate(108 82) scale(1.5)"/>
+  <use href="#l-envelope" transform="translate(108 38) scale(1.1)"/>
+  <use href="#l-check" transform="translate(128 28) scale(0.8)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(120 62)" style="--top:#8a6a4f;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+  <use href="#l-calendar" transform="translate(44 44) scale(1.7)"/>
+  <use href="#l-tools" transform="translate(84 34) scale(1.1)"/>
+  <use href="#l-chair" transform="translate(72 58) scale(1.1)"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-scales" transform="translate(80 50) scale(2.2)"/>
+  <use href="#l-grad" transform="translate(45 38) scale(0.8)"/>
+  <use href="#l-chair" transform="translate(108 28) scale(0.7)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(46 62)" style="--top:#b85c9e;--hair:#c9ccd2"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-bun"/></g>
+  <use href="#l-heart" transform="translate(84 40)"/>
+  <g transform="translate(122 62)" style="--top:#4c8f7d;--hair:#8a3f2a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-long"/></g>
+  <text x="84" y="72" font-size="9" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">3000 km</text>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="80" height="100" fill="var(--a-night)" stroke="none"/>
+  <rect x="80" y="0" width="80" height="100" fill="var(--a-sand)" stroke="none"/>
+  <rect x="79" y="0" width="2" height="100" fill="var(--a-ink)" stroke="none"/>
+  <use href="#l-snow" transform="translate(24 26) scale(1.3)"/>
+  <use href="#l-snow" transform="translate(56 34)"/>
+  <use href="#l-jacket" transform="translate(40 68) scale(1.1)"/>
+  <use href="#l-sun" transform="translate(122 34) scale(1.5)"/>
+  <use href="#l-palm" transform="translate(122 92)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(42 62)" style="--top:#8a6a4f;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+  <g transform="translate(118 62)" style="--top:#4c8f7d;--hair:#8a3f2a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-long"/></g>
+  <use href="#l-bulb" transform="translate(80 30) scale(1.1)"/>
+  <use href="#l-plane" transform="translate(80 60) scale(0.7)"/>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-chair" transform="translate(36 54) scale(1.3)"/>
+  <use href="#l-chair" transform="translate(70 54) scale(1.3)"/>
+  <use href="#l-suitcase" transform="translate(124 90) scale(1.6)" style="--suit:#8a3f2a"/>
+  <use href="#l-heart" transform="translate(84 30)"/>
+</symbol>
+</svg>

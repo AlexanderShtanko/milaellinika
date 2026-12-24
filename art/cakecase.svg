@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Дело о торте. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <rect x="0" y="0" width="240" height="100" fill="var(--a-dark)" stroke="none"/>
+  <g transform="translate(40 0)"><path d="M80 0 V14" stroke-width="2"/><path d="M66 24 Q68 12 80 12 Q92 12 94 24Z" fill="var(--a-yellow)"/><path d="M66 24 L30 82 H130 L94 24Z" fill="var(--a-yellow)" opacity=".22" stroke="none"/></g>
+  <g transform="translate(48 60) scale(0.95)" style="--top:#7a4b6e;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-angry"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <g transform="translate(196 60) scale(0.95)" style="--top:#e8edf4;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+  <rect x="0" y="86" width="240" height="8" fill="var(--a-wood)"/><rect x="0" y="94" width="240" height="6" fill="var(--a-paper)"/>
+  <use href="#l-cake" transform="translate(120 72) scale(1.4)"/>
+  <use href="#l-question" transform="translate(150 34)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="240" height="100" fill="var(--a-dark)" stroke="none"/>
+  <path d="M80 0 V14" stroke-width="2"/><path d="M66 24 Q68 12 80 12 Q92 12 94 24Z" fill="var(--a-yellow)"/><path d="M66 24 L30 82 H130 L94 24Z" fill="var(--a-yellow)" opacity=".22" stroke="none"/>
+  <g transform="translate(34 62) scale(0.95)" style="--top:#7a4b6e;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <g transform="translate(126 62) scale(0.95)" style="--top:#e8edf4;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+  <rect x="0" y="86" width="160" height="8" fill="var(--a-wood)"/><rect x="0" y="94" width="160" height="6" fill="var(--a-paper)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-fridge" transform="translate(36 40) scale(1.1)"/>
+  <ellipse cx="102" cy="74" rx="26" ry="5" fill="var(--a-paper)"/><g fill="#d99a4a" stroke-width=".8"><circle cx="92" cy="71" r="2"/><circle cx="104" cy="72" r="1.6"/><circle cx="112" cy="70" r="1.8"/></g>
+  <use href="#l-clock" transform="translate(132 28)"/>
+  <use href="#l-question" transform="translate(102 46)"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="240" height="100" fill="var(--a-dark)" stroke="none"/>
+  <g transform="translate(56 60) scale(1.1)" style="--top:#e8edf4;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-hair-short"/></g>
+  <path d="M62 86 q5 -6 10 0 q4 6 -4 7 q-9 1 -6 -7Z" fill="#6b3a22"/>
+  <use href="#l-exclaim" transform="translate(116 34) scale(1.3)"/>
+  <path d="M112 66 L80 84" fill="none" stroke="var(--a-red)" stroke-width="2.6"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <path d="M80 24 V80" stroke="var(--a-metal)" stroke-width="5"/><path d="M70 14 V30 Q70 38 80 38 Q90 38 90 30 V14 M80 14 V32" fill="none" stroke="var(--a-metal)" stroke-width="3.4"/><path d="M62 54 L98 50 L102 74 L60 78Z" fill="var(--a-paper)"/>
+  <circle cx="124" cy="42" r="15" fill="var(--a-glass)" opacity=".8"/>
+  <path d="M134 54 L148 70" fill="none" stroke="var(--a-wood2)" stroke-width="5"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="240" height="100" fill="var(--a-dark)" stroke="none"/>
+  <g transform="translate(38 62) scale(0.95)" style="--top:#7a4b6e;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <g transform="translate(124 62) scale(0.95)" style="--top:#e8edf4;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-short"/></g>
+  <rect x="68" y="16" width="26" height="14" rx="2" fill="var(--a-metal)"/><circle cx="96" cy="23" r="6" fill="var(--a-sea)"/><circle cx="73" cy="20" r="1.6" fill="var(--a-red)" stroke="none"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <g transform="translate(22 40) scale(0.55)" style="--top:#2f8f9d;--hair:#6b4226"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+  <g transform="translate(52 40) scale(0.55)" style="--top:#d9822b;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-glasses"/><use href="#l-hair-long"/></g>
+  <g transform="translate(82 40) scale(0.55)" style="--top:#3b6fa8;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+  <g transform="translate(112 40) scale(0.55)" style="--top:#e39a2b;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/></g>
+  <g transform="translate(142 40) scale(0.55)" style="--top:#8a6a4f;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+  <g transform="translate(36 80) scale(0.55)" style="--top:#4c8f7d;--hair:#8a3f2a"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/></g>
+  <g transform="translate(66 80) scale(0.55)" style="--top:#e8edf4;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/></g>
+  <g transform="translate(96 80) scale(0.55)" style="--top:#4f7fc4;--hair:#6b4226"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+  <g transform="translate(126 80) scale(0.55)" style="--top:#b85c9e;--hair:#c9ccd2"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-bun"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-office"/>
+  <g transform="translate(42 62)" style="--top:#e8edf4;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-hair-short"/></g>
+  <g transform="translate(110 62)" style="--top:#7a4b6e;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <ellipse cx="96" cy="90" rx="6" ry="4" fill="#fff4d6"/>
+  <path d="M62 84 L86 89" fill="none" stroke="var(--a-red)" stroke-width="2.4"/>
+  <use href="#l-cake" transform="translate(138 34) scale(0.9)"/>
+</symbol>
+</svg>
