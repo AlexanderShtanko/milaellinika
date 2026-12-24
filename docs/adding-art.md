@@ -66,17 +66,17 @@
 
 Фоны: `bg-room`, `bg-office`, `bg-out`, `bg-sea`, `bg-street`, `bg-night`, окно `window`.
 
-Дом и мебель: `table`, `desk`, `sofa`, `bed`, `door`, `plant`, `ac`, `wardrobe`, `fridge`, `stove`, `washer`, `boiler`, `chair`, `officechair`, `mirror`, `curtain`, `whiteboard`.
+Дом и мебель: `table`, `desk`, `sofa`, `bed`, `door`, `plant`, `ac`, `wardrobe`, `fridge`, `stove`, `washer`, `boiler`, `chair`, `officechair`, `mirror`, `curtain`, `whiteboard`, `drawers` (письменный стол с ящиками).
 
-Предметы: `phone`, `phone-ring`, `oldphone`, `headset`, `laptop`, `monitor`, `tv`, `radio`, `mic`, `speaker`, `router`, `wifi`, `nowifi`, `signal`, `bell`, `badge`, `cup`, `glass`, `bottle`, `book`, `closedbook`, `paper`, `contract`, `cv`, `receipt`, `newspaper`, `envelope`, `passport`, `stamp`, `calendar`, `clock`, `alarm`, `hourglass`, `key`, `euro`, `cash`, `wallet`, `card`, `idcard`, `jacket`, `tag`, `zip`, `box`, `bag`, `briefcase`, `tools`, `toolbox`, `wrench`, `tire`, `lamp-warn`, `map`, `pin`, `flask`, `scales`, `grad`, `chart`, `sticky`, `megaphone`, `trophy`, `tavli`, `dice`, `masks`, `notes`, `flag-gr`, `gamepad`, `plug`, `boots`, `gloves`, `handshake`.
+Предметы: `phone`, `phone-ring`, `oldphone`, `headset`, `laptop`, `monitor`, `tv`, `radio`, `mic`, `speaker`, `router`, `wifi`, `nowifi`, `signal`, `bell`, `badge`, `cup`, `glass`, `bottle`, `book`, `closedbook`, `paper`, `contract`, `cv`, `receipt`, `newspaper`, `envelope`, `passport`, `stamp`, `calendar`, `clock`, `alarm`, `hourglass`, `key`, `euro`, `cash`, `wallet`, `card`, `idcard`, `jacket`, `tag`, `zip`, `box`, `bag`, `briefcase`, `tools`, `toolbox`, `wrench`, `tire`, `lamp-warn`, `map`, `pin`, `flask`, `scales`, `grad`, `chart`, `sticky`, `megaphone`, `trophy`, `tavli`, `dice`, `masks`, `notes`, `flag-gr`, `gamepad`, `plug`, `ring`, `coin`, `detector`, `lights` (гирлянда), `boots`, `gloves`, `handshake`.
 
 Медицина: `thermo`, `pill`, `stetho`, `virus`, `mask-cough`.
 
-Еда: `bread`, `plate`, `grill`, `flaouna`, `cheese`, `egg`, `bowl`, `mint`, `dough`, `rollingpin`, `oven`, `cake`, `grapes`.
+Еда: `bread`, `plate`, `grill`, `flaouna`, `cheese`, `egg`, `bowl`, `mint`, `dough`, `rollingpin`, `oven`, `cake`, `grapes`, `vasilopita`.
 
 Транспорт: `car` (цвет `--carc`), `bus` (`--busc`), `van`, `firetruck`, `boat`, `sailboat`, `plane`, `chains`, `parking`, `busstop`.
 
-Природа и город: `sun`, `sunrise`, `moon`, `cloud`, `snow`, `drop`, `wave`, `pine`, `tree`, `palm`, `mountains`, `fire`, `smoke`, `fish`, `net`, `turtle`, `cage`, `house` (`--roof`), `flats`, `office`, `city`, `church`, `school`, `tavern`, `gov`, `bank`, `port`, `anchor`, `fuel`, `tap`, `shower`, `reservoir`, `desal`, `factory`, `bolt`, `aquarium`.
+Природа и город: `sun`, `sunrise`, `moon`, `cloud`, `snow`, `drop`, `wave`, `pine`, `tree`, `palm`, `mountains`, `fire`, `smoke`, `fish`, `net`, `turtle`, `cat` (`--cat`), `goat`, `snake`, `cage`, `house` (`--roof`), `flats`, `office`, `city`, `church`, `school`, `tavern`, `gov`, `bank`, `port`, `anchor`, `fuel`, `tap`, `shower`, `reservoir`, `desal`, `factory`, `bolt`, `aquarium`.
 
 Значки и эмоции: `bubble`, `bubble-r`, `think`, `question`, `exclaim`, `check`, `cross`, `sign-no`, `warning`, `heart`, `star`, `sparkle`, `bulb`, `zzz`, `sweat`, `arrow-up`, `arrow-down`.
 
