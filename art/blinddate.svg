@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Свидание вслепую. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(48 58) scale(0.95)" style="--top:#d0603f;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <g transform="translate(122 58) scale(0.95)" style="--top:#3b6fa8;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/><use href="#l-glasses"/></g>
+  <rect x="0" y="84" width="166" height="8" fill="var(--a-wood)"/><rect x="0" y="92" width="166" height="8" fill="var(--a-paper)"/>
+  <use href="#l-cup" transform="translate(70 84) scale(0.9)"/>
+  <use href="#l-cup" transform="translate(98 84) scale(0.9)"/>
+  <use href="#l-heart" transform="translate(85 32) scale(1.1)"/>
+  <g transform="translate(204 62) scale(0.85)" style="--top:#7a5a8a;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-hair-bun"/></g><g transform="translate(204 62) scale(0.85)"><path d="M-10 -3 H10 Q10 5 4 4 Q1 3 0 -1 Q-1 3 -4 4 Q-10 5 -10 -3Z" fill="#1a2636"/></g><g transform="translate(204 79.0) scale(0.85)"><rect x="-22" y="-6" width="44" height="26" fill="var(--a-paper)"/><path d="M0 -6 V20 M-18 0 h13 M-18 6 h13 M-18 12 h13 M5 0 h13 M5 6 h13 M5 12 h13" fill="none" stroke-width="1"/></g>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(108 58)" style="--top:#3b6fa8;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-short"/><use href="#l-glasses"/></g>
+  <g transform="translate(28 56) scale(0.9)" style="--top:#d0603f;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/></g>
+  <rect x="0" y="84" width="160" height="8" fill="var(--a-wood)"/><rect x="0" y="92" width="160" height="8" fill="var(--a-paper)"/>
+  <use href="#l-cup" transform="translate(72 84) scale(0.9)"/>
+  <use href="#l-cup" transform="translate(140 84) scale(0.9)"/>
+  <use href="#l-clock" transform="translate(72 28) scale(1.1)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(40 58)" style="--top:#d0603f;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <g transform="translate(120 58)" style="--top:#3b6fa8;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-sleep"/><use href="#l-hair-short"/><use href="#l-glasses"/></g>
+  <rect x="0" y="84" width="160" height="8" fill="var(--a-wood)"/><rect x="0" y="92" width="160" height="8" fill="var(--a-paper)"/>
+  <use href="#l-zzz" transform="translate(146 34)"/>
+  <use href="#l-hourglass" transform="translate(80 40)"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-mountains" transform="translate(46 72)"/>
+  <use href="#l-boots" transform="translate(46 86) scale(1.2)"/>
+  <use href="#l-sign-no" transform="translate(46 60) scale(1.4)"/>
+  <use href="#l-taxi" transform="translate(116 90) scale(1.2)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(38 60)" style="--top:#d0603f;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-hair-long"/></g>
+  <g transform="translate(122 60)" style="--top:#3b6fa8;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/><use href="#l-glasses"/></g>
+  <use href="#l-bubble-r" transform="translate(94 24) scale(1.6)"/><text x="94" y="26" font-size="7" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">Η μαμά μου</text>
+  <rect x="0" y="84" width="160" height="8" fill="var(--a-wood)"/><rect x="0" y="92" width="160" height="8" fill="var(--a-paper)"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(80 52) scale(1.15)" style="--top:#7a5a8a;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-hair-bun"/></g><g transform="translate(80 52) scale(1.15)"><path d="M-10 -3 H10 Q10 5 4 4 Q1 3 0 -1 Q-1 3 -4 4 Q-10 5 -10 -3Z" fill="#1a2636"/></g><g transform="translate(80 75.0) scale(1.15)"><rect x="-22" y="-6" width="44" height="26" fill="var(--a-paper)"/><path d="M0 -6 V20 M-18 0 h13 M-18 6 h13 M-18 12 h13 M5 0 h13 M5 6 h13 M5 12 h13" fill="none" stroke-width="1"/></g>
+  <rect x="0" y="90" width="160" height="8" fill="var(--a-wood)"/><rect x="0" y="98" width="160" height="2" fill="var(--a-paper)"/>
+  <use href="#l-door" transform="translate(134 34) scale(1.1)"/>
+  <use href="#l-question" transform="translate(28 34)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <rect x="98" y="12" width="40" height="76" fill="var(--a-dark)"/>
+  <rect x="130" y="12" width="10" height="76" fill="var(--a-wood)"/>
+  <g transform="translate(66 60)" style="--top:#3b6fa8;--hair:#4a3426"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/><use href="#l-glasses"/></g>
+  <g transform="translate(30 60)" style="--top:#d0603f;--hair:#2c211b"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <path d="M84 34 H112 M105 28 L112 34 L105 40" fill="none" stroke="var(--a-green)" stroke-width="3"/>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(48 56)" style="--top:#7a5a8a;--hair:#a9adb5"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-hair-bun"/></g><g transform="translate(48 56) scale(1)"><path d="M-10 -3 H10 Q10 5 4 4 Q1 3 0 -1 Q-1 3 -4 4 Q-10 5 -10 -3Z" fill="#1a2636"/></g><g transform="translate(48 76) scale(1)"><rect x="-22" y="-6" width="44" height="26" fill="var(--a-paper)"/><path d="M0 -6 V20 M-18 0 h13 M-18 6 h13 M-18 12 h13 M5 0 h13 M5 6 h13 M5 12 h13" fill="none" stroke-width="1"/></g>
+  <use href="#l-receipt" transform="translate(112 48) scale(2)"/>
+  <use href="#l-exclaim" transform="translate(142 26) scale(0.9)"/>
+  <rect x="0" y="88" width="90" height="8" fill="var(--a-wood)"/><rect x="0" y="96" width="90" height="4" fill="var(--a-paper)"/>
+</symbol>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Потерянный чемодан. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-cloud" transform="translate(60 22)"/>
+  <use href="#l-plane" transform="translate(150 30) scale(1.4)"/>
+  <g transform="translate(48 62)" style="--top:#4f9a63;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/><use href="#l-glasses"/></g>
+  <g transform="translate(180 92) scale(1.3)"><use href="#l-suitcase"/><use href="#l-unicorn" transform="translate(0 -20)"/></g>
+  <use href="#l-question" transform="translate(112 60) scale(1.1)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <rect x="60" y="70" width="100" height="12" fill="var(--a-dark)"/>
+  <rect x="60" y="82" width="100" height="18" fill="var(--a-metal)"/>
+  <g transform="translate(34 62)" style="--top:#4f9a63;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-short"/><use href="#l-glasses"/></g>
+  <g transform="translate(120 70) scale(0.7)"><use href="#l-suitcase"/></g>
+  <use href="#l-clock" transform="translate(92 30)"/>
+  <use href="#l-cross" transform="translate(142 34) scale(0.8)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(42 62)" style="--top:#2b4a7a;--hair:#e0b050"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-bun"/></g>
+  <rect x="82" y="40" width="60" height="30" fill="var(--a-paper)"/><rect x="82" y="40" width="60" height="9" fill="var(--a-blue)"/>
+  <text x="112" y="63" font-size="8" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">ATH → LCA</text>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(28 88) scale(0.9)"><use href="#l-suitcase"/></g>
+  <g transform="translate(60 88) scale(0.9)"><use href="#l-suitcase"/></g>
+  <g transform="translate(92 88) scale(0.9)"><use href="#l-suitcase"/></g>
+  <g transform="translate(130 88) scale(1.2)"><use href="#l-suitcase"/><use href="#l-unicorn" transform="translate(0 -20)"/></g>
+  <use href="#l-sparkle" transform="translate(152 30)"/>
+  <text x="60" y="32" font-size="18" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">11</text>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(40 62)" style="--top:#4f9a63;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-short"/><use href="#l-glasses"/></g>
+  <use href="#l-cheese" transform="translate(116 64) scale(1.6)"/>
+  <use href="#l-jacket" transform="translate(90 34) scale(0.9)"/>
+  <use href="#l-plug" transform="translate(134 32)"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-plane" transform="translate(66 34) scale(1.3)"/>
+  <use href="#l-map" transform="translate(112 64) scale(1.6)"/>
+  <use href="#l-pin" transform="translate(104 54)"/>
+  <g transform="translate(36 92) scale(0.9)"><use href="#l-suitcase"/><use href="#l-unicorn" transform="translate(0 -20)"/></g>
+  <use href="#l-exclaim" transform="translate(142 28)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-street"/>
+  <use href="#l-house" transform="translate(122 82) scale(1.1)"/>
+  <use href="#l-van" transform="translate(44 80)"/>
+  <g transform="translate(88 92) scale(0.6)"><use href="#l-suitcase"/><use href="#l-unicorn" transform="translate(0 -20)"/></g>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(80 60)" style="--top:#4f9a63;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-short"/><use href="#l-glasses"/></g>
+  <g transform="translate(30 92) scale(1.1)"><use href="#l-suitcase"/><use href="#l-unicorn" transform="translate(0 -20)"/></g>
+  <g transform="translate(130 92) scale(1.1)"><use href="#l-suitcase"/><use href="#l-unicorn" transform="translate(0 -20)"/></g>
+  <use href="#l-sparkle" transform="translate(52 34)"/>
+  <use href="#l-sparkle" transform="translate(110 34)"/>
+</symbol>
+</svg>

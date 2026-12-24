@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Только кончики. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-mirror" transform="translate(208 46) scale(1.3)"/>
+  <g transform="translate(84 60)" style="--top:#2f8fbf;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/></g>
+  <g transform="translate(146 56)" style="--top:#c65f8a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-curly"/></g>
+  <use href="#l-scissors" transform="translate(116 32) scale(1.2)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(46 62)" style="--top:#c65f8a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-curly"/></g>
+  <g transform="translate(116 62)" style="--top:#2f8fbf;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <use href="#l-calendar" transform="translate(82 28) scale(0.9)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(46 62)" style="--top:#2f8fbf;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-long"/></g>
+  <use href="#l-scissors" transform="translate(122 60) scale(1.5)"/>
+  <rect x="82" y="12" width="66" height="20" fill="var(--a-paper)"/><text x="115" y="26" font-size="12" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">2 cm!</text>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(42 62)" style="--top:#c65f8a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-curly"/></g>
+  <use href="#l-think" transform="translate(92 30) scale(1.5)"/>
+  <g transform="translate(92 27) scale(0.62)" style="--hair:#e0a040"><circle r="11" fill="var(--a-skin)"/><use href="#l-face-happy"/><path d="M-12 8 Q-15 -14 0 -14 Q15 -14 12 8 L7 8 Q9 -5 0 -6 Q-9 -5 -7 8Z" fill="var(--hair)"/></g>
+  <g transform="translate(128 68) scale(0.88)" style="--top:#2f8fbf;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-long"/></g>
+  <use href="#l-cross" transform="translate(128 28) scale(0.9)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(40 64) scale(0.95)" style="--top:#2f8fbf;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-worry"/><use href="#l-hair-long"/></g>
+  <g transform="translate(108 60)" style="--top:#c65f8a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-curly"/></g>
+  <use href="#l-phone-ring" transform="translate(138 48) scale(1.1)"/>
+  <use href="#l-scissors" transform="translate(76 34) scale(0.9)"/>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(50 54)" style="--top:#2f8fbf;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-shock"/><use href="#l-hair-long"/></g>
+  <path d="M100 88 q8 -12 16 -2 t16 -2 M104 92 q10 -8 22 0" fill="none" stroke="#c98a3a" stroke-width="4"/>
+  <text x="118" y="62" font-size="12" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">10 cm?!</text>
+  <use href="#l-exclaim" transform="translate(118 32) scale(1.2)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(50 62)" style="--top:#c65f8a;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-curly"/></g>
+  <g transform="translate(112 62)" style="--top:#2f8fbf;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <use href="#l-check" transform="translate(80 28)"/>
+  <path d="M70 92 q6 -8 14 -2" fill="none" stroke="#c98a3a" stroke-width="4"/>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <use href="#l-mirror" transform="translate(122 50) scale(1.6)"/>
+  <g transform="translate(122 48) scale(0.7)" style="--hair:#6b4226;--top:#2f8fbf"><use href="#l-hair-long-back"/><circle r="11" fill="var(--a-skin)"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <g transform="translate(48 62)" style="--top:#2f8fbf;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-long"/></g>
+  <use href="#l-sparkle" transform="translate(86 30)"/>
+  <use href="#l-sparkle" transform="translate(150 26)"/>
+</symbol>
+</svg>
