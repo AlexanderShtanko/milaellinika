@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Церковь посреди озера. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-out"/>
+  <g transform="translate(120 78) scale(1.35)"><rect x="-24" y="-30" width="48" height="30" fill="var(--a-sand)"/><path d="M-28 -30 L0 -46 L28 -30Z" fill="#b8693f"/><path d="M-6 0 V-14 Q0 -21 6 -14 V0Z" fill="var(--a-dark)"/><rect x="-18" y="-22" width="6" height="8" fill="var(--a-dark)"/><rect x="12" y="-22" width="6" height="8" fill="var(--a-dark)"/><path d="M0 -46 V-56 M-4 -52 H4" stroke-width="2"/></g>
+  <path d="M0 66 H240 V100 H0Z" fill="var(--a-sea)" stroke="none"/><path d="M0 72 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="var(--a-sea2)" stroke-width="2"/>
+  <g transform="translate(34 62) scale(0.9)" style="--top:#7a5a8a;--hair:#c9ccd2"><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(204 64) scale(0.8)" style="--top:#f08a33;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <g transform="translate(80 76) scale(1.2)"><rect x="-24" y="-30" width="48" height="30" fill="var(--a-sand)"/><path d="M-28 -30 L0 -46 L28 -30Z" fill="#b8693f"/><path d="M-6 0 V-14 Q0 -21 6 -14 V0Z" fill="var(--a-dark)"/><rect x="-18" y="-22" width="6" height="8" fill="var(--a-dark)"/><rect x="12" y="-22" width="6" height="8" fill="var(--a-dark)"/><path d="M0 -46 V-56 M-4 -52 H4" stroke-width="2"/></g>
+  <path d="M0 60 H240 V100 H0Z" fill="var(--a-sea)" stroke="none"/><path d="M0 66 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="var(--a-sea2)" stroke-width="2"/>
+  <use href="#l-drop" transform="translate(134 28)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <path d="M0 48 H240 V100 H0Z" fill="var(--a-sea)" stroke="none"/><path d="M0 54 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="var(--a-sea2)" stroke-width="2"/>
+  <rect x="0" y="82" width="160" height="18" fill="var(--a-sand)" stroke="none"/>
+  <g transform="translate(50 62) scale(0.9)" style="--top:#7a5a8a;--hair:#c9ccd2"><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(106 68) scale(0.75)" style="--top:#f08a33;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-long"/></g>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-house" transform="translate(34 70) scale(0.9)"/>
+  <use href="#l-house" transform="translate(128 70) scale(0.9)"/>
+  <use href="#l-bread" transform="translate(80 56) scale(1.5)"/>
+  <g opacity=".45"><path d="M0 20 H240 V100 H0Z" fill="var(--a-sea)" stroke="none"/><path d="M0 26 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="var(--a-sea2)" stroke-width="2"/></g>
+  <use href="#l-boat" transform="translate(80 24) scale(0.8)"/>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-van" transform="translate(42 78) scale(1.1)"/>
+  <use href="#l-door" transform="translate(84 42) scale(1.1)"/>
+  <g transform="translate(128 60) scale(0.95)" style="--top:#6b7a4a;--hair:#3a2a20"><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-short"/><use href="#l-moustache"/></g>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(42 62)" style="--top:#7a5a8a;--hair:#c9ccd2"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-bun"/></g>
+  <use href="#l-tap" transform="translate(88 46) scale(1.3)"/>
+  <use href="#l-glass" transform="translate(122 84) scale(1.6)"/>
+  <use href="#l-drop" transform="translate(122 34)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-sand)" stroke="none"/>
+  <rect x="0" y="0" width="160" height="50" fill="var(--a-sky)" stroke="none"/>
+  <use href="#l-sun" transform="translate(138 20)"/>
+  <g transform="translate(80 72) scale(1)"><rect x="-24" y="-30" width="48" height="30" fill="var(--a-sand)"/><path d="M-28 -30 L0 -46 L28 -30Z" fill="#b8693f"/><path d="M-6 0 V-14 Q0 -21 6 -14 V0Z" fill="var(--a-dark)"/><rect x="-18" y="-22" width="6" height="8" fill="var(--a-dark)"/><rect x="12" y="-22" width="6" height="8" fill="var(--a-dark)"/><path d="M0 -46 V-56 M-4 -52 H4" stroke-width="2"/></g>
+  <path d="M10 82 l16 6 l10 -5 l18 9 M70 78 l12 8 l16 -4 l10 10 M118 80 l10 8 l18 -3" fill="none" stroke="var(--a-wood2)" stroke-width="1.8"/>
+  <use href="#l-phone" transform="translate(28 62) scale(1.2)"/>
+  <use href="#l-sparkle" transform="translate(40 48)"/>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-wall2)" stroke="none"/>
+  <rect x="0" y="80" width="160" height="20" fill="var(--a-sand2)" stroke="none"/>
+  <g transform="translate(46 60)" style="--top:#7a5a8a;--hair:#c9ccd2"><use href="#l-bust"/><use href="#l-face-sad"/><use href="#l-hair-bun"/></g>
+  <g transform="translate(80 72) scale(0.7)" style="--top:#f08a33;--hair:#6b4226"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-long"/></g>
+  <rect x="118" y="46" width="8" height="38" fill="#fff4d6"/>
+  <use href="#l-fire" transform="translate(122 40) scale(0.8)"/>
+  <circle cx="122" cy="40" r="22" fill="var(--a-yellow)" opacity=".25" stroke="none"/>
+</symbol>
+<symbol id="s8" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <use href="#l-cloud" transform="translate(50 20) scale(1.3)"/>
+  <use href="#l-cloud" transform="translate(112 16) scale(1.4)"/>
+  <g transform="translate(80 82)"><path d="M-28 -30 L0 -46 L28 -30Z" fill="#b8693f"/><path d="M0 -46 V-56 M-4 -52 H4" stroke-width="2"/></g>
+  <path d="M0 50 H240 V100 H0Z" fill="var(--a-sea)" stroke="none"/><path d="M0 56 q10 -3 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="var(--a-sea2)" stroke-width="2"/>
+  <path d="M30 34 l-3 8 M54 36 l-3 8 M98 34 l-3 8 M124 32 l-3 8 M42 48 l-3 8 M112 48 l-3 8" fill="none" stroke="var(--a-sea2)" stroke-width="2.4"/>
+  <use href="#l-glass" transform="translate(138 90) scale(1.3)"/>
+</symbol>
+</svg>

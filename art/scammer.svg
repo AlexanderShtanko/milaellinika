@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Мошенник и бабушка. Детали из art/lib.svg, формат: docs/adding-art.md -->
+<symbol id="cover" viewBox="0 0 240 100">
+  <use href="#l-bg-room"/>
+  <rect x="0" y="0" width="110" height="100" fill="var(--a-dark)" stroke="none"/>
+  <g transform="translate(50 60)" style="--top:#4b4f5c;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-angry"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+  <use href="#l-headset" transform="translate(50 58)"/>
+  <g transform="translate(176 60)" style="--top:#c0703f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <use href="#l-oldphone" transform="translate(214 86) scale(0.9)"/>
+  <use href="#l-warning" transform="translate(110 30) scale(1.2)"/>
+</symbol>
+<symbol id="s1" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <rect x="0" y="0" width="80" height="100" fill="var(--a-dark)" stroke="none"/>
+  <g transform="translate(40 62) scale(0.95)" style="--top:#4b4f5c;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+  <use href="#l-headset" transform="translate(40 60) scale(0.95)"/>
+  <g transform="translate(120 62) scale(0.95)" style="--top:#c0703f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-neutral"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <use href="#l-phone-ring" transform="translate(80 30)"/>
+</symbol>
+<symbol id="s2" viewBox="0 0 160 100">
+  <use href="#l-bg-out"/>
+  <path d="M28 88 V50 L60 30 L92 50 V88Z" fill="var(--a-wood)"/><path d="M48 88 V66 Q60 54 72 66 V88Z" fill="var(--a-dark)"/>
+  <use href="#l-cash" transform="translate(60 80)"/>
+  <path d="M108 74 Q106 60 118 62 L126 50 Q134 44 136 54 Q142 76 124 80 Q110 82 108 74Z" fill="var(--a-paper)"/><path d="M126 49 q0 -7 4 -4 q3 -5 5 2" fill="var(--a-red)"/><path d="M137 54 l6 2 l-6 2Z" fill="var(--a-yellow)"/><circle cx="131" cy="54" r="1.2" fill="var(--a-ink)" stroke="none"/><path d="M120 80 v8 M127 80 v8" stroke="var(--a-orange)" stroke-width="2"/>
+</symbol>
+<symbol id="s3" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(48 62)" style="--top:#c0703f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-talk"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <use href="#l-question" transform="translate(90 30) scale(1.1)"/>
+  <use href="#l-clock" transform="translate(124 40) scale(1.4)"/>
+  <text x="124" y="80" font-size="12" font-weight="800" fill="var(--a-text)" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">10'</text>
+</symbol>
+<symbol id="s4" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(38 62)" style="--top:#c0703f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-proud"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <rect x="78" y="16" width="66" height="68" fill="var(--a-paper)"/>
+  <text x="111" y="32" font-size="11" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">6 · 2</text>
+  <use href="#l-egg" transform="translate(96 56)"/>
+  <use href="#l-egg" transform="translate(110 56)"/>
+  <use href="#l-bowl" transform="translate(128 60) scale(0.8)"/>
+  <text x="111" y="78" font-size="9" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">κέικ</text>
+</symbol>
+<symbol id="s5" viewBox="0 0 160 100">
+  <rect x="0" y="0" width="160" height="100" fill="var(--a-dark)" stroke="none"/>
+  <g transform="translate(56 62)" style="--top:#4b4f5c;--hair:#2c211b"><use href="#l-bust"/><use href="#l-face-angry"/><use href="#l-hair-short"/><use href="#l-beard"/></g>
+  <use href="#l-headset" transform="translate(56 60)"/>
+  <use href="#l-clock" transform="translate(120 32) scale(1.2)"/>
+  <text x="120" y="66" font-size="16" font-weight="800" fill="#ffffff" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">45'</text>
+  <use href="#l-fire" transform="translate(56 34) scale(0.9)"/>
+</symbol>
+<symbol id="s6" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(44 62)" style="--top:#c0703f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-happy"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <g transform="translate(110 62)" style="--top:#2b4a7a;--hair:#3a2a20"><use href="#l-hair-long-back"/><use href="#l-bust"/><use href="#l-face-smile"/><use href="#l-hair-long"/></g>
+  <use href="#l-laptop" transform="translate(138 92)"/>
+  <use href="#l-star" transform="translate(110 30)"/>
+</symbol>
+<symbol id="s7" viewBox="0 0 160 100">
+  <use href="#l-bg-room"/>
+  <g transform="translate(44 62)" style="--top:#c0703f;--hair:#d6d8dc"><use href="#l-bust"/><use href="#l-face-smirk"/><use href="#l-hair-bun"/><use href="#l-glasses"/></g>
+  <use href="#l-oldphone" transform="translate(104 82) scale(1.2)"/>
+  <use href="#l-cake" transform="translate(130 54) scale(1.2)"/>
+  <use href="#l-cross" transform="translate(104 46) scale(0.9)"/>
+</symbol>
+</svg>

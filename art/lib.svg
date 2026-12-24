@@ -1020,5 +1020,59 @@
   <path d="M0 0 Q27 16 54 4 Q81 18 108 4 Q134 16 160 0" stroke-width="1.1" stroke="var(--a-mute)"/>
   <g stroke="none" fill="var(--a-yellow)"><circle cx="14" cy="8" r="2.4"/><circle cx="30" cy="11" r="2.4"/><circle cx="46" cy="8" r="2.4"/><circle cx="68" cy="10" r="2.4"/><circle cx="84" cy="12" r="2.4"/><circle cx="100" cy="8" r="2.4"/><circle cx="122" cy="9" r="2.4"/><circle cx="138" cy="10" r="2.4"/><circle cx="152" cy="6" r="2.4"/></g>
 </g>
+
+<!-- ===== Добавлено для четвёртой партии текстов ===== -->
+<g id="l-parrot"><!-- попугай, лапы в 0, высота 40; цвет в переменной bird -->
+  <path d="M-4 -6 L-10 12 L-2 10 L4 -4Z" fill="var(--a-blue)"/>
+  <path d="M-9 -26 Q-10 -40 2 -40 Q12 -40 12 -28 Q14 -8 2 -2 Q-10 -4 -9 -26Z" fill="var(--bird,#3fae5a)"/>
+  <path d="M-7 -20 Q-12 -8 0 -4 Q2 -16 -7 -20Z" fill="var(--a-yellow)"/>
+  <path d="M10 -35 Q20 -34 15 -24 Q13 -28 9 -28Z" fill="var(--a-orange)"/>
+  <circle cx="5" cy="-33" r="3" fill="var(--a-paper)" stroke-width=".9"/><circle cx="6" cy="-33" r="1.3" fill="var(--a-ink)" stroke="none"/>
+  <path d="M0 -2 V2 M5 -3 V2" fill="none" stroke-width="1.8"/>
+</g>
+<g id="l-suitcase"><!-- чемодан на колёсиках, низ в 0; цвет в переменной suit -->
+  <path d="M-6 -36 V-46 H6 V-36" fill="none" stroke-width="2.2"/>
+  <rect x="-14" y="-37" width="28" height="34" rx="3" fill="var(--suit,#3a4a60)"/>
+  <path d="M-7 -34 V-6 M7 -34 V-6" fill="none" stroke="var(--a-metal)" stroke-width="1.2"/>
+  <circle cx="-9" cy="-1.5" r="2.4" fill="var(--a-metal)"/><circle cx="9" cy="-1.5" r="2.4" fill="var(--a-metal)"/>
+</g>
+<g id="l-unicorn"><!-- наклейка с единорогом, центр -->
+  <circle r="9" fill="var(--a-paper)"/>
+  <path d="M-5 7 Q-6 -3 1 -5 L6 1 Q6 4 2 3 L1 7Z" fill="var(--a-pink)" stroke-width=".9"/>
+  <path d="M1 -5 L5 -10 L4 -3Z" fill="var(--a-yellow)" stroke-width=".8"/><circle cx="2" cy="-1" r=".9" fill="var(--a-ink)" stroke="none"/>
+</g>
+<g id="l-scissors" fill="none"><!-- ножницы, центр -->
+  <path d="M-4 5 L9 -13 M4 5 L-9 -13" stroke="var(--a-ink)" stroke-width="4.4"/><path d="M-4 5 L9 -13 M4 5 L-9 -13" stroke="var(--a-metal)" stroke-width="2.4"/>
+  <circle cx="-6" cy="9" r="4.4" stroke="var(--a-red)" stroke-width="2.8"/><circle cx="6" cy="9" r="4.4" stroke="var(--a-red)" stroke-width="2.8"/>
+</g>
+<g id="l-robot"><!-- робот по грудь, центр головы в 0,0, низ на 36 -->
+  <path d="M0 -13 V-20" stroke-width="2"/><circle cy="-22" r="3" fill="var(--a-red)"/>
+  <rect x="-18" y="16" width="36" height="20" rx="4" fill="var(--a-metal)"/><rect x="-4" y="11" width="8" height="6" fill="var(--a-dark)"/>
+  <rect x="-15" y="-13" width="30" height="24" rx="5" fill="var(--a-metal)"/><rect x="-11" y="-8" width="22" height="13" rx="3" fill="var(--a-dark)"/>
+  <circle cx="-5" cy="-2" r="2.4" fill="var(--a-screen)" stroke="none"/><circle cx="5" cy="-2" r="2.4" fill="var(--a-screen)" stroke="none"/>
+</g>
+<g id="l-robovac"><!-- робот-пылесос, низ в 0, ширина 32 -->
+  <path d="M-16 -2 Q-16 -9 -8 -9 H8 Q16 -9 16 -2 V0 H-16Z" fill="var(--a-dark)"/><rect x="-5" y="-12" width="10" height="3" rx="1.5" fill="var(--a-metal)"/><circle cx="-10" cy="-5" r="1.4" fill="var(--a-green)" stroke="none"/>
+</g>
+<g id="l-taxi"><!-- такси, 50 шириной, центр снизу -->
+  <use href="#l-car" style="--carc:#f2c230"/>
+  <rect x="-9" y="-32" width="18" height="7" rx="1.5" fill="var(--a-paper)"/>
+  <text y="-26.4" font-size="6" font-weight="800" fill="#26344a" stroke="none" text-anchor="middle" font-family="Commissioner,system-ui,sans-serif">TAXI</text>
+</g>
+<g id="l-flower"><!-- цветок, стебель до 22, центр бутона в 0,0 -->
+  <path d="M0 4 V22 M0 15 Q7 14 8 8" fill="none" stroke="var(--a-green)" stroke-width="2.4"/>
+  <circle cx="0" cy="-5" r="4" fill="var(--petal,#e0533d)"/><circle cx="5" cy="-1" r="4" fill="var(--petal,#e0533d)"/><circle cx="3" cy="4" r="4" fill="var(--petal,#e0533d)"/><circle cx="-3" cy="4" r="4" fill="var(--petal,#e0533d)"/><circle cx="-5" cy="-1" r="4" fill="var(--petal,#e0533d)"/><circle r="3" fill="var(--a-yellow)"/>
+</g>
+<g id="l-banana"><!-- костюм банана вокруг головы 0,0, рисовать после тела, до лица -->
+  <path d="M-15 40 Q-20 0 -6 -20 L-2 -28 L4 -27 L5 -20 Q20 0 15 40Z" fill="var(--a-yellow)"/><path d="M-2 -28 L4 -27 L4 -23 L-3 -23Z" fill="var(--a-wood2)"/>
+  <circle r="10" fill="var(--skin,var(--a-skin))"/>
+</g>
+<g id="l-lift"><!-- кабина лифта 100×92, левый верх в 0,0 -->
+  <rect width="100" height="92" fill="var(--a-dark)"/><rect x="5" y="9" width="90" height="83" fill="var(--a-metal)"/><path d="M50 9 V92" stroke-width="1.6"/>
+  <rect x="36" y="1.5" width="28" height="6" rx="1" fill="#1a2636"/>
+</g>
+<g id="l-medal"><!-- медаль, центр -->
+  <path d="M-8 -22 L-2 -6 M8 -22 L2 -6" stroke="var(--a-blue)" stroke-width="4"/><circle r="9" fill="var(--a-yellow)"/><circle r="6" fill="none" stroke-width=".9"/>
+</g>
 </defs>
 </svg>

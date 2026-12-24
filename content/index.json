@@ -5,6 +5,10 @@
     "troodos",
     "shop",
     "garage",
+    "haircut",
+    "meze",
+    "suitcase",
+    "parrot",
     "interview",
     "remote",
     "water",
@@ -14,6 +18,9 @@
     "meeting",
     "neighbours",
     "school",
+    "blinddate",
+    "scammer",
+    "robots",
     "firstday",
     "flaounes",
     "wallet",
@@ -21,6 +28,8 @@
     "vasilopita",
     "wrongbus",
     "beachring",
+    "taxi",
+    "recipe",
     "whygreek",
     "nophone",
     "fisherman",
@@ -29,6 +38,9 @@
     "turtles",
     "voice",
     "letter",
-    "cats"
+    "cats",
+    "elevator",
+    "lastrunner",
+    "sunken"
   ]
 }
